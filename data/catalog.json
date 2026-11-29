@@ -258,7 +258,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1729,16 +1729,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://santamonica.harvelles.com/events/143816"
+        "url": "https://santamonica.harvelles.com/events/143816",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Harvelle's"
     ],
-    "detail": "Recurring weekly residency on the calendar.",
+    "detail": "Doors 8 PM, show 9:30 PM; 21+, 2-drink minimum; soul, jazz, spoken word and choreographed dance.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1771,16 +1773,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-214362"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-214362",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": "Salsa DJ brunch.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -2185,7 +2189,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/tribute-to-buena-vista-social-club-by-arsenio-rodr-guez-project-212903",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -2202,11 +2206,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/tribute-to-buena-vista-social-club-by-arsenio-rodr-guez-project-212903"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/tribute-to-buena-vista-social-club-by-arsenio-rodr-guez-project-212903",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": null,
@@ -3608,20 +3614,24 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "category": "live_music",
-    "lineup": [],
+    "lineup": [
+      "CC Thomas Jr."
+    ],
     "links": [
       {
         "source": "webfetch",
-        "url": "https://santamonica.harvelles.com/events/143821"
+        "url": "https://santamonica.harvelles.com/events/143821",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Harvelle's"
     ],
-    "detail": "Benefit jam session; recurs on several November dates.",
-    "price": null,
+    "detail": "Benefit jam hosted by CC Thomas Jr. supporting the Raffia Music School; doors 8 PM, 21+, 2-drink minimum.",
+    "price": "Minimum $5.00 contribution",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -4959,16 +4969,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/janis-siegel-album-release-the-art-of-vocalese-with-john-dimartino-darek-oles-clayton-cameron"
+        "url": "https://www.samfirstbar.com/events/janis-siegel-album-release-the-art-of-vocalese-with-john-dimartino-darek-oles-clayton-cameron",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "GRAMMY-winning vocalist and original Manhattan Transfer member Janis Siegel celebrates The Art of Vocalese, her 16th solo album and first major project following the group’s farewell. Joined by pianist and arranger John Di Martino, Siegel honors the rich tradition of vocalese.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -5654,7 +5666,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/local-s-night-w-eli-boreth-spellbound-da-seed-216039",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -5666,8 +5678,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/local-s-night-w-eli-boreth-spellbound-da-seed-216039",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -6815,16 +6836,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/tristan-cappels-north-star-with-sasha-berliner-adam-hersh-marlon-martinez-efajemue-etoroma-jr"
+        "url": "https://www.samfirstbar.com/events/tristan-cappels-north-star-with-sasha-berliner-adam-hersh-marlon-martinez-efajemue-etoroma-jr",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "Tristan Cappel presents his second album \"North Star\" with a superstar ensemble. Join them to hear a collection of singable melodies and memorable compositions.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -7764,7 +7787,7 @@
     "url": "https://thevenicewest.com/calendar",
     "source": "webfetch",
     "first_seen": "2026-07-09",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -7786,7 +7809,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/dragon-smoke-w-strange-hotels-179250"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/dragon-smoke-w-strange-hotels-179250",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -9687,7 +9711,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/dispatch-night-shift-upcoming-edm-shows-nightlife-concerts-events-tonight-tomorrow-2026-dec-3-best-nightclub-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/dispatch-night-shift-upcoming-edm-shows-nightlife-concerts-events-tonight-tomorrow-2026-dec-3-best-nightclub-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -9695,12 +9720,13 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "club",
       "genre": [
@@ -9864,7 +9890,7 @@
     "url": "https://www.samfirstbar.com/events/max-walker-quintet-with-tristan-cappel-adam-hersh-graeham-guerin-nate-friedman",
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Guitarist Max Walker's Sam First debut.",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -9881,11 +9907,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/max-walker-quintet-with-tristan-cappel-adam-hersh-graeham-guerin-nate-friedman"
+        "url": "https://www.samfirstbar.com/events/max-walker-quintet-with-tristan-cappel-adam-hersh-graeham-guerin-nate-friedman",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "genre": "Jazz",
@@ -12236,7 +12264,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/glen-phillips-of-toad-the-wet-sprocket-w-special-guest-matt-the-electrician-198133"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/glen-phillips-of-toad-the-wet-sprocket-w-special-guest-matt-the-electrician-198133",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -12249,7 +12278,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -14431,7 +14460,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/emo-nite-nightclub-near-me-discover-avalon-hollywood-2026-december-4-best-night-club-near-me-los-angeles/"
+        "url": "https://avalonhollywood.com/event/emo-nite-nightclub-near-me-discover-avalon-hollywood-2026-december-4-best-night-club-near-me-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -14439,12 +14469,13 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "club",
       "genre": [
@@ -14480,16 +14511,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/peter-bernstein-graham-dechter-quintet-with-graham-dechter-jacob-mann-alex-frank-ryan-shaw"
+        "url": "https://www.samfirstbar.com/events/peter-bernstein-graham-dechter-quintet-with-graham-dechter-jacob-mann-alex-frank-ryan-shaw",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "Guitarists Peter Bernstein and Graham Dechter unite two generations of distinctive jazz voices. Joined by Jacob Mann, Alex Frank, and Ryan Shaw, the ensemble brings together deep tradition, masterful musicianship, and dynamic interplay for an exciting evening of jazz.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -17154,7 +17187,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -17778,7 +17811,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/oden-and-fatzo-nightclub-near-me-discover-avalon-hollywood-2026-december-5-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/oden-and-fatzo-nightclub-near-me-discover-avalon-hollywood-2026-december-5-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "19hz",
@@ -19900,16 +19934,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/peter-bernstein-graham-dechter-quintet-w-graham-dechter-jacob-mann-alex-frank-ryan-shaw-2nd-set-kjazz-broadcast"
+        "url": "https://www.samfirstbar.com/events/peter-bernstein-graham-dechter-quintet-w-graham-dechter-jacob-mann-alex-frank-ryan-shaw-2nd-set-kjazz-broadcast",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "Guitarists Peter Bernstein and Graham Dechter unite two generations of distinctive jazz voices. Joined by Jacob Mann, Alex Frank, and Ryan Shaw, the ensemble brings together deep tradition, masterful musicianship, and dynamic interplay for an exciting evening of jazz.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -19941,16 +19977,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/jumping-jack-flash-the-rolling-stones-tribute-213693"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/jumping-jack-flash-the-rolling-stones-tribute-213693",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": "Rolling Stones tribute.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -23302,7 +23340,7 @@
     "url": "https://www.mccabes.com/product/gill-landry-opener-kiki-cavazos/",
     "detail": "Folk/acoustic/Americana show at McCabe's Guitar Shop listening room.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -23318,7 +23356,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/gill-landry-opener-kiki-cavazos/"
+        "url": "https://www.mccabes.com/product/gill-landry-opener-kiki-cavazos/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -24857,16 +24896,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/wall-of-sound-weir-forever-214241"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/wall-of-sound-weir-forever-214241",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -25455,7 +25496,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/beatles-brunch-w-the-beat-5-216037",
     "detail": "Tagged: brunch, mimosas, bottomless mimosas.",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -25467,8 +25508,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/beatles-brunch-w-the-beat-5-216037",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -26687,16 +26737,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-78"
+        "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-78",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "price": "$22.4",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28044,21 +28096,27 @@
     "category": "live_music",
     "lineup": [
       "Katie Thiroux",
-      "Vardan Ovsepian"
+      "Tim Shaghoian"
     ],
     "links": [
       {
         "source": "webfetch",
         "url": "https://www.samfirstbar.com/events/college-night-at-sam-first-usc-dir-by-katie-thiroux-calarts-dir-by-vardan-ovsepian"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/college-night-at-sam-first-usc-dir-by-katie-thiroux-calarts-dir-by-tim-shaghoian",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "detail": "College Night is a program aimed at giving young musicians valuable performance experience, a chance to network with future colleagues on other campuses, and exposure to the wider Sam First family of artists and audiences.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28462,7 +28520,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/chad-jt-go-deep-216019",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -28474,8 +28532,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/chad-jt-go-deep-216019",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -28634,12 +28701,14 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/harbour-w-the-silkies-186367"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/harbour-w-the-silkies-186367",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "venicewest"
+      "venicewest",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
@@ -28647,7 +28716,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -30265,7 +30334,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/afterlife-afterparty-frost-children-dj-set-upcoming-edm-shows-nightlife-concerts-events-tonight-tomorrow-2026-dec-10-best-nightclub-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/afterlife-afterparty-frost-children-dj-set-upcoming-edm-shows-nightlife-concerts-events-tonight-tomorrow-2026-dec-10-best-nightclub-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -30273,12 +30343,13 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "detail": "Afterparty with a Frost Children DJ set; Syzy also listed.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "club",
       "genre": [
@@ -30310,16 +30381,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/a-love-supreme-electric/"
+        "url": "https://www.mccabes.com/product/a-love-supreme-electric/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -31145,7 +31218,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "club",
       "genre": [
@@ -31233,12 +31306,14 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/oliver-hazard-w-downey-chase-186055"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/oliver-hazard-w-downey-chase-186055",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "venicewest"
+      "venicewest",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
@@ -31246,7 +31321,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33734,16 +33809,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/jackshit-friday-show/"
+        "url": "https://www.mccabes.com/product/jackshit-friday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Friday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33781,11 +33858,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli"
+        "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "detail": "\"Chick’s Tunes\" is a heartfelt tribute to Chick Corea, emphasizing swing and the blues. Featuring tenor saxophonist Ralph Moore, Eric Scott Reed’s quartet revisits Corea’s compositions with reverence and passion, honoring his legacy while highlighting a new generation’s voices.",
@@ -33793,7 +33872,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -34334,7 +34413,7 @@
     "price": null,
     "detail": "2010s EDM tribute party.",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -34352,10 +34431,16 @@
       {
         "source": "webfetch",
         "url": "https://avalonhollywood.com/events"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/flashback-a-2010s-edm-tribute-party-los-angeles-2026-december-11/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "ra_pick": false,
@@ -35794,12 +35879,14 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/dengue-fever-w-movie-club-183333"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/dengue-fever-w-movie-club-183333",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "venicewest"
+      "venicewest",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
@@ -35807,7 +35894,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39082,16 +39169,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/jackshit-saturday-show/"
+        "url": "https://www.mccabes.com/product/jackshit-saturday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Saturday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39123,16 +39212,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/birth-tay-par-tay-208307"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/birth-tay-par-tay-208307",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": "Late show (10:30pm).",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -39403,7 +39494,7 @@
     "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2",
     "detail": "Doors 6:00 PM; sets around 7:30 PM and 9:30 PM. Chick Corea tribute; Eric Scott Reed's quartet with tenor saxophonist Ralph Moore.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39422,11 +39513,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2"
+        "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "genre": "Jazz",
@@ -41695,7 +41788,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-206466",
     "detail": "Live music.",
     "first_seen": "2026-09-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -41711,10 +41804,16 @@
       {
         "source": "webfetch",
         "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-206466"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-w-mad-tab-206466",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": null,
@@ -42583,16 +42682,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/jackshit-sunday-show/"
+        "url": "https://www.mccabes.com/product/jackshit-sunday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Sunday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -44150,16 +44251,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/joel-cummins-jason-hann-friends-207171"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/joel-cummins-jason-hann-friends-207171",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -44272,7 +44375,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79",
     "detail": "Doors 6:00 PM; sets around 7:30 PM and 9:30 PM. Weekly series curated by pianist Gerald Clayton: house band set at 7:30 PM, jam session 9:30-11 PM.",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -44289,11 +44392,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79"
+        "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "genre": "Jazz",
@@ -45447,7 +45552,7 @@
     "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Havana-born drummer Jimmy Branly leads a trio.",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -45464,11 +45569,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2"
+        "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "genre": "Jazz",
@@ -47058,7 +47165,7 @@
     "price": null,
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Release show for Shai Golan's album \"Homecoming.\"",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47077,11 +47184,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/kcrw-presents-third-thursdays-with-shai-golan-album-release-show-with-adam-hersh-dario-bizio-gavin-harris"
+        "url": "https://www.samfirstbar.com/events/kcrw-presents-third-thursdays-with-shai-golan-album-release-show-with-adam-hersh-dario-bizio-gavin-harris",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "ra_pick": false,
@@ -47948,7 +48057,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 18)",
     "date": "2026-12-18",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -47982,7 +48091,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/satin-jackets-193430"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/satin-jackets-193430",
+        "label": "tickets"
       },
       {
         "source": "19hz",
@@ -47997,7 +48107,8 @@
       "webfetch",
       "venicewest",
       "19hz",
-      "webfetch:The Venice West"
+      "webfetch:The Venice West",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": "house, nu-disco",
@@ -48910,7 +49021,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/bou-nightclub-near-me-discover-avalon-hollywood-2026-december-18-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/bou-nightclub-near-me-discover-avalon-hollywood-2026-december-18-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -48919,7 +49031,8 @@
     ],
     "sources": [
       "19hz",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": "Support: Airglo | Nightstalker | Skanka",
@@ -49994,14 +50107,16 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/gengis-don-presents-out-with-the-old-in-with-the-new"
+        "url": "https://www.samfirstbar.com/events/gengis-don-presents-out-with-the-old-in-with-the-new",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50016,7 +50131,7 @@
       "near_home": false
     },
     "organizers": null,
-    "genre": null,
+    "genre": "Jazz",
     "ra_pick": false,
     "afterhours": false
   },
@@ -51228,7 +51343,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51252,7 +51367,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -51261,7 +51377,8 @@
     ],
     "sources": [
       "webfetch",
-      "venicewest"
+      "venicewest",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": "Live Music",
@@ -51272,7 +51389,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 19)",
     "date": "2026-12-19",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -51306,7 +51423,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/satin-jackets-193431"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/satin-jackets-193431",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -51316,7 +51434,8 @@
     "sources": [
       "webfetch",
       "venicewest",
-      "19hz"
+      "19hz",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": "house, nu-disco",
@@ -52622,7 +52741,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/fish-56-octagon-nightclub-near-me-discover-avalon-hollywood-2026-december-19-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/fish-56-octagon-nightclub-near-me-discover-avalon-hollywood-2026-december-19-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -52633,7 +52753,8 @@
       "19hz",
       "ra",
       "eventbrite",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": "Fish56Octagon is headed to Los Angeles!",
@@ -53863,11 +53984,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.samfirstbar.com/events/george-colligan-featuring-noah-simpson-with-emiliano-lasansky-anthony-fung"
+        "url": "https://www.samfirstbar.com/events/george-colligan-featuring-noah-simpson-with-emiliano-lasansky-anthony-fung",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Sam First"
     ],
     "organizers": null,
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Pianist George Colligan co-leads with trumpeter Noah Simpson.",
@@ -53875,7 +53998,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -56280,7 +56403,7 @@
     "detail": "Doors 6:00 PM; music around 7:30 PM and 9:30 PM. Quartet led by pianist/singer-songwriter Alec Schulman.",
     "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -56294,10 +56417,19 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
     "organizers": null,
-    "genre": null,
+    "genre": "Jazz",
     "ra_pick": false,
     "afterhours": false,
     "price": null
@@ -56920,7 +57052,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/trivecta-nightclub-near-me-discover-avalon-hollywood-2026-december-26-best-night-club-near-me-los-angeles/"
+        "url": "https://avalonhollywood.com/event/trivecta-nightclub-near-me-discover-avalon-hollywood-2026-december-26-best-night-club-near-me-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "19hz",
@@ -56933,7 +57066,8 @@
     ],
     "sources": [
       "webfetch",
-      "19hz"
+      "19hz",
+      "Avalon Hollywood"
     ],
     "detail": null,
     "price": "$23",
@@ -57753,16 +57887,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/the-midnight-rider-band-an-allman-brothers-revival--213446"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/the-midnight-rider-band-an-allman-brothers-revival--213446",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": "Allman Brothers revival.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -58319,7 +58455,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/svdden-death-nightclub-near-me-discover-avalon-hollywood-2026-december-30-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/svdden-death-nightclub-near-me-discover-avalon-hollywood-2026-december-30-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -58328,7 +58465,8 @@
     ],
     "sources": [
       "19hz",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": null,
@@ -59656,7 +59794,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/oliver-heldens-nightclub-near-me-discover-avalon-hollywood-2026-december-31-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/oliver-heldens-nightclub-near-me-discover-avalon-hollywood-2026-december-31-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -59665,7 +59804,8 @@
     ],
     "sources": [
       "19hz",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": "Listed for 12.31.26 (New Year's Eve).",
@@ -61710,7 +61850,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/tokimonsta-nightclub-near-me-discover-avalon-hollywood-2027-january-1-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/tokimonsta-nightclub-near-me-discover-avalon-hollywood-2027-january-1-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -61719,7 +61860,8 @@
     ],
     "sources": [
       "19hz",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": null,
@@ -62337,7 +62479,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-198443",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -62363,12 +62505,14 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-198443"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-198443",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "venicewest"
+      "venicewest",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": "Live Music",
@@ -62659,7 +62803,8 @@
       },
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/markus-schulz-nightclub-near-me-discover-avalon-hollywood-2027-january-2-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/markus-schulz-nightclub-near-me-discover-avalon-hollywood-2027-january-2-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "webfetch",
@@ -62668,7 +62813,8 @@
     ],
     "sources": [
       "19hz",
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": null,
@@ -64713,7 +64859,7 @@
     "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
     "detail": "Doors 6:00 PM; music around 7:30 PM and 9:30 PM. Violinist Jenny Scheinman's album release; second set broadcast live on KJAZZ 88.1 FM.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64729,10 +64875,19 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
     "organizers": null,
-    "genre": null,
+    "genre": "Jazz",
     "ra_pick": false,
     "afterhours": false
   },
@@ -65108,16 +65263,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/nora-brown-stephanie-coleman/"
+        "url": "https://www.mccabes.com/product/nora-brown-stephanie-coleman/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66104,7 +66261,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
     "detail": "Late show (10:30pm).",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -66118,8 +66275,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -66609,16 +66775,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/molly-miller-trio/"
+        "url": "https://www.mccabes.com/product/molly-miller-trio/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -67978,16 +68146,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/dave-alvin-saturday-show/"
+        "url": "https://www.mccabes.com/product/dave-alvin-saturday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Saturday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -68230,10 +68400,17 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2593012"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/subculture-x-kearnage-los-angeles-2027-january-16/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "detail": null,
@@ -68335,6 +68512,38 @@
       "region": "dtla",
       "near_home": true
     }
+  },
+  {
+    "title": "Lado B Brazilian Project - Catina DeLuna, Otmaro Ruiz, Katisse Buckingham, Larry Koonse, Edwin Livingston & M.Bucater",
+    "date": "2027-01-16",
+    "start": null,
+    "venue": "Sam First",
+    "neighborhood": "Westchester",
+    "category": "live_music",
+    "genre": "Jazz",
+    "lineup": [
+      "Catina DeLuna",
+      "Otmaro Ruiz",
+      "Katisse Buckingham",
+      "Larry Koonse",
+      "Edwin Livingston",
+      "M. Bucater"
+    ],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/lado-b-brazilian-project-catina-deluna-otmaro-ruiz-katisse-buckingham-larry-koonse-edwin-livingston-m-bucater",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
+    "detail": "Performs Brazilian repertoire from the group's latest album.",
+    "price": null,
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
   },
   {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
@@ -68740,7 +68949,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -68757,11 +68966,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": null,
@@ -69924,10 +70135,10 @@
       "Lex Korten"
     ],
     "price_min": null,
-    "detail": "Trio led by New York pianist Lex Korten.",
+    "detail": "New York pianist Lex Korten, known for an improvisatory approach.",
     "url": "https://www.samfirstbar.com/events/lex-korten-trio",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69940,7 +70151,23 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/lex-korten-trio",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
+    "organizers": null,
+    "genre": "Jazz",
+    "ra_pick": false,
+    "afterhours": false,
+    "price": null
   },
   {
     "title": "THE LEGEND OF KORRA IN CONCERT",
@@ -70596,16 +70823,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/dave-alvin-friday-show/"
+        "url": "https://www.mccabes.com/product/dave-alvin-friday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Friday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -70827,7 +71056,7 @@
     "url": "https://avalonhollywood.com/event/chan-los-angeles-2027-january-15/",
     "detail": "Support: FVLAKO, CC LOVE, VEILED EYE.",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -70839,8 +71068,17 @@
       "region": "hollywood",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/chan-los-angeles-2027-january-15/",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Avalon Hollywood"
+    ],
     "organizers": null,
     "genre": "Electronic",
     "ra_pick": false,
@@ -71499,16 +71737,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/dave-alvin-sunday-show/"
+        "url": "https://www.mccabes.com/product/dave-alvin-sunday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Sunday show; listed as sold out.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -72772,7 +73012,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -72784,8 +73024,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -73916,7 +74165,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/rommii-nightclub-near-me-discover-avalon-hollywood-2027-january-22-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/rommii-nightclub-near-me-discover-avalon-hollywood-2027-january-22-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "19hz",
@@ -73925,7 +74175,8 @@
     ],
     "sources": [
       "webfetch",
-      "19hz"
+      "19hz",
+      "Avalon Hollywood"
     ],
     "detail": "Support: NINA J | WOOK LOGIK | LYON",
     "price": "$35",
@@ -75685,7 +75936,8 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://avalonhollywood.com/event/joyryde-nightclub-near-me-discover-avalon-hollywood-2027-january-23-best-night-club-near-me-hollywood-los-angeles/"
+        "url": "https://avalonhollywood.com/event/joyryde-nightclub-near-me-discover-avalon-hollywood-2027-january-23-best-night-club-near-me-hollywood-los-angeles/",
+        "label": "tickets"
       },
       {
         "source": "19hz",
@@ -75698,7 +75950,8 @@
     ],
     "sources": [
       "webfetch",
-      "19hz"
+      "19hz",
+      "Avalon Hollywood"
     ],
     "detail": null,
     "price": "$20+",
@@ -75932,11 +76185,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/led-zepagain-204571"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/led-zepagain-204571",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": "Led Zeppelin tribute at The Venice West.",
@@ -75944,7 +76199,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -76025,7 +76280,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -76037,8 +76292,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -77147,11 +77411,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/satsang-201401"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/satsang-201401",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": null,
@@ -77159,7 +77425,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -80358,7 +80624,7 @@
     "url": "https://avalonhollywood.com/event/laidback-luke-los-angeles-2027-january-30/",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -80374,10 +80640,16 @@
       {
         "source": "webfetch",
         "url": "https://avalonhollywood.com/events"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/laidback-luke-los-angeles-2027-january-30/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Avalon Hollywood"
     ],
     "organizers": null,
     "genre": "Electronic",
@@ -81115,16 +81387,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/peppino-dagostino-mads-tolling/"
+        "url": "https://www.mccabes.com/product/peppino-dagostino-mads-tolling/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -81957,7 +82231,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -81969,8 +82243,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -83996,12 +84279,14 @@
     "links": [
       {
         "source": "webfetch:The Venice West",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/wayward-sons-207342"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/wayward-sons-207342",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch:The Venice West",
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": null,
@@ -84009,7 +84294,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-26",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -84523,16 +84808,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/jim-kweskin-samoa-wilson/"
+        "url": "https://www.mccabes.com/product/jim-kweskin-samoa-wilson/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -85867,7 +86154,7 @@
     "price": "$32",
     "detail": "Listing says 'Sat Jan 8 2027' but the event page header says Fri, Jan 8th, 8:00 pm (Jan 8 is a Friday).",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -85884,11 +86171,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/willy-porter/"
+        "url": "https://www.mccabes.com/product/willy-porter/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "organizers": null,
     "ra_pick": false,
@@ -87340,16 +87629,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/peter-bradley-adams/"
+        "url": "https://www.mccabes.com/product/peter-bradley-adams/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -89135,16 +89426,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/steve-poltz-friday-show/"
+        "url": "https://www.mccabes.com/product/steve-poltz-friday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -89176,16 +89469,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/the-music-of-the-doors-with-peace-frog-210919"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/the-music-of-the-doors-with-peace-frog-210919",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": "Doors tribute.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -90568,16 +90863,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/steve-poltz-saturday-show/"
+        "url": "https://www.mccabes.com/product/steve-poltz-saturday-show/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -92453,12 +92750,14 @@
       },
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/g-love-special-sauce-w-todd-carey-yeah-it-s-that-easy-30th-anniversary-tour-206471"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/g-love-special-sauce-w-todd-carey-yeah-it-s-that-easy-30th-anniversary-tour-206471",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "webfetch:The Venice West"
+      "webfetch:The Venice West",
+      "The Venice West"
     ],
     "organizers": null,
     "detail": null,
@@ -92466,7 +92765,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -93620,7 +93919,7 @@
     "price": null,
     "detail": null,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -93634,8 +93933,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.mccabes.com/product/wesley-stace-2/",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "McCabe's Guitar Shop"
+    ],
     "organizers": null,
     "ra_pick": false,
     "afterhours": false
@@ -94433,16 +94741,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/alice-howe-freebo/"
+        "url": "https://www.mccabes.com/product/alice-howe-freebo/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -94662,7 +94972,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/heated-rivalry-night-215169",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -94674,8 +94984,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/heated-rivalry-night-215169",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -95253,7 +95572,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -95268,11 +95587,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "organizers": null,
     "genre": null,
@@ -96783,16 +97104,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/camp-bloom-tour-alt-bloom-doublecamp-211874"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/camp-bloom-tour-alt-bloom-doublecamp-211874",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -98379,16 +98702,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/adam-weiner/"
+        "url": "https://www.mccabes.com/product/adam-weiner/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "detail": "Low Cut Connie frontman, solo.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -98420,16 +98745,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/mike-love-210333"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/mike-love-210333",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -100421,16 +100748,18 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.tixr.com/groups/thevenicewest/events/moontricks-w-will-evans-210917"
+        "url": "https://www.tixr.com/groups/thevenicewest/events/moontricks-w-will-evans-210917",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Venice West"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -101449,7 +101778,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -101461,8 +101790,17 @@
       "region": "westside",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -103303,7 +103641,7 @@
     "url": "https://avalonhollywood.com/event/vikkstar-los-angeles-2027-march-12/",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "other",
       "genre": [],
@@ -103315,8 +103653,17 @@
       "region": "hollywood",
       "near_home": false
     },
-    "links": [],
-    "sources": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/vikkstar-los-angeles-2027-march-12/",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Avalon Hollywood"
+    ],
     "organizers": null,
     "genre": "Electronic",
     "ra_pick": false,
@@ -109354,11 +109701,13 @@
     "links": [
       {
         "source": "webfetch",
-        "url": "https://www.mccabes.com/product/will-hoge/"
+        "url": "https://www.mccabes.com/product/will-hoge/",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "McCabe's Guitar Shop"
     ],
     "organizers": null,
     "detail": "Concert at McCabe's Guitar Shop, folk/acoustic/Americana listening room.",
@@ -109366,7 +109715,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "tags": {
       "type": "live-music",
       "genre": [
