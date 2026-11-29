@@ -649,7 +649,8 @@
       "start"
     ],
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -1179,7 +1180,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -1744,7 +1746,7 @@
     "tags": {
       "type": "live-music",
       "genre": [
-        "blues",
+        "jazz",
         "funk-soul"
       ],
       "setting": [
@@ -1752,7 +1754,7 @@
       ],
       "scale": "bar",
       "vibe": [
-        "residency"
+        "21+"
       ],
       "region": "westside",
       "near_home": false
@@ -1965,7 +1967,8 @@
       "near_home": true
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -3227,6 +3230,184 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "Elf in Concert",
+    "date": "2026-11-29",
+    "start": "14:00",
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "music",
+    "price": null,
+    "image": null,
+    "url": "https://www.laphil.com/events/instances/11j63r3g/2026-11-28/elf-in-concert",
+    "detail": "Deck the Hall: film screening with live score by the Hollywood Bowl Orchestra; Sun 2pm.",
+    "editorial_mentions": [
+      "We Like LA",
+      "Discover LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "classical"
+      ],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "L.A. Auto Show (final day)",
+    "date": "2026-11-29",
+    "start": null,
+    "venue": "L.A. Convention Center, 1201 S. Figueroa St.",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "community",
+    "price": "From $26 (LAist); adults $25, seniors/kids 6-12 $13 (We Like LA)",
+    "image": null,
+    "url": "https://laautoshow.com/",
+    "detail": "Final day of the 10-day run (through Sun Nov 29).",
+    "editorial_mentions": [
+      "LAist",
+      "UncoverLA",
+      "We Like LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Tokyo Noir Anniversary & New Standing Bar",
+    "date": "2026-11-29",
+    "start": null,
+    "venue": "Tokyo Noir",
+    "neighborhood": "Long Beach",
+    "lineup": [],
+    "category": "food-drink",
+    "price": null,
+    "image": null,
+    "url": "https://tokyonoirbar.com/",
+    "detail": "Nov 28-29 anniversary with a new walk-in drinks-only standing bar; Kanosuke cocktails sponsor Sunday night.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "south-bay",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Kenny Garrett",
+    "date": "2026-11-29",
+    "start": null,
+    "venue": "Blue Note Los Angeles",
+    "neighborhood": "Hollywood",
+    "lineup": [
+      "Kenny Garrett"
+    ],
+    "category": "music",
+    "price": null,
+    "image": null,
+    "url": "https://www.bluenotejazz.com/la/tm-event/kenny-garrett-10/",
+    "detail": "Final night of a Thu-Sun (Nov 26-29) Blue Note run.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "L.A. Zoo Lights",
+    "date": "2026-11-29",
+    "start": null,
+    "venue": "Los Angeles Zoo",
+    "neighborhood": "Griffith Park",
+    "lineup": [],
+    "category": "community",
+    "price": "Adult tickets from $25",
+    "image": null,
+    "url": "https://lazoo.org/plan-your-visit/special-experiences/zoolights/",
+    "detail": "Nightly holiday light display; runs until Jan 10, 2027 per Time Out.",
+    "editorial_mentions": [
+      "We Like LA",
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Nintendo Switch 2 Holiday Experience",
+    "date": "2026-11-29",
+    "start": null,
+    "venue": "Glendale Galleria, 100 W Broadway, Suite 100",
+    "neighborhood": "Glendale",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.nintendo.com/us/whatsnew/events/nintendo-switch-2-holiday-experience/",
+    "detail": "Holiday pop-up running Nov 25 - Dec 23; hours not listed.",
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
     "title": "Babe Haven",
     "date": "2026-11-30",
     "start": "19:00",
@@ -3642,7 +3823,9 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "21+"
+      ],
       "region": "westside",
       "near_home": false
     },
@@ -3956,6 +4139,34 @@
       "status"
     ],
     "status": "unlisted"
+  },
+  {
+    "source": "editorial",
+    "title": "L.A. County Tree Lighting Ceremony",
+    "date": "2026-11-30",
+    "start": null,
+    "venue": "The Music Center, Jerry Moss Plaza",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "L.A. County's tree lighting with the LA2050 Holiday Impact Market 5-7pm and free hot cocoa; ceremony time not stated.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "title": "Ashley McBryde: Into The Wild Tour",
@@ -7645,6 +7856,36 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-02",
+    "start": "14:00",
+    "venue": "The Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "lineup": [],
+    "category": "art",
+    "price": "$5 suggested donation; reservations encouraged",
+    "image": null,
+    "url": "https://www.pamuseum.org/",
+    "detail": "Wed-Sat 2-7pm through Dec 26.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "Randall King",
     "date": "2026-12-03",
     "start": "19:00",
@@ -9280,7 +9521,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -9820,6 +10062,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "residency"
       ],
       "region": null,
@@ -10874,6 +11117,36 @@
         "free"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "The Ralph Lauren Holiday Experience",
+    "date": "2026-12-03",
+    "start": "11:00",
+    "venue": "8495 Melrose Avenue",
+    "neighborhood": "West Hollywood",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday pop-up running Dec 3-6, 11am-7pm daily.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -11961,7 +12234,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -12390,7 +12665,10 @@
       "vibe": [],
       "region": "south-bay",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Elijah Fox",
@@ -13460,7 +13738,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -13786,6 +14065,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp",
         "18+"
@@ -14237,6 +14517,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "album-release"
       ],
       "region": null,
@@ -15935,6 +16216,64 @@
         "free"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Craft Contemporary Makers Market (Preview Night)",
+    "date": "2026-12-04",
+    "start": "18:00",
+    "venue": "Craft Contemporary",
+    "neighborhood": "Miracle Mile",
+    "lineup": [],
+    "category": "market",
+    "price": "Preview is ticketed (price not stated)",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Ticketed preview night 6-9pm for the Dec 4-6 makers market.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Rooftop Movies at the Montalbán",
+    "date": "2026-12-04",
+    "start": null,
+    "venue": "The Montalbán",
+    "neighborhood": "Hollywood",
+    "lineup": [],
+    "category": "film",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "Rooftop screening series running Dec 4-23.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [
+        "rooftop"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -18969,6 +19308,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -19172,7 +19512,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -22525,6 +22866,238 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "Craft Contemporary Makers Market",
+    "date": "2026-12-05",
+    "start": "11:00",
+    "venue": "Craft Contemporary",
+    "neighborhood": "Miracle Mile",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday makers market, Sat & Sun 11am-5pm (run Dec 4-6).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "In Todo",
+    "date": "2026-12-05",
+    "start": "10:00",
+    "venue": "SUAY Sew Shop",
+    "neighborhood": "Silver Lake",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "One-day holiday market, 10am-5pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "The Venice Fest",
+    "date": "2026-12-05",
+    "start": "10:00",
+    "venue": "Along Venice Boulevard",
+    "neighborhood": "Mar Vista",
+    "lineup": [],
+    "category": "community",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Street festival along Venice Blvd, 10am-6pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Holidayfest",
+    "date": "2026-12-05",
+    "start": "12:00",
+    "venue": "South Lake Avenue; artisan market at The Commons (140 S Lake Ave)",
+    "neighborhood": "Pasadena",
+    "lineup": [],
+    "category": "community",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday street event noon-6pm with an artisan market at The Commons.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "A Current Affair: Pop Up Vintage Marketplace",
+    "date": "2026-12-05",
+    "start": "12:00",
+    "venue": "Downtown L.A. (exact venue not stated)",
+    "neighborhood": "Downtown Fashion District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Pop-up vintage marketplace, noon-5pm, Dec 5-6.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "The Chocolate Dispensary Holiday Market",
+    "date": "2026-12-05",
+    "start": "14:00",
+    "venue": "Outside The Chocolate Dispensary",
+    "neighborhood": "Echo Park",
+    "lineup": [],
+    "category": "market",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market on three Saturdays (Dec 5, 12, 19), 2-8pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Holidays in the Village",
+    "date": "2026-12-05",
+    "start": "11:00",
+    "venue": "Westlake Village",
+    "neighborhood": "Westlake Village Thousand Oaks",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market weekend; Sat 11am-8pm (run Dec 5-6).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Candy Canes, Carols and Cheer: The Master Chorale Salutes the Holidays",
+    "date": "2026-12-05",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "music",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "L.A. Master Chorale holiday concert.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "The Nutcracker",
     "date": "2026-12-06",
     "start": "16:00",
@@ -24431,7 +25004,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -25900,6 +26474,92 @@
         "tba-location",
         "free"
       ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Craft Contemporary Makers Market",
+    "date": "2026-12-06",
+    "start": "11:00",
+    "venue": "Craft Contemporary",
+    "neighborhood": "Miracle Mile",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday makers market, Sat & Sun 11am-5pm (run Dec 4-6).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "A Current Affair: Pop Up Vintage Marketplace",
+    "date": "2026-12-06",
+    "start": "12:00",
+    "venue": "Downtown L.A. (exact venue not stated)",
+    "neighborhood": "Downtown Fashion District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Pop-up vintage marketplace, noon-5pm, Dec 5-6.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Holidays in the Village",
+    "date": "2026-12-06",
+    "start": "12:00",
+    "venue": "Westlake Village",
+    "neighborhood": "Westlake Village Thousand Oaks",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market weekend; Sun noon-6pm (run Dec 5-6).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
       "region": null,
       "near_home": false
     }
@@ -30054,7 +30714,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -30754,7 +31415,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33238,7 +33901,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33281,7 +33946,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33469,7 +34136,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ]
   },
   {
@@ -35404,24 +36072,32 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "title": "Daft Disko: Portland, OR",
+    "source": "editorial",
+    "title": "WeHo Winter Ice Rink Festive Market",
     "date": "2026-12-11",
-    "start": "2026-12-11T21:00:00-08:00",
-    "end": "2026-12-12",
-    "venue": "The Get Down",
-    "neighborhood": "Portland",
-    "address": "680 SE 6th Ave., Portland, OR 97214",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "13.33",
-    "detail": "Daft Disko returns to Portland!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187593506%2F290918113901%2F1%2Foriginal.20260624-203547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.987&fp-y=0.632&s=8c3bb42709776a2fa90a84666ac1d40a",
-    "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
+    "start": "16:00",
+    "venue": "West Hollywood Park",
+    "neighborhood": "West Hollywood",
+    "lineup": [],
+    "category": "market",
+    "price": "Market price not stated; 90-minute skating session $27",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Festive market at the WeHo Winter Ice Rink, Fri 4-9pm (market Dec 11-13; rink runs to Jan 3, 2027).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -37870,6 +38546,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": null,
@@ -38055,7 +38732,10 @@
       "vibe": [],
       "region": "south-bay",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Ruco & Elaine Christmas Live ",
@@ -40856,6 +41536,236 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "The Chocolate Dispensary Holiday Market",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "venue": "Outside The Chocolate Dispensary",
+    "neighborhood": "Echo Park",
+    "lineup": [],
+    "category": "market",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market on three Saturdays (Dec 5, 12, 19), 2-8pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "WeHo Winter Ice Rink Festive Market",
+    "date": "2026-12-12",
+    "start": "16:00",
+    "venue": "West Hollywood Park",
+    "neighborhood": "West Hollywood",
+    "lineup": [],
+    "category": "market",
+    "price": "Market price not stated; 90-minute skating session $27",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Festive market at the WeHo Winter Ice Rink, Sat 4-9pm (market Dec 11-13; rink runs to Jan 3, 2027).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Jackalope: An Indie Artisan Fair (Burbank)",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "venue": "San Fernando Boulevard, between Magnolia and Angeleno",
+    "neighborhood": "Downtown Burbank",
+    "lineup": [],
+    "category": "market",
+    "price": "Free admission",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Indie artisan fair, 11am-5pm, Dec 12-13.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Unique Los Angeles Holiday Market",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "venue": "Downtown Fashion District (venue not stated)",
+    "neighborhood": "Downtown Fashion District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market 10am-4pm; listing says Dec 12-13 but the article body says Dec 13 and 14 - verify dates.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Will Geer Theatricum Botanicum Holiday Family Faire",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "venue": "Theatricum Botanicum",
+    "neighborhood": "Topanga",
+    "lineup": [],
+    "category": "community",
+    "price": "Fair price not stated; $27 add-on for 5pm radio play",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday family faire 11am-5pm with an optional 5pm radio play.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Marina del Rey Holiday Boat Parade",
+    "date": "2026-12-12",
+    "start": "17:45",
+    "venue": "Fisherman's Village / Burton Chace Park",
+    "neighborhood": "Marina Del Rey",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "Light show 5:45pm, boat parade 6pm (about two hours).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "SANTA Monica Pub Crawl",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Routes around Santa Monica (after-party at 1212)",
+    "neighborhood": "Santa Monica",
+    "lineup": [],
+    "category": "food-drink",
+    "price": "Admission fee (amount not stated)",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "Santa-themed pub crawl on routes around Santa Monica.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Gilmore Girls Holidays",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Warner Bros. Studio Tour (Stars Hollow)",
+    "neighborhood": "Burbank",
+    "lineup": [],
+    "category": "community",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "Stars Hollow holiday overlay on the studio tour, Dec 12, 2026 - Jan 10, 2027.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
     "title": "DragonForce: Inhuman Rampage 20th Anniversary",
     "date": "2026-12-13",
     "start": "18:30",
@@ -41314,12 +42224,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -41351,7 +42261,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "changed_fields": [
       "start"
     ],
@@ -43036,7 +43946,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -43208,6 +44118,92 @@
       ],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "WeHo Winter Ice Rink Festive Market",
+    "date": "2026-12-13",
+    "start": "12:00",
+    "venue": "West Hollywood Park",
+    "neighborhood": "West Hollywood",
+    "lineup": [],
+    "category": "market",
+    "price": "Market price not stated; 90-minute skating session $27",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Festive market at the WeHo Winter Ice Rink, Sun noon-5pm (market Dec 11-13; rink runs to Jan 3, 2027).",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Jackalope: An Indie Artisan Fair (Burbank)",
+    "date": "2026-12-13",
+    "start": "11:00",
+    "venue": "San Fernando Boulevard, between Magnolia and Angeleno",
+    "neighborhood": "Downtown Burbank",
+    "lineup": [],
+    "category": "market",
+    "price": "Free admission",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Indie artisan fair, 11am-5pm, Dec 12-13.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Unique Los Angeles Holiday Market",
+    "date": "2026-12-13",
+    "start": "10:00",
+    "venue": "Downtown Fashion District (venue not stated)",
+    "neighborhood": "Downtown Fashion District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market 10am-4pm; listing says Dec 12-13 but the article body says Dec 13 and 14 - verify dates.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -45276,7 +46272,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -46100,7 +47098,10 @@
       "near_home": false
     },
     "image": "https://s1.ticketm.net/dam/a/6ae/daee34c2-b815-4f0f-a8c1-95189f42a6ae_SOURCE",
-    "lineup_genre": "Theatre"
+    "lineup_genre": "Theatre",
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Obscene (Goth / Industrial / EBM / Darkwave)",
@@ -46186,7 +47187,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "KFM",
@@ -46468,7 +47472,10 @@
       ],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Mixed Feelings Presents - Kim Petras: De-Tour",
@@ -48209,7 +49216,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "BOLO",
@@ -48508,7 +49518,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -48783,7 +49795,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Billy Gibbons",
@@ -49342,7 +50357,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -51541,7 +52558,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "BOLO",
@@ -52413,7 +53433,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Momentive: Dlr Feat. MC Gusto, Zere, Chief Jesta, Nodsy, Litha",
@@ -52773,7 +53796,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -54500,6 +55525,92 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "The Chocolate Dispensary Holiday Market",
+    "date": "2026-12-19",
+    "start": "14:00",
+    "venue": "Outside The Chocolate Dispensary",
+    "neighborhood": "Echo Park",
+    "lineup": [],
+    "category": "market",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Holiday market on three Saturdays (Dec 5, 12, 19), 2-8pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "MAUM Market",
+    "date": "2026-12-19",
+    "start": "11:00",
+    "venue": "ROW DTLA",
+    "neighborhood": "Downtown Arts District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
+    "detail": "Maum Market holiday edition, 11am-4pm.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Holiday Sing-Along",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "music",
+    "price": null,
+    "image": null,
+    "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
+    "detail": "Two sing-along performances (times not stated); complimentary cocoa and kids' crafts from 10am.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "The Hot Sardines",
     "date": "2026-12-20",
     "start": "14:00",
@@ -54811,7 +55922,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Lisa Crawley Trio",
@@ -55026,7 +56140,10 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "Deez Nuts Australian Summer Tour 2026",
@@ -55699,7 +56816,10 @@
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA"
+    ]
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -56407,7 +57527,8 @@
     "tags": {
       "type": "live-music",
       "genre": [
-        "folk"
+        "folk",
+        "jazz"
       ],
       "setting": [
         "listening-bar"
@@ -57130,6 +58251,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -59947,7 +61069,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -62016,7 +63140,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -62101,7 +63227,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -62194,7 +63322,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -63298,7 +64428,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -68543,7 +69675,20 @@
     "detail": "Performs Brazilian repertoire from the group's latest album.",
     "price": null,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-11-29",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
@@ -107151,7 +108296,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
