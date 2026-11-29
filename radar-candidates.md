@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 11/28/2026 deterministically (no API). 165 candidates. Signals: big-venue 139, festival 23, tracked 4._
+_Generated 11/29/2026 deterministically (no API). 163 candidates. Signals: big-venue 140, festival 21, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -22,7 +22,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 1/2 | 7 | Dixon / Maceo Plex / Mano Le Tough | East End Studios - Mission Campus | tracked:Dixon | [link](https://ra.co/events/2589101) |
 | Sat 1/16 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-16-2027/event/09006548DA01110F) |
 | Sat 1/23 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-23-2027/event/09006541B491DF63) |
 
@@ -38,13 +37,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 4/10 | 4 | Basscon presents Lil Texas | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Sat 1/2 | 3 | Lost In Dreams Presents: ARMNHMR(18+) (FROM OBS OC FESTIVA | House of Blues Anaheim | festival | [link](https://www.ticketmaster.com/lost-in-dreams-presents-armnhmr18-from-anaheim-california-01-02-2027/event/090065468B706282) |
-| Sat 1/2 | 3 | ARMNHMR (18+)- MOVED TO HOUSE OF BLUES ANAHEIM | Observatory Festival Grounds | festival | [link](https://www.ticketmaster.com/armnhmr-18-moved-to-house-of-santa-ana-california-01-02-2027/event/0900649CF4A8321F) |
 
 ## February 2027
 
@@ -130,6 +122,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 5/21 | 4 | Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Ex | Crypto.com Arena | big-venue | [link](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-los-angeles-california-05-21-2027/event/2C00656DB3C11474) |
 | Sat 5/22 | 4 | Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Ex | Crypto.com Arena | big-venue | [link](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-los-angeles-california-05-22-2027/event/2C006570ECFD1353) |
 | Tue 5/25 | 4 | Damien Rice o 25th Anniversary Tour | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/damien-rice-o-25th-anniversary-tour-los-angeles-california-05-25-2027/event/09006549AAA9A6FF) |
+| Fri 5/28 | 4 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/event/09006550C743EB0E) |
 
 ## January 2027
 
@@ -161,6 +154,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/12 | 3 | Jorge Medina | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/jorge-medina-ontario-california-02-12-2027/event/0900651BED2C1C79) |
 | Sat 2/13 | 3 | Los Tucanes De Tijuana | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/los-tucanes-de-tijuana-inglewood-california-02-13-2027/event/090064DEC0F49512) |
 | Sat 2/13 | 3 | Diana Ross - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
+| Sat 2/13 | 3 | Forever In My Soul Valentine's Concert | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/forever-in-my-soul-valentines-concert-ontario-california-02-13-2027/event/090065799B8F537E) |
 | Fri 2/19 | 3 | Conjunto Primavera | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC) |
 | Sat 2/20 | 3 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-20-2027/event/0A006521AE4654FC) |
 | Fri 2/26 | 3 | Morat YEM World Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/morat-yem-world-tour-2027-inglewood-california-02-26-2027/event/090064AFF1A0DF67) |
@@ -215,7 +209,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 1/2 | 2 | Derek Hough Dance For The Holidays | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/derek-hough-dance-for-the-holidays-inglewood-california-01-02-2027/event/0A00655EE548ACB2) |
 | Tue 1/5 | 2 | Styx | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Wed 1/6 | 2 | Styx | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Tue 1/12 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2) |
@@ -316,7 +309,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/1 | 1 | Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Ex | Honda Center | big-venue | [link](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-anaheim-california-05-01-2027/event/0900656CC740F0BE) |
 | Thu 5/20 | 1 | Calvin Harris - North America Tour | Honda Center (Anaheim) | big-venue | [link](https://www.ticketmaster.com/event/09006555CCBD0EA8) |
 | Tue 5/25 | 1 | Gabriel Iglesias - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAA-aF) |
-| Thu 5/27 | 1 | Calvin Harris | Kia Forum (Los Angeles) | big-venue |  |
+| Thu 5/27 | 1 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-27-2027/event/09006548BAD7CE5D) |
 
 ## February 2027
 

@@ -50,43 +50,6 @@
       "enriched_at": "2026-08-30T12:33:02",
       "enriched_tier": "full"
     },
-    "33e5af58ccce": {
-      "id": "33e5af58ccce",
-      "type": "club",
-      "subgenres": [
-        "hard-techno"
-      ],
-      "label_orbit": [
-        "AGONY",
-        "Riot Tapes"
-      ],
-      "energy": "peak / hard techno",
-      "setting": "club",
-      "vibe": [
-        "afterhours"
-      ],
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Luciid",
-          "note": "Irish producer (Luke Pollock) and founder of the AGONY imprint — a genuine Beatport-charting schranz/hard-techno name; sets typically build from groove into 145-150bpm techno before tipping into schranz."
-        },
-        {
-          "name": "Callush",
-          "note": "Berlin-based producer (Carolina Z.) running her own label Riot Tapes — dark industrial techno shot through with EBM and trance, a real fixture on the European hard-techno circuit (DGTL, Mixmag Germany features)."
-        }
-      ],
-      "curator_note": "Hard techno/schranz isn't the core lane, but Luciid and Callush are both legit names in that world — this is the booking for the rare night you want the harder, faster end of European techno instead of groove.",
-      "description": "Afterhours hard-techno/schranz night at Exchange LA with touring acts Luciid and Callush, 10pm-3am.",
-      "confidence": "medium",
-      "enriched_at": "2026-09-20T12:36:26",
-      "enriched_tier": "full"
-    },
     "535f6e34e59c": {
       "id": "535f6e34e59c",
       "type": "club",
@@ -222,34 +185,6 @@
       "description": "John Summit headlines his CTRL Escape Tour solo at the LA Memorial Coliseum; no supporting acts listed yet.",
       "confidence": "high",
       "enriched_at": "2026-09-27T04:37:11",
-      "enriched_tier": "full"
-    },
-    "4edb53aea20f": {
-      "id": "4edb53aea20f",
-      "type": "club",
-      "subgenres": [
-        "tech-house",
-        "deep-house"
-      ],
-      "label_orbit": [
-        "Diynamic"
-      ],
-      "energy": "groove / sunset-into-night",
-      "setting": "outdoor",
-      "sounds_like": [],
-      "card": {
-        "draw": 2,
-        "rarity": 1,
-        "lineup_depth": 0
-      },
-      "artist_notes": [],
-      "curator_note": "A proper street takeover, not a club date — Solomun closing down Hollywood Blvd for a sunset-into-night open-air set is a different animal than his usual room booking, and he's exactly the deep/tech-house all-rounder this lane is built around.",
-      "description": "Solomun plays a street-closure open-air set on Hollywood Blvd, 5pm-11pm.",
-      "confidence": "high",
-      "vibe": [
-        "sunset"
-      ],
-      "enriched_at": "2026-09-28T12:42:19",
       "enriched_tier": "full"
     },
     "9b53596f2eb9": {
@@ -469,304 +404,6 @@
       "confidence": "high",
       "enriched_at": "2026-10-18T12:15:34",
       "enriched_tier": "full"
-    },
-    "ed0972c5b32f": {
-      "id": "ed0972c5b32f",
-      "description": "Nu Moda and LED party at Gallagher Square in San Diego with Max Styler, Hot Since 82 and Scenarios, house, 5pm to 11pm, $65-70.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "e84da5e66d23": {
-      "id": "e84da5e66d23",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "techno",
-        "garage",
-        "breakbeat"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 0
-      },
-      "artist_notes": [
-        {
-          "name": "O'flynn",
-          "note": "UK producer/DJ known for a sweaty house, garage and breaks sound."
-        }
-      ],
-      "curator_note": "O'flynn plays a UK-flavored mix of house, garage and breaks, and the small Sound room suits it. It's a good pick for a dancing night.",
-      "description": "O'flynn at Sound Nightclub, a house, UK garage and breaks set.",
-      "confidence": "low",
-      "enriched_at": "2026-11-09T13:19:43",
-      "enriched_tier": "full"
-    },
-    "491ec6158b40": {
-      "id": "491ec6158b40",
-      "description": "Nu Moda San Diego party at Gallagher Square with Max Styler, Hot Since 82 and Scenarios, house, 5pm to 11pm, $65-70.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "a6e4093401c6": {
-      "id": "a6e4093401c6",
-      "description": "Recurring weekly Saturday instrumental jazz quartet with guests at The Dresden in Los Feliz, 9:15pm to 12:15am, no cover.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "medium"
-    },
-    "81cb978ede1a": {
-      "id": "81cb978ede1a",
-      "description": "Izzy Vadim with Chango and Crysomemore at a TBA LA location, dubstep-listed, 9pm to 4am, $37-43 via Posh.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "medium"
-    },
-    "fcfed76d078c": {
-      "id": "fcfed76d078c",
-      "description": "Italian producer Benny Benassi DJ set at Academy Nightclub in Hollywood, 10pm to 3am, tickets from $40.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "5fa41bd625f5": {
-      "id": "5fa41bd625f5",
-      "description": "Hippie Death Cult, a punk and rock band, plays Permanent Records Roadhouse in Cypress Park, 9pm, $15.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "3da46e9a5087": {
-      "id": "3da46e9a5087",
-      "description": "Mexican singer Cristian Castro live at the Peacock Theater in DTLA, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "b0520f648d94": {
-      "id": "b0520f648d94",
-      "description": "Dweezil Zappa's DZ20 Like Father, Like Son show at the Orpheum Theatre in DTLA, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "1715de1d8991": {
-      "id": "1715de1d8991",
-      "description": "Bone Thugs-N-Harmony at The Belasco in DTLA, 7pm. All-ages, standing-room-only venue.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "f4326c236ccf": {
-      "id": "f4326c236ccf",
-      "description": "Toxicity, a System of a Down tribute, with Be Quiet and Drive and Pimp Bizkit at Garden Amp in Garden Grove, 5:30pm. Saturday show only.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "da519fd6d0fc": {
-      "id": "da519fd6d0fc",
-      "description": "Hip-hop show with The Grouch and Eligh featuring Amp Live and Brother Ali at The Glass House in Pomona, 8pm, $39.21.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "43c7175f434d": {
-      "id": "43c7175f434d",
-      "description": "Danny Avila big-room house night at Time Nightclub in Costa Mesa, 10pm to 1:30am, $23+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "854a6942dd3d": {
-      "id": "854a6942dd3d",
-      "description": "Rock show by Caitlin Byk at The Moroccan Lounge in the Arts District, all ages, doors 6:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "4c53d5f7fc9f": {
-      "id": "4c53d5f7fc9f",
-      "description": "Infectious Grooves play a show at the Fonda Theatre in Hollywood, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "003af65c872b": {
-      "id": "003af65c872b",
-      "description": "Latin music festival-style bill starting noon with Anuel AA, Manuel Turizo and Grupo Frontera; the listed venue is unclear.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "low"
-    },
-    "5dcf5dc8b191": {
-      "id": "5dcf5dc8b191",
-      "description": "Metal tour stop for Imminence at The Wiltern, 6pm, with Dying Wish and Gaerea.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "fa45a15653f3": {
-      "id": "fa45a15653f3",
-      "description": "Bassrush-presented electronic show at The Torch at the LA Coliseum, 6pm, 18+, with Ray Volpe, PEEKABOO and Tisoki.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "30c088592749": {
-      "id": "30c088592749",
-      "type": "stage",
-      "subgenres": [],
-      "label_orbit": [],
-      "energy": "listening",
-      "setting": "theater",
-      "sounds_like": [],
-      "card": {
-        "draw": 2,
-        "rarity": 0,
-        "lineup_depth": 0,
-        "vibes": [
-          "queer"
-        ]
-      },
-      "artist_notes": [],
-      "curator_note": "Cole Escola's Tony-winning Broadway farce, in which Mary Todd Lincoln is a washed-up would-be cabaret star, is fast and absurd, and the touring run has been selling well. Funny and camp as hell, though it's very much a queer comedy-theater night, not a music one.",
-      "description": "Touring production of Cole Escola's Broadway comedy Oh, Mary!, a camp farce about Mary Todd Lincoln, at the Ahmanson Theatre.",
-      "confidence": "medium",
-      "enriched_at": "2026-11-24T13:20:43",
-      "enriched_tier": "full"
-    },
-    "34f9308eb009": {
-      "id": "34f9308eb009",
-      "description": "Rapper OhGeesy performs at Shrine Expo Hall in University Park, 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "2cc2df6db2f7": {
-      "id": "2cc2df6db2f7",
-      "description": "Performance-art piece Destiny of Desire at the Mark Taper Forum (Music Center), 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "medium"
-    },
-    "6d7e64cd3281": {
-      "id": "6d7e64cd3281",
-      "description": "Jonathan Lee performs at Yaamava Theater in Highland, 8pm, 21+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "9a2835bfc5ae": {
-      "id": "9a2835bfc5ae",
-      "description": "Country and rock bill with Venice and Pine Mountain Logs at The Canyon in Agoura Hills, 8:30pm; under-18s need an adult.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "6d3bf5c6c7b7": {
-      "id": "6d3bf5c6c7b7",
-      "description": "Time Warp LA event at Ace Mission Studios, noon; the listing gives little more detail.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "low"
-    },
-    "94661f25815e": {
-      "id": "94661f25815e",
-      "description": "Band Deviates play the Troubadour in West Hollywood, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "ea9e1ec9cc56": {
-      "id": "ea9e1ec9cc56",
-      "description": "West Coast hip-hop show at Toyota Arena in Ontario, 7pm, with The Game, Mack 10, Kurupt, Luniz and MC Eiht.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "bb7da256fb2b": {
-      "id": "bb7da256fb2b",
-      "description": "Saturday drag brunch at Hamburger Mary's in West Hollywood, 2:30pm, with the Brunchettes.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "e7f60f569a10": {
-      "id": "e7f60f569a10",
-      "description": "Rush tribute band Mood Lifters at Alva's Showroom in San Pedro; the listing gives no start time.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "6329c084604e": {
-      "id": "6329c084604e",
-      "description": "Soul and R&B package tour (WAR, The Whispers, The Chi-Lites, Barbara Mason) at the Long Beach Arena, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "7f643b7958c9": {
-      "id": "7f643b7958c9",
-      "description": "Stand-up comedy by Aries Spears at the Ontario Improv, 9:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "3712988829d5": {
-      "id": "3712988829d5",
-      "description": "Protege Performing Arts presents The Nutcracker ballet at the Scherr Forum in Thousand Oaks, 6pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "8e376a2f1c65": {
-      "id": "8e376a2f1c65",
-      "description": "Free Afrobeats party at The Palm & The Pine, 10pm, billed as a Friendsgiving edition.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "0dd96abff0c1": {
-      "id": "0dd96abff0c1",
-      "description": "Rock show by The Altons at House of Blues Anaheim, 7pm, all ages, standing room.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "7063d79cbd91": {
-      "id": "7063d79cbd91",
-      "description": "Rock bill with Surely Tempo and Chicano Mosh at The Observatory in Santa Ana, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "ef14af26dd64": {
-      "id": "ef14af26dd64",
-      "description": "Rock show by Thoughts On Bowling at the Constellation Room in Santa Ana, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "f5b4d82822b9": {
-      "id": "f5b4d82822b9",
-      "description": "Los Gemelos de Sinaloa on tour at the Honda Center in Anaheim, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
-    },
-    "c1490f651874": {
-      "id": "c1490f651874",
-      "description": "Comedian and hypnotist Don Barnhart at Pechanga Resort Casino in Temecula, 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-24T12:15:38",
-      "confidence": "high"
     },
     "5347eef3e4c4": {
       "id": "5347eef3e4c4",
@@ -1047,20 +684,6 @@
       "enriched_at": "2026-11-26T13:21:33",
       "enriched_tier": "full"
     },
-    "30359c92ba50": {
-      "id": "30359c92ba50",
-      "description": "Recurring weekly farmers market at 3700 Sunset Blvd in Silver Lake; listed hours are Tue 1:30 to 7pm and Sat 8am to 1:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-25T12:17:37",
-      "confidence": "high"
-    },
-    "327292d69a36": {
-      "id": "327292d69a36",
-      "description": "Recurring indie vintage, vinyl and handmade flea in Atwater Village (moved from Micheltorena in 2026), free entry, Fri to Sun; post-move hours need verifying.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-25T12:17:37",
-      "confidence": "medium"
-    },
     "7c87b5a71858": {
       "id": "7c87b5a71858",
       "description": "Live rock show at The Redwood Bar and Grill in DTLA, 8pm.",
@@ -1154,10 +777,23 @@
     },
     "d805c031bba6": {
       "id": "d805c031bba6",
-      "description": "Smorgasburg LA open-air food-vendor market at ROW DTLA, Sundays 10am to 4pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-31T12:22:53",
-      "confidence": "high"
+      "type": "market",
+      "subgenres": [],
+      "label_orbit": [],
+      "energy": "daytime",
+      "setting": "outdoor",
+      "sounds_like": [],
+      "card": {
+        "draw": 1,
+        "rarity": 0,
+        "lineup_depth": 0
+      },
+      "artist_notes": [],
+      "curator_note": "Weekly Sunday food market at ROW DTLA. It's a reliable lazy-afternoon plan and easy to pair with a record-shop or flea stop nearby.",
+      "description": "Sunday open-air food-vendor market at ROW DTLA, 10am to 4pm.",
+      "confidence": "high",
+      "enriched_at": "2026-11-29T13:22:56",
+      "enriched_tier": "full"
     },
     "38a67b7f0f0c": {
       "id": "38a67b7f0f0c",
@@ -1215,20 +851,6 @@
       "enriched_at": "2026-10-31T12:22:53",
       "confidence": "medium"
     },
-    "5a8bd49fd38b": {
-      "id": "5a8bd49fd38b",
-      "description": "Morning repertory screening of the Western Station West at the Vista Theater in Los Feliz.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-27T12:23:37",
-      "confidence": "medium"
-    },
-    "5e581cd8b0d7": {
-      "id": "5e581cd8b0d7",
-      "description": "Late-night repertory screening of Grindhouse at the Vista Theater in Los Feliz, 10:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-27T12:23:37",
-      "confidence": "medium"
-    },
     "380031403a78": {
       "id": "380031403a78",
       "description": "Morning repertory screening of the Western Station West at the Vista Theater in Los Feliz.",
@@ -1267,20 +889,6 @@
     "b496e5865664": {
       "id": "b496e5865664",
       "description": "All-ages hip-hop show by Babyfxce E on 'The Xperience Tour' at The Belasco in DTLA, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-27T12:23:37",
-      "confidence": "high"
-    },
-    "482627fdc667": {
-      "id": "482627fdc667",
-      "description": "Matinee repertory screening of Batman Returns at the New Beverly Cinema in Fairfax, 2pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-27T12:23:37",
-      "confidence": "high"
-    },
-    "a29d6a00d8c7": {
-      "id": "a29d6a00d8c7",
-      "description": "Late-night repertory screening of Once Upon a Time in... Hollywood at the New Beverly Cinema in Fairfax, 11:59pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-10-27T12:23:37",
       "confidence": "high"
@@ -1516,13 +1124,6 @@
       "enriched_at": "2026-10-29T12:37:35",
       "confidence": "high"
     },
-    "1bc7c74a181a": {
-      "id": "1bc7c74a181a",
-      "description": "AZ Chike performs at The Roxy in West Hollywood (11/28, 9pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-29T12:37:35",
-      "confidence": "high"
-    },
     "243a97f228ef": {
       "id": "243a97f228ef",
       "description": "Florrie with Madeleine Mayi at Gold Diggers in East Hollywood (12/2, 7pm), $23.28.",
@@ -1592,13 +1193,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-10-29T12:37:35",
       "confidence": "low"
-    },
-    "f378a1cec712": {
-      "id": "f378a1cec712",
-      "description": "Penniback x Goomr presents Hurt Hawks, Tzar Bomba and Velvateen at The Love Song, Sat 11/28; doors 7pm, $10.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-10-29T12:37:35",
-      "confidence": "high"
     },
     "021e11fefcab": {
       "id": "021e11fefcab",
@@ -2634,20 +2228,6 @@
       "enriched_at": "2026-11-01T13:19:05",
       "confidence": "high"
     },
-    "559bb4d127cb": {
-      "id": "559bb4d127cb",
-      "description": "18+ hardstyle show with KROWDEXX at Globe Theatre in LA, 9pm, $23-28+, presented by WA$TED x TRINITY.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-01T13:19:05",
-      "confidence": "high"
-    },
-    "d3fd19868ead": {
-      "id": "d3fd19868ead",
-      "description": "Hip-hop show by Ohgeesy at Shrine Auditorium and Expo Hall, 9pm, $70, presented by Goldenvoice.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-01T13:19:05",
-      "confidence": "high"
-    },
     "afc902207067": {
       "id": "afc902207067",
       "description": "Club night titled Guitar Hero | Club Decades at Boardner's by La Belle, 10pm; listing details are thin.",
@@ -3232,20 +2812,6 @@
       "enriched_at": "2026-11-01T13:19:05",
       "confidence": "high"
     },
-    "7bec3c6bbbdb": {
-      "id": "7bec3c6bbbdb",
-      "description": "Unrestricted, a 9pm to 3am multigenre EDM and drum and bass night headlined by SLASR at Avalon Hollywood; tickets $12 to $34.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-02T13:56:25",
-      "confidence": "high"
-    },
-    "c492a989c772": {
-      "id": "c492a989c772",
-      "description": "Blond In Car, a 7pm live music show at Zebulon in Frogtown; tickets $22.77.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-02T13:56:25",
-      "confidence": "high"
-    },
     "60c31f2fef4c": {
       "id": "60c31f2fef4c",
       "description": "Telemakus album release show for Eight Ring Revival at 2220 Arts + Archives in Historic Filipinotown, 8pm; tickets $16.85.",
@@ -3323,29 +2889,6 @@
       "enriched_at": "2026-11-02T13:56:25",
       "confidence": "high"
     },
-    "e6f9a900adab": {
-      "id": "e6f9a900adab",
-      "type": "club",
-      "subgenres": [
-        "indie",
-        "electronic"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 0
-      },
-      "artist_notes": [],
-      "curator_note": "Easy Saturday if you want sing-along indie and dance-floor crossover in Echo Park at $21. It's a recurring party, so treat it as a fun fallback, not a destination.",
-      "description": "Recurring indie rock and electronic dance party at the Echoplex, 9pm, 21+.",
-      "confidence": "medium",
-      "enriched_at": "2026-11-22T13:20:58",
-      "enriched_tier": "full"
-    },
     "72caf56d5687": {
       "id": "72caf56d5687",
       "description": "Dub night, Dub Meeting Rub A Dub Dance #4, with The Scientist and Papa Michigan (8pm, venue TBA, via RA).",
@@ -3387,13 +2930,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-03T13:18:31",
       "confidence": "high"
-    },
-    "e7199dcc0658": {
-      "id": "e7199dcc0658",
-      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at the New Beverly Cinema in Fairfax (7pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-03T13:18:31",
-      "confidence": "medium"
     },
     "6997fc406b88": {
       "id": "6997fc406b88",
@@ -3524,13 +3060,6 @@
       "enriched_at": "2026-11-03T13:18:31",
       "confidence": "high"
     },
-    "755c251206d6": {
-      "id": "755c251206d6",
-      "description": "Holiday stage production of A Christmas Carol at A Noise Within in Pasadena, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-03T13:18:31",
-      "confidence": "high"
-    },
     "8fd3f32e78f4": {
       "id": "8fd3f32e78f4",
       "description": "Holiday stage production of A Christmas Carol at A Noise Within in Pasadena, 7pm.",
@@ -3640,18 +3169,6 @@
       "confidence": "low",
       "enriched_at": "2026-11-07T13:14:21",
       "enriched_tier": "full"
-    },
-    "475203720f63": {
-      "id": "475203720f63",
-      "description": "2N1T3 CYBERANGEL night, part 2 (#08.1), at 2n1t3 HQ with VILENA and VAP1D, 10pm start.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-04T13:19:39"
-    },
-    "9d2c9d5e4908": {
-      "id": "9d2c9d5e4908",
-      "description": "Repertory screening of Paradise Alley at the Vista Theater in Los Feliz, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-04T13:19:39"
     },
     "89fb3d7a6a0d": {
       "id": "89fb3d7a6a0d",
@@ -3773,30 +3290,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-04T13:19:39"
     },
-    "710548127dfe": {
-      "id": "710548127dfe",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "acid",
-        "disco"
-      ],
-      "label_orbit": [],
-      "energy": "peak / afterhours",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [],
-      "curator_note": "Midnight-to-5am with the location still under wraps, and the genre tags (acid, italo, house) are the right kind of mess for a Saturday that runs late. I don't know this lineup well enough to vouch for it, so it's a bet on the party and the vibe, not the names.",
-      "description": "Late-night downtown party, 11:59pm to 5am at a venue still to be announced, billed as acid, italo disco and house.",
-      "confidence": "low",
-      "enriched_at": "2026-11-06T13:17:33",
-      "enriched_tier": "full"
-    },
     "c8c9fe763d9e": {
       "id": "c8c9fe763d9e",
       "type": "club",
@@ -3819,51 +3312,6 @@
       "enriched_at": "2026-11-08T13:16:10",
       "enriched_tier": "full"
     },
-    "13777f3fc475": {
-      "id": "13777f3fc475",
-      "type": "club",
-      "subgenres": [
-        "techno",
-        "experimental"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 1,
-        "vibes": [
-          "b2b"
-        ]
-      },
-      "artist_notes": [
-        {
-          "name": "Vilena",
-          "note": "LA DJ/producer playing groovy, driving techno with a progressive edge."
-        }
-      ],
-      "curator_note": "A deep local underground bill with a Warclaw B2B Alessio set, at a cheap or free-RSVP price. It ends at 2am, so it's a good start before going elsewhere.",
-      "description": "2N1T3's Cyberangel Pt.2 techno and experimental night at an East 6th St space with five local acts.",
-      "confidence": "medium",
-      "enriched_at": "2026-11-15T13:18:55",
-      "enriched_tier": "full"
-    },
-    "5c3cc8a9049d": {
-      "id": "5c3cc8a9049d",
-      "description": "Masked Superstar Events show at the Flyway in Pomona, 8pm, with Tania Cassette, Casa de Brujas, Sisters of Black Mountain and DJ Eser.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-05T13:18:04",
-      "confidence": "high"
-    },
-    "e7d1ab9d913d": {
-      "id": "e7d1ab9d913d",
-      "description": "Detention with DJ Naeem at Sid The Cat Auditorium in South Pasadena, starting 5pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-05T13:18:04",
-      "confidence": "medium"
-    },
     "782a3396e5ca": {
       "id": "782a3396e5ca",
       "description": "Black Book Records 'Untitled' night at Reframe Studios Indoors in Los Angeles, 10pm to 3am.",
@@ -3874,13 +3322,6 @@
     "ec480f0d8c4b": {
       "id": "ec480f0d8c4b",
       "description": "Lightstruck: The Film Strip, a 16mm film program on the medium as subject, at 2220 Arts + Archives in Historic Filipinotown, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-05T13:18:04",
-      "confidence": "medium"
-    },
-    "3de8dc0563a0": {
-      "id": "3de8dc0563a0",
-      "description": "Cletus Strap with Rockitneedspace, 12kgotti and Denyah at The Echo in Echo Park, starting 7pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-05T13:18:04",
       "confidence": "medium"
@@ -3976,13 +3417,6 @@
       "enriched_at": "2026-11-05T13:18:04",
       "confidence": "high"
     },
-    "cb5044dd3d6c": {
-      "id": "cb5044dd3d6c",
-      "description": "Soundwave presents The Step Brothers at Community Berlin: a seven-hour extended set with Borak B2B Ray Kash, 11pm to 6am.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-05T13:18:04",
-      "confidence": "high"
-    },
     "165f87f09602": {
       "id": "165f87f09602",
       "description": "HOW THE GRINCH STOLE RIDDIM at The Catwalk Club, an 18+ riddim night with a 360-degree experience; free entry with an RSVP and a toy donation.",
@@ -4066,13 +3500,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-05T13:18:04",
       "confidence": "low"
-    },
-    "ef183651dd81": {
-      "id": "ef183651dd81",
-      "description": "Breakthru Entertainment show at The Parish at House of Blues Anaheim; all-ages general admission standing show, doors 6:30pm, support TBD.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-05T13:18:04",
-      "confidence": "high"
     },
     "0a0f74d0c527": {
       "id": "0a0f74d0c527",
@@ -4185,13 +3612,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-07T13:14:21",
       "confidence": "high"
-    },
-    "d806e751aab4": {
-      "id": "d806e751aab4",
-      "description": "Live show at Sid The Cat Auditorium in South Pasadena, 8pm, $28.31.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-07T13:14:21",
-      "confidence": "medium"
     },
     "acfa297b04bf": {
       "id": "acfa297b04bf",
@@ -4543,13 +3963,6 @@
       "enriched_at": "2026-11-07T13:14:21",
       "confidence": "high"
     },
-    "356ef524cbaf": {
-      "id": "356ef524cbaf",
-      "description": "Free We Love Kandy 2027 artist, creative and vendor booking meeting at Avalon Hollywood (6:30pm) for the rave festival's team.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-07T13:14:21",
-      "confidence": "high"
-    },
     "1c1f6f791e05": {
       "id": "1c1f6f791e05",
       "description": "Theatre production, Rapunzel and Her Holiday Wish, by 5 Star Theatricals at the Scherr Forum in Thousand Oaks (7pm).",
@@ -4880,13 +4293,6 @@
       "enriched_at": "2026-11-07T13:14:29",
       "confidence": "medium"
     },
-    "7b78497fb969": {
-      "id": "7b78497fb969",
-      "description": "Free Prince Night dance party (10pm) at Zebulon in Frogtown.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-07T13:14:29",
-      "confidence": "high"
-    },
     "db566cc87751": {
       "id": "db566cc87751",
       "description": "Diego Gaeta + Friends: The Less We Planned, a screening followed by a concert (8pm) at 2220 Arts + Archives in Historic Filipinotown, $22.",
@@ -5037,13 +4443,6 @@
     "a2ee292a2d0c": {
       "id": "a2ee292a2d0c",
       "description": "Big Boy's Comedy Fiesta, a 21+ comedy show (8pm) at Yaamava Theater in Highland with Tiffany Haddish, Paul Rodriguez and Montell Jordan.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-07T13:14:29",
-      "confidence": "high"
-    },
-    "6968ca5f1c78": {
-      "id": "6968ca5f1c78",
-      "description": "Las Cafeteras show (9pm) at Ventura Music Hall in Ventura.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-07T13:14:29",
       "confidence": "high"
@@ -5562,20 +4961,6 @@
       "enriched_at": "2026-11-15T13:18:55",
       "enriched_tier": "full"
     },
-    "f362c3b1ece9": {
-      "id": "f362c3b1ece9",
-      "description": "Thanksgiving-edition house party at The Bullet Bar in North Hollywood, 9pm to 2am, with The Perry Twins.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-09T13:19:38",
-      "confidence": "high"
-    },
-    "5f263f3cf5b9": {
-      "id": "5f263f3cf5b9",
-      "description": "Rock show at The Redwood Bar and Grill in DTLA starting 8pm; no lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-09T13:19:38",
-      "confidence": "medium"
-    },
     "8e1d116caecd": {
       "id": "8e1d116caecd",
       "description": "Free-with-RSVP rooftop day party at Somewhere Special, 3pm to 9pm, with Juan Buitrago and tenSpeed; progressive and deep house.",
@@ -5780,13 +5165,6 @@
       "enriched_at": "2026-11-14T13:23:36",
       "enriched_tier": "full"
     },
-    "08630f1bfaf9": {
-      "id": "08630f1bfaf9",
-      "description": "35mm repertory screening of The Further Mis-Adventures of Cliff Booth at the Vista Theater in Los Feliz, Sat 11/28, with a 10:30pm showtime among several.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-10T13:19:30",
-      "confidence": "high"
-    },
     "90307f16e3e5": {
       "id": "90307f16e3e5",
       "description": "35mm repertory screening of The Further Mis-Adventures of Cliff Booth at the Vista Theater in Los Feliz, Sat 12/5 at 6:45pm.",
@@ -5856,13 +5234,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-10T13:19:30",
       "confidence": "high"
-    },
-    "32f0d5c67a68": {
-      "id": "32f0d5c67a68",
-      "description": "Webcore rave run by My Space Party (9pm-2am, $15, venue TBA) with 50Puppy, Z3R0Grrl, Starcat and Xokatscratch on hyperpop and hard dance.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-10T13:19:30",
-      "confidence": "medium"
     },
     "318f33d09c42": {
       "id": "318f33d09c42",
@@ -6211,13 +5582,6 @@
       "enriched_at": "2026-11-15T13:18:55",
       "enriched_tier": "full"
     },
-    "0e72a492f2cb": {
-      "id": "0e72a492f2cb",
-      "description": "Warehouse electronic night at a private DTLA warehouse listed as Closer Test, with TMFD on the bill.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-12T13:19:41",
-      "confidence": "low"
-    },
     "43121b27757d": {
       "id": "43121b27757d",
       "description": "Night Bass All Stars, a tech-house club night at Sound Nightclub in Hollywood; no lineup listed.",
@@ -6446,29 +5810,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-12T13:19:41"
     },
-    "22b5b07ea9e5": {
-      "id": "22b5b07ea9e5",
-      "type": "club",
-      "subgenres": [
-        "tech-house",
-        "minimal"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": null,
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 0
-      },
-      "artist_notes": [],
-      "curator_note": "A recurring Nightshift tech-house night in Hollywood with a free-RSVP window before 11pm. No lineup is posted, so it's cheap to try and hard to rank higher.",
-      "description": "Blind Tiger tech-house and minimal night at The Room in Hollywood, 9pm-2am; free with RSVP before 11pm, otherwise $23.",
-      "confidence": "low",
-      "enriched_at": "2026-11-16T13:18:03",
-      "enriched_tier": "full"
-    },
     "d3b72954b3db": {
       "id": "d3b72954b3db",
       "description": "House night at Sound Nightclub in Hollywood, 10pm-2:30am, with Tommy Phillips.",
@@ -6479,13 +5820,6 @@
     "f0d398a87dab": {
       "id": "f0d398a87dab",
       "description": "House and bass house night at Academy Nightclub in Hollywood, 10pm-3am, with Marten Horger, DJ Susan, Gold Lemonade and Dayze.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
-    "639324e589a9": {
-      "id": "639324e589a9",
-      "description": "Live show at The Smell in DTLA, 8pm, with Badsoma, Baja Ajax and The Microblades; $10 advance, $12 at the door.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-13T13:32:39",
       "confidence": "high"
@@ -6550,48 +5884,6 @@
     "20422e588585": {
       "id": "20422e588585",
       "description": "Hard techno and EDM night at a TBA Los Angeles venue, 10pm-3am, with Xvirad, Flowr, Xoxo, Rave God and Deb Skellington; free with RSVP before 11:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
-    "06a89d13bb7e": {
-      "id": "06a89d13bb7e",
-      "description": "Her Sessions' first-anniversary open street-dance session at Junior High in Glendale, with guest DJs, vendors and battles; all ages, $10.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
-    "3a26a055754b": {
-      "id": "3a26a055754b",
-      "description": "Jazz, soul and funk with vocalist Amy Keys and band at Vibrato Grill Jazz in Bel Air.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
-    "1c9375ccfe16": {
-      "id": "1c9375ccfe16",
-      "description": "Mimi Roman with The Dave & Deke Combo, a folk-leaning bill at McCabe's Guitar Shop in Santa Monica, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "medium"
-    },
-    "a63c66f9bc58": {
-      "id": "a63c66f9bc58",
-      "description": "Live show by Hemmens Band at Harvelle's in Santa Monica, 9:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "medium"
-    },
-    "455c5cf58a55": {
-      "id": "455c5cf58a55",
-      "description": "Devin Daniels and Julien Knowles Quartet with Jermaine Paul and Christian Euman, two jazz sets at Sam First in Westchester.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
-    "fd913b286814": {
-      "id": "fd913b286814",
-      "description": "Tribute to the Buena Vista Social Club by the Arsenio Rodriguez Project at The Venice West in Venice, 8pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-13T13:32:39",
       "confidence": "high"
@@ -7044,13 +6336,6 @@
       "enriched_at": "2026-11-13T13:32:39",
       "confidence": "high"
     },
-    "f653fa383126": {
-      "id": "f653fa383126",
-      "description": "Walk-in clay workshop at Junior High (Glendale): 2 hours with 2 lbs of clay and tools; $25, ages 12+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-13T13:32:39",
-      "confidence": "high"
-    },
     "741eb8ca69f9": {
       "id": "741eb8ca69f9",
       "description": "Salsa DJ brunch at The Venice West, 11am.",
@@ -7261,38 +6546,6 @@
       "enriched_at": "2026-11-13T13:32:39",
       "confidence": "high"
     },
-    "c126e4835056": {
-      "id": "c126e4835056",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "disco"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Tavish",
-          "note": "Venice-native LA warehouse DJ, Grammy-winning producer as half of Sid Roams; industrial disco and acid house."
-        },
-        {
-          "name": "Xica Soul",
-          "note": "LA DJ and radio host (Artform, KQBH); soul, funk and house."
-        }
-      ],
-      "curator_note": "Marked postponed, so check the new status before planning anything. When it runs it is a long 10-to-7 location-TBA night with a solid LA warehouse crew plus a UK guest.",
-      "description": "Postponed all-night body wave party, location TBA, with UK guest Jonny Rock and LA selectors.",
-      "confidence": "low",
-      "enriched_at": "2026-11-14T13:23:36",
-      "enriched_tier": "full"
-    },
     "f03660cbcfd0": {
       "id": "f03660cbcfd0",
       "type": "club",
@@ -7333,38 +6586,6 @@
       "curator_note": "A stacked, DJ-first New Year's Eve at the Belasco, with Chris Cruse back from Berlin and the LA house heavyweights behind him. Ticket range is wide, so watch the tier you land on.",
       "description": "Category Vol. 004 Decadence NYE at the Belasco Theater, a multi-DJ house and techno New Year's party.",
       "confidence": "medium",
-      "enriched_at": "2026-11-14T13:23:36",
-      "enriched_tier": "full"
-    },
-    "7249c90f2036": {
-      "id": "7249c90f2036",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "disco"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Tavish",
-          "note": "Venice-native LA warehouse DJ, Grammy-winning producer as half of Sid Roams; industrial disco and acid house."
-        },
-        {
-          "name": "Xica Soul",
-          "note": "LA DJ and radio host (Artform, KQBH); soul, funk and house."
-        }
-      ],
-      "curator_note": "Looks like the rescheduled version of the postponed body wave, now with Lloydski and Kerry. Venue is still TBA, so treat it as a maybe until it is announced.",
-      "description": "body wave warehouse-style party, location TBA, with Lloydski, Kerry and Tavish b2b Xica Soul.",
-      "confidence": "low",
       "enriched_at": "2026-11-14T13:23:36",
       "enriched_tier": "full"
     },
@@ -7666,20 +6887,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-14T13:23:36",
       "confidence": "medium"
-    },
-    "002757afe613": {
-      "id": "002757afe613",
-      "description": "Grateful Dead brunch session at The Venice West in Venice, 11am.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-14T13:23:36",
-      "confidence": "high"
-    },
-    "fd66390a4642": {
-      "id": "fd66390a4642",
-      "description": "Don Randi and Quest play contemporary jazz at The Baked Potato in Studio City, with Jonathan Dresel on drums.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-14T13:23:36",
-      "confidence": "high"
     },
     "f5a9e2be68b5": {
       "id": "f5a9e2be68b5",
@@ -8309,55 +7516,6 @@
       "enriched_at": "2026-11-15T13:18:55",
       "confidence": "high"
     },
-    "77bc44f04845": {
-      "id": "77bc44f04845",
-      "description": "Vidiots (Eagle Rock) screening of Fatherland, 6:15pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
-    "365cc3a4243e": {
-      "id": "365cc3a4243e",
-      "description": "Vidiots (Eagle Rock) screening of Disney's Fantasia, 12:45pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
-    "f949ddb996b1": {
-      "id": "f949ddb996b1",
-      "description": "Vidiots (Eagle Rock) screening of Wildwood, 3pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "medium"
-    },
-    "faaf79d08318": {
-      "id": "faaf79d08318",
-      "description": "Vidiots (Eagle Rock) screening of Agnès Varda's 1962 film Cléo from 5 to 7, 4:15pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
-    "d3375b5eefb7": {
-      "id": "d3375b5eefb7",
-      "description": "Vidiots (Eagle Rock) screening of Twister, 7pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
-    "18b8fc106ea4": {
-      "id": "18b8fc106ea4",
-      "description": "Vidiots (Eagle Rock) screening of You Can See Everything, 8:45pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "medium"
-    },
-    "8f2086f2331b": {
-      "id": "8f2086f2331b",
-      "description": "Vidiots (Eagle Rock) late screening of Park Chan-wook's 2003 thriller Oldboy, 9:45pm, Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
     "de56cf185157": {
       "id": "de56cf185157",
       "description": "Hip-hop artist SosMula on his Till the Last Star Dies Tour 2026, 7pm at The Echo (Echo Park), via Ticketmaster.",
@@ -8382,13 +7540,6 @@
     "eed9f81ec049": {
       "id": "eed9f81ec049",
       "description": "The Toledo Show, a blues and funk-soul band, at Harvelle's in Santa Monica, 9:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-15T13:18:55",
-      "confidence": "high"
-    },
-    "4e2b6ff1e1dd": {
-      "id": "4e2b6ff1e1dd",
-      "description": "Thanksgiving weekend club night with a DJ lineup at The Circle OC in Huntington Beach, 9pm Sat 11/28.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-15T13:18:55",
       "confidence": "high"
@@ -8673,63 +7824,6 @@
       "enriched_at": "2026-11-16T13:18:03",
       "confidence": "high"
     },
-    "f78d251d834d": {
-      "id": "f78d251d834d",
-      "type": "club",
-      "subgenres": [
-        "tech-house",
-        "house"
-      ],
-      "label_orbit": [],
-      "energy": "groove / all-night",
-      "setting": "club",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 1,
-        "vibes": [
-          "afterhours"
-        ]
-      },
-      "artist_notes": [],
-      "curator_note": "Free tech and funky house that runs 10pm to 6am at Apotheke. The bill is local to me, so the price and the hours are the draw.",
-      "description": "Free tech and funky house night at Apotheke in Chinatown, 10pm to 6am, with Michael Fam, Sir. Roscoe and DJ Shroomie.",
-      "confidence": "low",
-      "enriched_at": "2026-11-22T13:20:58",
-      "enriched_tier": "full"
-    },
-    "3e1a659188a0": {
-      "id": "3e1a659188a0",
-      "type": "club",
-      "subgenres": [
-        "tech-house",
-        "deep-house"
-      ],
-      "label_orbit": [],
-      "energy": "peak / all-night",
-      "setting": "club",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 1,
-        "lineup_depth": 0,
-        "vibes": [
-          "afterhours"
-        ]
-      },
-      "artist_notes": [
-        {
-          "name": "Ray Kash",
-          "note": "LA underground fixture since 2010 (Temple Tuesdays resident), deep house into techno with a New York house lean."
-        }
-      ],
-      "curator_note": "A 10pm-to-6am b2b between Borak and Ray Kash. Kash brings deep, New York-flavored house experience, so the night should run long and patient. It's a local-heads night, not a marquee one.",
-      "description": "Borak b2b Ray Kash, a 10pm-6am tech and deep house night at Community Berlin.",
-      "confidence": "low",
-      "enriched_at": "2026-11-18T13:23:59",
-      "enriched_tier": "full"
-    },
     "019142c9e73b": {
       "id": "019142c9e73b",
       "description": "MILKSHAKE electronic night at Zero Lounge in Los Angeles, starting 10pm.",
@@ -8761,13 +7855,6 @@
     "a7ef20d62a75": {
       "id": "a7ef20d62a75",
       "description": "An evening with Annie Hardy, Biz Strother, and Delilah Wood at The Virgil in East Hollywood, 6pm, ticketed via DICE.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-17T13:15:45",
-      "confidence": "high"
-    },
-    "83f73f56279a": {
-      "id": "83f73f56279a",
-      "description": "Holiday honky-tonk show with Elizabeth Bowersox and Jackie Straw at The Mint in Mid-City, 7pm, ticketed via DICE.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-17T13:15:45",
       "confidence": "high"
@@ -8912,20 +7999,6 @@
       "enriched_at": "2026-11-18T13:23:59",
       "enriched_tier": "full"
     },
-    "cabe0a34fbd8": {
-      "id": "cabe0a34fbd8",
-      "description": "\"Together We Are\" electronic party in DTLA (10pm); no lineup or venue detail listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "low"
-    },
-    "12dfe5afa0ef": {
-      "id": "12dfe5afa0ef",
-      "description": "Electronic afterparty at 129 E 3rd St in DTLA from 11pm, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
     "f65daee839dc": {
       "id": "f65daee839dc",
       "type": "club",
@@ -8974,34 +8047,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-18T13:23:59",
       "confidence": "high"
-    },
-    "d7654e3af7fe": {
-      "id": "d7654e3af7fe",
-      "description": "Mutual Friends afterparty (1am) at 117 Winston St, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "e49941d1b9a5": {
-      "id": "e49941d1b9a5",
-      "description": "\"Friendsgiving Gone Wild\" electronic party (10pm) in Los Angeles; no venue or lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "low"
-    },
-    "6c4f306a519c": {
-      "id": "6c4f306a519c",
-      "description": "\"The Room\" electronic party (10pm) at The Room Hollywood, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "3c48a9b459af": {
-      "id": "3c48a9b459af",
-      "description": "Malfunktion electronic party (11pm) with a surprise guest; venue TBA and details released only after RSVP/approval.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
     },
     "d1d35ed31da8": {
       "id": "d1d35ed31da8",
@@ -9058,48 +8103,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-18T13:23:59",
       "confidence": "medium"
-    },
-    "bea0b255684c": {
-      "id": "bea0b255684c",
-      "description": "\"Home For The Holidays Pt. 1\" electronic party (5pm) at Lovenote, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "d534729cab4f": {
-      "id": "d534729cab4f",
-      "description": "YDN Vibe Sessions (6pm) at 801 Mateo St with YDN, Emsho and King Bulu, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "high"
-    },
-    "6a179b732125": {
-      "id": "6a179b732125",
-      "description": "\"Saturday Night in Little Tokyo\" electronic party (9pm) at Kodama Lounge, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "b9a2122f29f4": {
-      "id": "b9a2122f29f4",
-      "description": "WETHEDREAMENT presents a USC vs UCLA game-day afterparty (9pm) at 1465 Hooper Ave, listed as free.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "6fc3e41d7546": {
-      "id": "6fc3e41d7546",
-      "description": "TRINITY party at The Globe Theatre, 9pm, with Krowdexx on the electronic bill.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
-    "869365d508d9": {
-      "id": "869365d508d9",
-      "description": "\"Пусть говорят\" 21+ club night in Santa Monica, 9pm, with DJ MHNV.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "high"
     },
     "5f726b753b12": {
       "id": "5f726b753b12",
@@ -9255,13 +8258,6 @@
       "enriched_at": "2026-11-18T13:23:59",
       "confidence": "high"
     },
-    "6e38324eba20": {
-      "id": "6e38324eba20",
-      "description": "Industry night at Yost Theater's upstairs Paradise Room in Santa Ana, with a live DJ, live performances, and a private bar, aimed at photographers, videographers, and producers (11/28, 10pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-18T13:23:59",
-      "confidence": "medium"
-    },
     "3be3055a8f79": {
       "id": "3be3055a8f79",
       "description": "Timeloop night at Yost Theater in Santa Ana featuring Chuckie, billed as Dirty Dutch returning (12/4, 10pm).",
@@ -9304,13 +8300,6 @@
       "confidence": "medium",
       "enriched_at": "2026-11-28T13:21:48",
       "enriched_tier": "full"
-    },
-    "c3a9de84ddb5": {
-      "id": "c3a9de84ddb5",
-      "description": "Free Saturday club night 'UTOPIA x REUNITE: Malfunktion' from 11pm with RCKSLVR and a secret headliner; venue listed only as Los Angeles.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-19T13:21:53",
-      "confidence": "medium"
     },
     "764a399e2d3c": {
       "id": "764a399e2d3c",
@@ -9439,15 +8428,16 @@
       "enriched_at": "2026-11-20T13:24:37",
       "enriched_tier": "full"
     },
-    "27b5a1deec12": {
-      "id": "27b5a1deec12",
+    "9b0058f546e6": {
+      "id": "9b0058f546e6",
       "type": "club",
       "subgenres": [
-        "techno"
+        "techno",
+        "house"
       ],
       "label_orbit": [],
       "energy": "peak",
-      "setting": "club",
+      "setting": null,
       "sounds_like": [],
       "card": {
         "draw": 0,
@@ -9458,18 +8448,11 @@
         ]
       },
       "artist_notes": [],
-      "curator_note": "An afterhours at the Lexington with no lineup posted yet. Worth watching for a late announcement, but there's nothing to commit to now.",
-      "description": "Late-night afterhours party at The Lexington in DTLA starting 11pm.",
+      "curator_note": "A recurring 11pm-5am afterhours at The Lexington from the Blind Tiger crew, with no lineup posted. It's free if you RSVP before 1. Worth a late look if you're already out.",
+      "description": "Weekly late-night afterhours (11pm-5am) at The Lexington in DTLA. Free with RSVP before 1, otherwise $23.",
       "confidence": "low",
-      "enriched_at": "2026-11-23T13:21:44",
+      "enriched_at": "2026-11-29T13:22:56",
       "enriched_tier": "full"
-    },
-    "9b0058f546e6": {
-      "id": "9b0058f546e6",
-      "description": "NIGHTSHIFT After Hours, a late electronic night at The Lexington in DTLA, starting 11pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-19T13:21:53",
-      "confidence": "high"
     },
     "d81ea6728f13": {
       "id": "d81ea6728f13",
@@ -9605,13 +8588,6 @@
       "enriched_at": "2026-11-19T13:21:53",
       "confidence": "medium"
     },
-    "1856957d59bc": {
-      "id": "1856957d59bc",
-      "description": "Funky Sole night at Gold Diggers in East Hollywood from 10:30pm on 11/28; the listing names no lineup.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-19T13:21:53",
-      "confidence": "low"
-    },
     "13220ac7ca29": {
       "id": "13220ac7ca29",
       "description": "Electronic DJ set by Shroomdaddy at Sid The Cat Auditorium in South Pasadena from 5pm on 12/1.",
@@ -9696,52 +8672,9 @@
       "enriched_at": "2026-11-19T13:21:53",
       "confidence": "high"
     },
-    "740b08c76805": {
-      "id": "740b08c76805",
-      "type": "club",
-      "subgenres": [
-        "techno"
-      ],
-      "label_orbit": [],
-      "energy": "peak / all-day",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 1,
-        "lineup_depth": 0
-      },
-      "artist_notes": [],
-      "curator_note": "A 17-hour 10-year anniversary with no lineup or venue announced yet. Worth tracking for the reveal, but there's nothing to commit to until then.",
-      "description": "Undr's 10-year anniversary all-day-into-night party in a TBA DTLA location; lineup not yet announced.",
-      "confidence": "low",
-      "enriched_at": "2026-11-21T13:20:53",
-      "enriched_tier": "full"
-    },
-    "5d62be77b781": {
-      "id": "5d62be77b781",
-      "description": "CLOSER x TECHTONIK present THERMAL with Buchecha (LA debut): a hard techno and schranz night from 11:59pm at a DTLA location TBA, $24+, with LONZO and TOKEONETOKA.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-20T13:24:37",
-      "confidence": "high"
-    },
-    "70e5993cd577": {
-      "id": "70e5993cd577",
-      "description": "Furry and anime rave with an art market at The Compound in Commerce, 7pm-2am, $25+; darksynth, techno and bass, with Cywolfe, Wofie and Glowcone.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-20T13:24:37",
-      "confidence": "medium"
-    },
     "e4810ae2b121": {
       "id": "e4810ae2b121",
       "description": "DJ Isaac plays a 10pm-3am hardstyle night at Exchange in DTLA, $15+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-20T13:24:37",
-      "confidence": "high"
-    },
-    "bd0e58c28aba": {
-      "id": "bd0e58c28aba",
-      "description": "DJ Dan (Tijuana Panthers) plays a 5pm show at Sid The Cat Auditorium in South Pasadena, listed on DICE.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-20T13:24:37",
       "confidence": "high"
@@ -9885,38 +8818,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-20T13:24:37",
       "confidence": "medium"
-    },
-    "605e1baa6565": {
-      "id": "605e1baa6565",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "tech-house"
-      ],
-      "label_orbit": [],
-      "energy": "peak / all-night",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Nic Jericho",
-          "note": "Chicago-native, LA-based house DJ who went full time after leaving finance."
-        },
-        {
-          "name": "KNOXDOTMP3",
-          "note": "LA DJ/producer mixing house, ballroom and club sounds; Club Cowboy mix series."
-        }
-      ],
-      "curator_note": "Secret-location, 10pm-to-5am local bill. It's a gamble on the address and the names, but the Chicago-rooted house of Nic Jericho and the club-leaning KNOX make it a decent late-night roll of the dice.",
-      "description": "Location-TBA overnight underground party with a local house and club DJ bill, 10pm to 5am.",
-      "confidence": "low",
-      "enriched_at": "2026-11-21T13:20:53",
-      "enriched_tier": "full"
     },
     "0a9bd9368301": {
       "id": "0a9bd9368301",
@@ -10068,40 +8969,6 @@
       "enriched_at": "2026-11-21T13:20:53",
       "enriched_tier": "full"
     },
-    "5373c76d27fc": {
-      "id": "5373c76d27fc",
-      "type": "club",
-      "subgenres": [
-        "house",
-        "techno",
-        "electro"
-      ],
-      "label_orbit": [
-        "Dirtybird"
-      ],
-      "energy": "peak",
-      "setting": "warehouse",
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 1,
-        "vibes": [
-          "afterhours"
-        ]
-      },
-      "artist_notes": [
-        {
-          "name": "Nikki Nair",
-          "note": "Atlanta producer/DJ mixing techno, electro, breaks and UK bass; Dirtybird and Lobster Theremin releases."
-        }
-      ],
-      "curator_note": "Location-TBA, 4:30am close, Nikki Nair headlining with a Honeydu b2b Jake Mora set in the middle. It's a proper late-night DTLA dance-floor night. Nair's sets run hard and a bit weird, so expect breaks and electro mixed in with the house.",
-      "description": "Braincell Lasertag's late-night DTLA party, location announced later, with Nikki Nair and a Honeydu b2b Jake Mora set.",
-      "confidence": "medium",
-      "enriched_at": "2026-11-21T13:20:53",
-      "enriched_tier": "full"
-    },
     "6d59de03d1c0": {
       "id": "6d59de03d1c0",
       "type": "club",
@@ -10246,10 +9113,19 @@
       "enriched_at": "2026-11-22T13:20:58",
       "enriched_tier": "full"
     },
-    "9a85f81e6e8f": {
-      "id": "9a85f81e6e8f",
+    "b155dd2a9a57": {
+      "id": "b155dd2a9a57",
+      "description": "Hard-dance night (Hard Rush) in DTLA with Joey Riot, Lexxyjax, Blu, DJ Flapjack, Kitsch and Rize, 10pm-5am; tickets $22-32.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-21T13:20:53",
+      "confidence": "high"
+    },
+    "0b331bc772f6": {
+      "id": "0b331bc772f6",
       "type": "club",
-      "subgenres": [],
+      "subgenres": [
+        "techno"
+      ],
       "label_orbit": [],
       "energy": "peak",
       "setting": "warehouse",
@@ -10260,25 +9136,11 @@
         "lineup_depth": 0
       },
       "artist_notes": [],
-      "curator_note": "A free late-night Posh party at an undisclosed DTLA location tonight, with no lineup posted. Only worth it if you're already out and have the address.",
-      "description": "Free late-night electronic party in DTLA with the venue and lineup unannounced.",
+      "curator_note": "Location-TBA party out in Corona, an hour-plus from Silver Lake, from the Rush x Los Perros promoters. I couldn't verify the lineup's sound, and the drive is a real cost.",
+      "description": "Rush x Los Perros late-night party (11pm-5am) at a TBA venue in Corona, via Posh. $12-30.",
       "confidence": "low",
-      "enriched_at": "2026-11-28T13:21:48",
+      "enriched_at": "2026-11-29T13:22:56",
       "enriched_tier": "full"
-    },
-    "b155dd2a9a57": {
-      "id": "b155dd2a9a57",
-      "description": "Hard-dance night (Hard Rush) in DTLA with Joey Riot, Lexxyjax, Blu, DJ Flapjack, Kitsch and Rize, 10pm-5am; tickets $22-32.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "high"
-    },
-    "0b331bc772f6": {
-      "id": "0b331bc772f6",
-      "description": "Hard-dance night with Lyfekane, Arktique and Prescripshin, 11pm-5am, venue TBA in Corona; tickets $12-30.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "medium"
     },
     "5c000ea8f5ce": {
       "id": "5c000ea8f5ce",
@@ -10314,13 +9176,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-21T13:20:53",
       "confidence": "high"
-    },
-    "ca57deff1f84": {
-      "id": "ca57deff1f84",
-      "description": "Free electronic after-party for the USC vs UCLA game at Gardena Events Center, 10pm, listed on Posh.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "medium"
     },
     "ec88366808d0": {
       "id": "ec88366808d0",
@@ -10374,27 +9229,6 @@
     "9d449113b68a": {
       "id": "9d449113b68a",
       "description": "Slander presents Before Dawn with Charles D, hard techno and EDM at Reframe Studios Indoors in LA, 10pm; $74+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "high"
-    },
-    "fdbedef69c76": {
-      "id": "fdbedef69c76",
-      "description": "Live show at Gold Diggers in East Hollywood, 7pm, with Moon Darling, Don't Touch The Sun and Liam Tully; $13.39.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "high"
-    },
-    "cc1a796cb3c9": {
-      "id": "cc1a796cb3c9",
-      "description": "Ben BKWRDZ birthday set at Avalon Hollywood, 9pm, with Babayaga, Blerry, ETRA, Manta, NAVA, Ryu, SLASR and Vellum.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "high"
-    },
-    "62d56dda0e25": {
-      "id": "62d56dda0e25",
-      "description": "Free electronic party at Blind Barber in Culver City, 9pm, with NICEGUYXVINNY and ISSAMAU.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-21T13:20:53",
       "confidence": "high"
@@ -10591,13 +9425,6 @@
     "6220784c1d89": {
       "id": "6220784c1d89",
       "description": "Weekly Saturday instrumental jazz quartet with guests at The Dresden in Los Feliz, 9:15pm to 12:15am, no cover.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-21T13:20:53",
-      "confidence": "high"
-    },
-    "d7d152b21bff": {
-      "id": "d7d152b21bff",
-      "description": "Triibe Viibes Afrobeats Saturdays at Jungle Hollywood, starting 10pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-21T13:20:53",
       "confidence": "high"
@@ -10863,20 +9690,6 @@
       "enriched_at": "2026-11-22T13:20:58",
       "confidence": "high"
     },
-    "457603d45da3": {
-      "id": "457603d45da3",
-      "description": "Electronic party at 8pm, $20 listed, with Nakkia Gold, BJRNCK and aRAYawna; hosted by Monday Overnight.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-22T13:20:58",
-      "confidence": "medium"
-    },
-    "5a4a2ddb35db": {
-      "id": "5a4a2ddb35db",
-      "description": "Paul McCarthy's Chocolate Factory, a working chocolate production line installed as an art piece (LA debut) at The Performance Art Museum in Chinatown, on view through Dec 26; $5 suggested donation.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-22T13:20:58",
-      "confidence": "high"
-    },
     "f7a601b4c7ca": {
       "id": "f7a601b4c7ca",
       "description": "Fashion runway show 'mmm... Collection 3' at 1148 S Broadway in DTLA, 8pm, presented by Infinity LA, $10.01 listed.",
@@ -11122,13 +9935,6 @@
       "enriched_at": "2026-11-23T13:21:44",
       "confidence": "medium"
     },
-    "3473ba9a7740": {
-      "id": "3473ba9a7740",
-      "description": "Free public watch event at 516 S Anderson St in Boyle Heights for the Zverev vs. Alcaraz ATP Finals tennis match, starting 11pm Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "medium"
-    },
     "74225c6f3165": {
       "id": "74225c6f3165",
       "description": "Late-night electronic \"Nightshift After Hours\" party at The Lexington in DTLA, starting 11pm Mon 11/30.",
@@ -11159,10 +9965,29 @@
     },
     "91c754c1f681": {
       "id": "91c754c1f681",
-      "description": "Late-night electronic \"Nightshift After Hours\" party at The Lexington in DTLA, starting 11pm Thu 12/3.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "medium"
+      "type": "club",
+      "subgenres": [
+        "techno",
+        "house"
+      ],
+      "label_orbit": [],
+      "energy": "peak",
+      "setting": null,
+      "sounds_like": [],
+      "card": {
+        "draw": 0,
+        "rarity": 0,
+        "lineup_depth": 0,
+        "vibes": [
+          "afterhours"
+        ]
+      },
+      "artist_notes": [],
+      "curator_note": "Thursday edition of the same Lexington afterhours, again with no lineup posted. Go for the 11pm-5am hours and the free RSVP, not for a named act.",
+      "description": "Weekly late-night afterhours (11pm-5am) at The Lexington in DTLA. Free with RSVP before 1, otherwise $23.",
+      "confidence": "low",
+      "enriched_at": "2026-11-29T13:22:56",
+      "enriched_tier": "full"
     },
     "21fe02ec58e5": {
       "id": "21fe02ec58e5",
@@ -11181,20 +10006,6 @@
     "452c26f19c29": {
       "id": "452c26f19c29",
       "description": "Late-night electronic \"Nightshift After Hours\" party at The Lexington in DTLA, starting 11pm Sun 12/6.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "medium"
-    },
-    "f4f6876ebd0a": {
-      "id": "f4f6876ebd0a",
-      "description": "\"Sub Form Junglist\" jungle/drum-and-bass night at Soulwerks from 9pm Sat 11/28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "medium"
-    },
-    "228d6b9d6ce1": {
-      "id": "228d6b9d6ce1",
-      "description": "\"Tribal At Night\" party starting 6pm Sat 11/28; the venue is released only after RSVP/approval.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-23T13:21:44",
       "confidence": "medium"
@@ -11571,13 +10382,6 @@
       "enriched_at": "2026-11-24T13:20:43",
       "confidence": "high"
     },
-    "74bd5ff19a6f": {
-      "id": "74bd5ff19a6f",
-      "description": "Late-night party at an undisclosed DTLA venue, starting 11:45pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "medium"
-    },
     "41e423da1139": {
       "id": "41e423da1139",
       "description": "Friday afters party at 129 E 3rd St in DTLA, starting 11pm.",
@@ -11591,41 +10395,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-24T13:20:43",
       "confidence": "medium"
-    },
-    "9848df99c0a0": {
-      "id": "9848df99c0a0",
-      "description": "18+ Saturday party hosted by Zavala at The Catwalk, 10pm, free with RSVP.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "17edea81c075": {
-      "id": "17edea81c075",
-      "description": "Cumbia party at Hello Stranger in Little Tokyo, 10pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "8d2f8c8cb72a": {
-      "id": "8d2f8c8cb72a",
-      "description": "Immersive 75-minute ballet version of The Nutcracker with a live Tchaikovsky score at Bank of America Plaza, running 11/28-12/24.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "844abad6a6bb": {
-      "id": "844abad6a6bb",
-      "description": "Hollywood Bowl Orchestra plays John Debney's score live to Elf at Walt Disney Concert Hall, 11/28-11/29.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "0242ced430a0": {
-      "id": "0242ced430a0",
-      "description": "Magician Rob Zabrecky's show at the Philosophical Research Society in Los Feliz on Sat 11/28, with poet Derrick Brown as a special guest.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
     },
     "c50d7f291d02": {
       "id": "c50d7f291d02",
@@ -11669,20 +10438,6 @@
       "enriched_at": "2026-11-24T13:20:43",
       "confidence": "medium"
     },
-    "e6b8da56a47f": {
-      "id": "e6b8da56a47f",
-      "description": "Outdoor holiday film screenings, often double features, with home tours and sing-alongs at Heritage Square Museum, running 11/28-12/23.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "6046d15ad078": {
-      "id": "6046d15ad078",
-      "description": "Bob Baker Marionette Theater's 1969 puppet version of The Nutcracker at Sierra Madre Playhouse, 52 performances from 11/28/2026 to 1/3/2027.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
     "2179aa987f05": {
       "id": "2179aa987f05",
       "description": "Clothing brand launch party at a private luxury villa, 9pm.",
@@ -11710,38 +10465,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-24T13:20:43",
       "confidence": "low"
-    },
-    "ade96f898701": {
-      "id": "ade96f898701",
-      "type": "live-music",
-      "subgenres": [
-        "deep-house",
-        "hip-hop",
-        "funk"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [
-        "Kaytranada",
-        "Moodymann"
-      ],
-      "card": {
-        "draw": 2,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Channel Tres",
-          "note": "Compton producer and vocalist who mixes deep house, hip-hop and funk. His shows are a live performance, not just a DJ set."
-        }
-      ],
-      "curator_note": "Channel Tres is the right pick if you want the house-and-groove side of a live show. His baritone over deep, funky house works well in a room the size of The Novo. It's more a band-style night than a DJ one, but the grooves are all house.",
-      "description": "Compton's Channel Tres plays a live set of house, hip-hop and funk at The Novo in DTLA. The show is 18+.",
-      "confidence": "medium",
-      "enriched_at": "2026-11-26T13:21:33",
-      "enriched_tier": "full"
     },
     "36504e7cc04e": {
       "id": "36504e7cc04e",
@@ -11797,13 +10520,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-25T13:22:11",
       "confidence": "low"
-    },
-    "b558aa6c57ca": {
-      "id": "b558aa6c57ca",
-      "description": "Perreo After Dark party at Dames n Games Downtown LA on 11/28 with DJ 1MOR, Tzunami Pari and ZyGzzzz.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-25T13:22:11",
-      "confidence": "high"
     },
     "297434132ee0": {
       "id": "297434132ee0",
@@ -12421,13 +11137,6 @@
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
     },
-    "98afddaa5313": {
-      "id": "98afddaa5313",
-      "description": "VIP Lounge party at Moonlight Lounge K Town, 10pm; no lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "low"
-    },
     "70fe62159eca": {
       "id": "70fe62159eca",
       "description": "No Squares electronic night at a Los Angeles venue not yet named, 11pm, with UNITYCHECK on the lineup.",
@@ -12476,13 +11185,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
-    },
-    "71fb9f2067dd": {
-      "id": "71fb9f2067dd",
-      "description": "The Afterz Party at Kultur Lounge, starting 9pm; no lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "low"
     },
     "89aa3b229854": {
       "id": "89aa3b229854",
@@ -12540,13 +11242,6 @@
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
     },
-    "427bbc2e21e7": {
-      "id": "427bbc2e21e7",
-      "description": "Dark Karaoke night at Blue Goose Lounge, starting 11pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "medium"
-    },
     "2199203fd541": {
       "id": "2199203fd541",
       "description": "Popular Kids Club comedy show at Permanent Records Roadhouse in Cypress Park, starting 8pm.",
@@ -12596,13 +11291,6 @@
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
     },
-    "6083a0e63159": {
-      "id": "6083a0e63159",
-      "description": "Mix Master Mike (of the Beastie Boys) with DJ Cousto and DJ Fluffy at The Venice West, late show at 10:30pm on Nov 28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
     "35bdb4ce80ce": {
       "id": "35bdb4ce80ce",
       "description": "Jazz Sunday psych big band jam with Billy Kent and Kevin Kanner at The Mint in Mid-City, starting 7pm on Dec 6.",
@@ -12620,13 +11308,6 @@
     "17bee7708894": {
       "id": "17bee7708894",
       "description": "White Party New Year's Eve at Ahau in Tulum, Mexico, curated by David Graziano and SET Underground, with a tribal white dress code.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
-    "157590df3846": {
-      "id": "157590df3846",
-      "description": "Drinks-only walk-in bar at Tokyo Noir in Long Beach on Nov 28-29 with no reservation, plus a Kanosuke cocktail night on Sunday Nov 29.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
@@ -12686,10 +11367,25 @@
     },
     "5ba84ce23d3a": {
       "id": "5ba84ce23d3a",
-      "description": "MIDNIGHT GLORY electronic night at Catch One in Mid-City, featuring HAYLA and Matt Suave, with Jon London and BUCK/OFF also listed, from 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
+      "type": "club",
+      "subgenres": [
+        "house"
+      ],
+      "label_orbit": [],
+      "energy": "peak",
+      "setting": "club",
+      "sounds_like": [],
+      "card": {
+        "draw": 1,
+        "rarity": 0,
+        "lineup_depth": 1
+      },
+      "artist_notes": [],
+      "curator_note": "Free night at Catch One, which has the room and the history for it. I can't vouch for the billing, so treat it as a low-risk Saturday option and not a destination.",
+      "description": "Midnight Glory party at the former Catch One disco with HAYLA, Matt Suave, Jon London and BUCK/OFF; free via Posh.",
+      "confidence": "low",
+      "enriched_at": "2026-11-29T13:22:56",
+      "enriched_tier": "full"
     },
     "5ce22f954871": {
       "id": "5ce22f954871",
@@ -12705,23 +11401,9 @@
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "medium"
     },
-    "e42fd471799d": {
-      "id": "e42fd471799d",
-      "description": "AAPI-focused market at ROW DTLA in the Arts District with art, jewelry, toys and beauty vendors, running Nov 28 to Dec 19 from 11am.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
     "e14294de4c75": {
       "id": "e14294de4c75",
       "description": "Free 18+ stoplight party at Los Globos in Silver Lake, from 10pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
-    "ff62b1303a24": {
-      "id": "ff62b1303a24",
-      "description": "Chai & Beats Los Angeles, an afternoon party at Exchange LA in DTLA with DJ O Fresh, from 4:30pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
@@ -12750,13 +11432,6 @@
     "5bd4d38aa757": {
       "id": "5bd4d38aa757",
       "description": "French touch and disco house New Year's Eve party at The Moroccan Lounge in the Arts District, hosted by Orlove by Night with ORLOVE, from 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
-    "b30853b784de": {
-      "id": "b30853b784de",
-      "description": "Small Business Saturday celebration at ROW DTLA in the Arts District, 11am to 4pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
@@ -12806,13 +11481,6 @@
     "60c5bc24d520": {
       "id": "60c5bc24d520",
       "description": "ABSTRACT NYE with KØZLØV, Evissimax and Kyrxmi (LA debut) at 1720 in the Arts District, from 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
-    "a28f50e0de7d": {
-      "id": "a28f50e0de7d",
-      "description": "Small Business Saturday community event at Kids of Immigrants on Melrose Ave with free food and music, 12 to 7pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
@@ -12956,13 +11624,6 @@
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
     },
-    "6536266f0479": {
-      "id": "6536266f0479",
-      "description": "Birthday party for Bella Cosmic at Art Rebel, starting 10pm Nov 28.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "low"
-    },
     "744da48149fd": {
       "id": "744da48149fd",
       "description": "'House of Chic' party hosted by Grace Bones, Dec 4 from 4pm; venue TBA in Los Angeles.",
@@ -13008,13 +11669,6 @@
     "c1c49f6cdfbe": {
       "id": "c1c49f6cdfbe",
       "description": "New Year's Eve electronic event with Nico Morano, Eli Nissan and Sama at Cielo Farms in Malibu, 6pm to 2am.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-26T13:21:33",
-      "confidence": "high"
-    },
-    "ab620d60e0fe": {
-      "id": "ab620d60e0fe",
-      "description": "Free holiday jam session at Steep LA tea house in Chinatown, 7 to 10pm Nov 28.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-26T13:21:33",
       "confidence": "high"
@@ -13240,35 +11894,6 @@
       "enriched_at": "2026-11-27T13:21:53",
       "enriched_tier": "full"
     },
-    "6e7cf1d79a04": {
-      "id": "6e7cf1d79a04",
-      "type": "club",
-      "subgenres": [
-        "deep-house",
-        "afro-house"
-      ],
-      "label_orbit": [],
-      "energy": "groove",
-      "setting": null,
-      "vibe": [],
-      "sounds_like": [],
-      "card": {
-        "draw": 0,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Shaun Ross",
-          "note": "Model and tastemaker who hosts the series; he is more a scene presence than a DJ draw."
-        }
-      ],
-      "curator_note": "A free, no-photos deep-house night. The listing promises a groove all night, but it's a low-profile bill, so go for the vibe and not for the names. Entry is free, so it's cheap to try.",
-      "description": "Free deep and afro-leaning house party series hosted by Shaun Ross, with a phones-away policy.",
-      "confidence": "low",
-      "enriched_at": "2026-11-27T13:21:53",
-      "enriched_tier": "full"
-    },
     "81cb51c52ff1": {
       "id": "81cb51c52ff1",
       "type": "live-music",
@@ -13308,40 +11933,37 @@
       "enriched_at": "2026-11-27T13:21:53",
       "enriched_tier": "full"
     },
-    "2c918b7669da": {
-      "id": "2c918b7669da",
+    "efef833b33ad": {
+      "id": "efef833b33ad",
       "type": "club",
       "subgenres": [
-        "deep-house",
-        "progressive"
+        "disco",
+        "house"
       ],
       "label_orbit": [],
-      "energy": "peak",
-      "setting": "warehouse",
+      "energy": "groove",
+      "setting": "club",
       "sounds_like": [],
       "card": {
         "draw": 0,
-        "rarity": 1,
+        "rarity": 0,
         "lineup_depth": 1
       },
       "artist_notes": [
         {
-          "name": "Enzo Muro",
-          "note": "Peruvian-born, LA-based house/techno selector and Dialogue resident; co-runs the vinyl-only YouKnowWhat label/party."
+          "name": "Dirtie Blonde",
+          "note": "LA disco DJ/producer who plays Apotheke regularly."
+        },
+        {
+          "name": "NAYGOD",
+          "note": "Chicago-born, LA-based DJ moving between deep house, ghettotech and techno."
         }
       ],
-      "curator_note": "A closing-night party for a local series, venue still under wraps, at ten bucks. Enzo Muro is the reason to go, since he plays patient, vinyl-minded sets. I couldn't find anything on the series or Max Coletto, so treat it as a low-risk gamble until the location drops.",
-      "description": "Closing party for the Tears Of Nature series with a local deep/progressive house lineup; venue to be announced.",
-      "confidence": "low",
-      "enriched_at": "2026-11-27T13:21:53",
+      "curator_note": "An early 7pm-to-1am disco night in Chinatown, so you get the groove without a 2am commitment. The bill is local and the vibe is warm and dance-forward. A good early-evening start before moving on.",
+      "description": "Disco Decadance at Apotheke in Chinatown, 7pm to 1am, with Infinity Edge, NAYGOD, Soso and Dirtie Blonde. 21+.",
+      "confidence": "medium",
+      "enriched_at": "2026-11-29T13:22:56",
       "enriched_tier": "full"
-    },
-    "efef833b33ad": {
-      "id": "efef833b33ad",
-      "description": "Disco Decadance night at Apotheke in Chinatown with Infinity Edge, NAYGOD and Dirtie Blonde (7pm-1am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
     },
     "ff0af6c06ffc": {
       "id": "ff0af6c06ffc",
@@ -13373,40 +11995,25 @@
       "enriched_at": "2026-11-28T13:21:48",
       "enriched_tier": "full"
     },
-    "66c7a39854ee": {
-      "id": "66c7a39854ee",
-      "description": "Legacy night at Apotheke in Chinatown with Chrysalis and Stoni O Dragão (9:30pm-1am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
-    },
-    "e2385e437892": {
-      "id": "e2385e437892",
-      "description": "Electronic party at a secret location with Rios, Katha, Juan40, Antonio, Duro Duro and Joan Dark (from 11:45pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "medium"
-    },
-    "a9622f5953d8": {
-      "id": "a9622f5953d8",
-      "description": "Saturday-morning afterparty with Lord Kariwood at 1140 E 11th St (from 6am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "medium"
-    },
-    "406d21a8bc66": {
-      "id": "406d21a8bc66",
-      "description": "Twisted Breaktime electronic night at Twisted Oak Tavern in Camarillo (8pm-2am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "medium"
-    },
     "259b9b0e5ac2": {
       "id": "259b9b0e5ac2",
-      "description": "Kingpins night at Los Globos in Silver Lake with DJ Swerve, DJ Rave God, DJ Chlophonic and DJ Kimix (11pm-5am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
+      "type": "club",
+      "subgenres": [],
+      "label_orbit": [],
+      "energy": "peak",
+      "setting": "club",
+      "sounds_like": [],
+      "card": {
+        "draw": 0,
+        "rarity": 0,
+        "lineup_depth": 0
+      },
+      "artist_notes": [],
+      "curator_note": "Kingpins is a Los Globos midweek night with a run of local DJs and nothing here pointing to house or techno. I'd skip it unless a friend is playing.",
+      "description": "Midweek Kingpins party at Los Globos with DJ Rave God, DJ Swerve, DJ Chlophonic and DJ Kimix.",
+      "confidence": "low",
+      "enriched_at": "2026-11-29T13:22:56",
+      "enriched_tier": "full"
     },
     "686f2cc72968": {
       "id": "686f2cc72968",
@@ -13481,20 +12088,6 @@
     "7f5300c4364a": {
       "id": "7f5300c4364a",
       "description": "Project X New Year's Day party at Boardner's by La Belle with Club Decades (from 10pm); no lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "medium"
-    },
-    "58562c055e5c": {
-      "id": "58562c055e5c",
-      "description": "Pony Rave 'Friendship Is Magic' electronic rave at The Compound by Dirt Dog in Commerce (8pm-2am).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
-    },
-    "d33893a30aab": {
-      "id": "d33893a30aab",
-      "description": "Party with Lny Tnz, Tekn1K, Comadoses, Energ, Celine Fatale and Denkai (from 11pm); venue listed only as Los Angeles.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-27T13:21:53",
       "confidence": "medium"
@@ -13611,20 +12204,6 @@
       "enriched_at": "2026-11-27T13:21:53",
       "confidence": "medium"
     },
-    "c024278f43e2": {
-      "id": "c024278f43e2",
-      "description": "Electronic night with Clutch, Molly Ruin, Mordrum, Arkmprime, Varial and MC DCD, 9pm to 2:30am; venue TBA in Los Angeles.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
-    },
-    "e472ee65c8c2": {
-      "id": "e472ee65c8c2",
-      "description": "One-hour chocolate sculpting class at Sendero in the Ritz-Carlton LA at 11:30am; water and sparkling wine included.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
-    },
     "f02ee7f0b28e": {
       "id": "f02ee7f0b28e",
       "description": "CLINIC WEDNESDAYS party at Jungle Hollywood at 9pm, billed with NOYZE KOMPLAYNT.",
@@ -13670,13 +12249,6 @@
     "49f9812a7199": {
       "id": "49f9812a7199",
       "description": "Day Ones show at The Regent Theater in DTLA, 18+, with Miles Medina, Olea and B4byLexiG1rl; doors 8pm, show 9pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
-    },
-    "9190338f56c6": {
-      "id": "9190338f56c6",
-      "description": "Quarterly $2/lb secondhand sale of clothing, shoes and books in Newbury Park, 9am to 5pm, with a Levi's denim section.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-27T13:21:53",
       "confidence": "high"
@@ -13786,13 +12358,6 @@
       "enriched_at": "2026-11-28T13:21:48",
       "confidence": "high"
     },
-    "9635c1ac1680": {
-      "id": "9635c1ac1680",
-      "description": "Thermal party at a DTLA warehouse (Sat 11/28) with Buchecha, Lonzo and Tokeonetoka on the bill.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "medium"
-    },
     "23cfd4266642": {
       "id": "23cfd4266642",
       "description": "Vicious party marking its 2-year anniversary at a DTLA warehouse (Sat 12/5); lineup not yet announced.",
@@ -13835,13 +12400,6 @@
       "enriched_at": "2026-11-28T13:21:48",
       "confidence": "low"
     },
-    "5c6cc71d1ddc": {
-      "id": "5c6cc71d1ddc",
-      "description": "2010s-themed party night at The Continental Club (Sat 11/28).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "medium"
-    },
     "39f9baa8a496": {
       "id": "39f9baa8a496",
       "description": "Monday afters party at 129 E 3rd St in DTLA (Mon 12/7); no lineup listed.",
@@ -13880,13 +12438,6 @@
     "2ce256020624": {
       "id": "2ce256020624",
       "description": "WORK Harder presents a 4-hour set from Aiden (DE) with NOVA, venue TBA in LA (Sat 1/2).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "medium"
-    },
-    "02e0283d3ec4": {
-      "id": "02e0283d3ec4",
-      "description": "Sunset Saturdays with Zen Freeman and Liam Layson at Sunset at Edition in West Hollywood (Sat 11/28).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-28T13:21:48",
       "confidence": "medium"
@@ -13964,27 +12515,6 @@
     "7a12a6b4a415": {
       "id": "7a12a6b4a415",
       "description": "Second Wind night at ORIGIN in LA with Lee Burridge, RY X (DJ set), JAMIIE and Lauren Nikohl (Sat 1/2).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "high"
-    },
-    "3c9d61d6b41b": {
-      "id": "3c9d61d6b41b",
-      "description": "Feexins Holiday Extra-Vaganza party at Little Joy in Echo Park (Sat 11/28).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "low"
-    },
-    "03e79d134d7c": {
-      "id": "03e79d134d7c",
-      "description": "Event at The Vault in the Inland Empire (Sat 11/28); no further details listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "low"
-    },
-    "4fa3392676fc": {
-      "id": "4fa3392676fc",
-      "description": "Superette Linktree Holiday Market, a small-business holiday market at The Grove, noon-8pm (Sat 11/27-11/28).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-28T13:21:48",
       "confidence": "high"
@@ -14108,20 +12638,6 @@
       "enriched_at": "2026-11-28T13:21:48",
       "confidence": "low"
     },
-    "cbea9949b583": {
-      "id": "cbea9949b583",
-      "description": "Karaoke night at The Hype Spot (11/28).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "low"
-    },
-    "b10aa5843304": {
-      "id": "b10aa5843304",
-      "description": "Recurring Saturday Afrobeats night at Jungle Hollywood in Hollywood (11/28).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-28T13:21:48",
-      "confidence": "high"
-    },
     "6a7b3e515a54": {
       "id": "6a7b3e515a54",
       "description": "Karaoke night at The Hype Spot (12/5).",
@@ -14197,6 +12713,427 @@
       "description": "Stand-up comedy and musical parody show by Brian Shiel, with impressions and audience participation, at Pechanga Resort Casino in Temecula (1/2).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-28T13:21:48",
+      "confidence": "high"
+    },
+    "93e51dbe95c4": {
+      "id": "93e51dbe95c4",
+      "type": "club",
+      "subgenres": [
+        "house"
+      ],
+      "label_orbit": [],
+      "energy": "peak",
+      "setting": null,
+      "sounds_like": [],
+      "card": {
+        "draw": 3,
+        "rarity": 0,
+        "lineup_depth": 0
+      },
+      "artist_notes": [],
+      "curator_note": "Calvin Harris at the Forum is a full arena production, and it's a long way off in May. It's a big-room crowd-pleaser, not an underground night, but he's one of the few who can fill that stage with real hits.",
+      "description": "Calvin Harris headlines the Kia Forum in Inglewood on his North America tour.",
+      "confidence": "medium",
+      "enriched_at": "2026-11-29T13:22:56",
+      "enriched_tier": "full"
+    },
+    "cf3158eb7f9b": {
+      "id": "cf3158eb7f9b",
+      "description": "Late-night electronic show in DTLA, venue TBA, with nee.ko and Sky Rivers on the lineup (11pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "d5e7295b60ae": {
+      "id": "d5e7295b60ae",
+      "description": "Film screening (Deck the Hall) with a live score by the Hollywood Bowl Orchestra at Walt Disney Concert Hall (Sun 2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "154c610bee85": {
+      "id": "154c610bee85",
+      "description": "Final day of the L.A. Auto Show, a 10-day car show at the L.A. Convention Center.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "66998a4b83e1": {
+      "id": "66998a4b83e1",
+      "description": "Party night called Casa de Chulas at Mi Corazón in Silver Lake (7:45pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "low"
+    },
+    "7e6112535442": {
+      "id": "7e6112535442",
+      "description": "Friday night party at UTOPIA (11pm) with special guests RCKSLVR, Novacane, Tempo Locco and Alden Song.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "b39c7f4b784d": {
+      "id": "b39c7f4b784d",
+      "description": "Fundraiser party at Tu Casa (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "low"
+    },
+    "e8f7cc01b29f": {
+      "id": "e8f7cc01b29f",
+      "description": "L.A. Master Chorale holiday concert at Walt Disney Concert Hall.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "f81cba4e658c": {
+      "id": "f81cba4e658c",
+      "description": "Weeknight afters party at 129 E 3rd St in DTLA (11pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "1eaa23a0d868": {
+      "id": "1eaa23a0d868",
+      "description": "Electronic night titled AXIS: Geminid with Tedd Patterson and Jack Faulkner (11pm), venue to be announced.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "a8363a452a54": {
+      "id": "a8363a452a54",
+      "description": "Two holiday sing-along performances at Walt Disney Concert Hall, with complimentary cocoa and kids' crafts from 10am.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "81704c541d2f": {
+      "id": "81704c541d2f",
+      "description": "Party at the Florentín Rooftop Bar (9pm), titled Art Night After.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "47fe6cc5e62c": {
+      "id": "47fe6cc5e62c",
+      "description": "Rooftop outdoor movie series at The Montalbán in Hollywood, running Dec 4-23.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "f7c312ed6df9": {
+      "id": "f7c312ed6df9",
+      "description": "Afternoon DJ party at Exchange LA in DTLA (4:30pm) with DJ O Fresh, mixing Bollywood, Latin, Afro, hip-hop and house.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "6ce7bb178f31": {
+      "id": "6ce7bb178f31",
+      "description": "One-day holiday market at SUAY Sew Shop in Silver Lake, 10am-5pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "d2a69b1c1023": {
+      "id": "d2a69b1c1023",
+      "description": "Holiday market outside The Chocolate Dispensary in Echo Park, 2-8pm on Saturdays Dec 5, 12 and 19.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "13885be7ff0c": {
+      "id": "13885be7ff0c",
+      "description": "WARFRAME x YAOI★ rave at Catch One in Mid-City (9pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "1f9a180a9a7d": {
+      "id": "1f9a180a9a7d",
+      "description": "Grumpy Old Men screened on 35mm at Vidiots in Eagle Rock (4pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "d49b374d457d": {
+      "id": "d49b374d457d",
+      "description": "Vidiots Hornyfest: Body Heat screened on 35mm at Vidiots in Eagle Rock (7pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "f244aff20959": {
+      "id": "f244aff20959",
+      "description": "Holiday market outside The Chocolate Dispensary in Echo Park, 2-8pm on Saturdays Dec 5, 12 and 19.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "98fee25ca620": {
+      "id": "98fee25ca620",
+      "description": "Holiday market outside The Chocolate Dispensary in Echo Park, 2-8pm on Saturdays Dec 5, 12 and 19.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "047305aa6802": {
+      "id": "047305aa6802",
+      "description": "'80s dance party at Zebulon in Frogtown (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "cb24cba41fc8": {
+      "id": "cb24cba41fc8",
+      "description": "Recurring Silver Lake farmers market at 3700 Sunset Blvd, Tuesdays 1:30-7pm and Saturdays 8am-1:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "96148feb86b9": {
+      "id": "96148feb86b9",
+      "description": "Indie vintage, vinyl and handmade flea market in Atwater Village, Fri-Sun, free entry and parking; recently moved from Micheltorena.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "4c9a2306bf21": {
+      "id": "4c9a2306bf21",
+      "description": "Jazz saxophonist Kenny Garrett plays the final night of his Blue Note Los Angeles run in Hollywood.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "362a9a0e7cc4": {
+      "id": "362a9a0e7cc4",
+      "description": "Nightly holiday light display at the Los Angeles Zoo in Griffith Park, running until Jan 10, 2027.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "77a407e858b0": {
+      "id": "77a407e858b0",
+      "description": "L.A. County tree lighting ceremony at The Music Center's Jerry Moss Plaza in DTLA, with a 5-7pm holiday market and free hot cocoa.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "583d67759a89": {
+      "id": "583d67759a89",
+      "description": "Party at The Mint in Mid-City (7pm), The Gila Monster Tour, with a 14-name lineup led by Black Cat Bill and Ryo Luchiano.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "1e2626ab90b2": {
+      "id": "1e2626ab90b2",
+      "description": "Paul McCarthy's Chocolate Factory installation at The Performance Art Museum in Chinatown, Wed-Sat 2-7pm through Dec 26.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "a0f3b70c066c": {
+      "id": "a0f3b70c066c",
+      "description": "Ticketed preview night (6-9pm) for the Craft Contemporary Makers Market at Craft Contemporary in Miracle Mile, running Dec 4-6.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "e3224d9509f8": {
+      "id": "e3224d9509f8",
+      "description": "Holiday makers market at Craft Contemporary in Miracle Mile, Sat and Sun 11am-5pm (Dec 4-6).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "7f929938deb1": {
+      "id": "7f929938deb1",
+      "description": "Street festival along Venice Boulevard in Mar Vista, 10am-6pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "dd9eccdfeaef": {
+      "id": "dd9eccdfeaef",
+      "description": "Holiday street festival on South Lake Avenue in Pasadena, noon-6pm, with an artisan market at The Commons.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "c8a63e71ebf3": {
+      "id": "c8a63e71ebf3",
+      "description": "Pop-up vintage marketplace in Downtown LA's Fashion District, noon-5pm on Dec 5-6; exact venue not stated.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "bb1ecdd4aa29": {
+      "id": "bb1ecdd4aa29",
+      "description": "Holiday market weekend in Westlake Village, Sat 11am-8pm (Dec 5-6).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "e950d9e6e754": {
+      "id": "e950d9e6e754",
+      "description": "Festive holiday market at the WeHo Winter Ice Rink in West Hollywood Park, Fri 4-9pm (market runs Dec 11-13).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "3ee6997be89c": {
+      "id": "3ee6997be89c",
+      "description": "English-dubbed screening of Studio Ghibli's Nausicaä of the Valley of the Wind at Vidiots in Eagle Rock, 1pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "785095c4845c": {
+      "id": "785095c4845c",
+      "description": "Festive holiday market at the WeHo Winter Ice Rink in West Hollywood Park, Sat 4-9pm (market runs Dec 11-13).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "92d7e46f812f": {
+      "id": "92d7e46f812f",
+      "description": "Indie artisan fair on San Fernando Boulevard in Downtown Burbank, 11am-5pm, Dec 12-13.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "693824b414c0": {
+      "id": "693824b414c0",
+      "description": "Holiday market in Downtown LA's Fashion District, 10am-4pm; source dates conflict (Dec 12-13 vs Dec 13-14), so verify.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "low"
+    },
+    "8a4dd9b84736": {
+      "id": "8a4dd9b84736",
+      "description": "Holiday family faire at Theatricum Botanicum in Topanga, 11am-5pm, with an optional 5pm radio play.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "1a3ccf06f238": {
+      "id": "1a3ccf06f238",
+      "description": "Holiday boat parade in Marina del Rey from Fisherman's Village, with a light show at 5:45pm and the parade at 6pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "9353f425ae66": {
+      "id": "9353f425ae66",
+      "description": "Santa-themed pub crawl on routes around Santa Monica, with an after-party at 1212.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "9e80b8c93715": {
+      "id": "9e80b8c93715",
+      "description": "Stars Hollow holiday overlay on the Warner Bros. Studio Tour in Burbank, running Dec 12, 2026 to Jan 10, 2027.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "2d5f92b0ba0e": {
+      "id": "2d5f92b0ba0e",
+      "description": "Holiday edition of MAUM Market at ROW DTLA in the Arts District, 11am-4pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "73211ba64c15": {
+      "id": "73211ba64c15",
+      "description": "Music night at Zebulon in Frogtown, 7pm, billing Media Jeweler, Hundred Bliss, CRV and M.E. (Melody Electronics).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "medium"
+    },
+    "56b25cae729b": {
+      "id": "56b25cae729b",
+      "description": "The Toledo Show, a weekly residency at Harvelle's in Santa Monica, 9:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "ab53a487f09d": {
+      "id": "ab53a487f09d",
+      "description": "Nintendo Switch 2 holiday pop-up at Glendale Galleria, running Nov 25 to Dec 23; hours not listed.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "537f4a29cac5": {
+      "id": "537f4a29cac5",
+      "description": "Ralph Lauren holiday pop-up experience at 8495 Melrose Avenue in West Hollywood, Dec 3-6, 11am-7pm daily.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "472ed0ce8627": {
+      "id": "472ed0ce8627",
+      "description": "Holiday makers market at Craft Contemporary in Miracle Mile, Sat and Sun 11am-5pm (Dec 4-6).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "aff0db244c88": {
+      "id": "aff0db244c88",
+      "description": "Pop-up vintage marketplace in Downtown LA's Fashion District, noon-5pm on Dec 5-6; exact venue not stated.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "108217a48fe0": {
+      "id": "108217a48fe0",
+      "description": "Holiday market weekend in Westlake Village, Sun noon-6pm (Dec 5-6).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "bfafb7435dfd": {
+      "id": "bfafb7435dfd",
+      "description": "Festive holiday market at the WeHo Winter Ice Rink in West Hollywood Park, Sun noon-5pm (market runs Dec 11-13).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "aa51c2aece1d": {
+      "id": "aa51c2aece1d",
+      "description": "Indie artisan fair on San Fernando Boulevard in Downtown Burbank, 11am-5pm, Dec 12-13.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "558b46de0e2d": {
+      "id": "558b46de0e2d",
+      "description": "Holiday market in Downtown LA's Fashion District, 10am-4pm; source dates conflict (Dec 12-13 vs Dec 13-14), so verify.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "low"
+    },
+    "a90e9fe7286e": {
+      "id": "a90e9fe7286e",
+      "description": "Touring production of Disney's The Lion King at the Hollywood Pantages Theatre, 6:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "4547f8f8dec5": {
+      "id": "4547f8f8dec5",
+      "description": "Hip-hop bill at the Hollywood Palladium, 6pm, with Lupe Fiasco, Hieroglyphics, Goapele and Tha Alkaholiks.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
+      "confidence": "high"
+    },
+    "9e19b9d61a0d": {
+      "id": "9e19b9d61a0d",
+      "description": "Tokyo Noir's anniversary weekend (Nov 28-29) in Long Beach, which also debuts a walk-in, drinks-only standing bar.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-11-29T13:22:56",
       "confidence": "high"
     }
   },
