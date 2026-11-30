@@ -271,7 +271,7 @@ sources:
     method: eventbrite
     url: https://www.eventbrite.com/
     priority: 2
-    status: active
+    status: flaky
     organizers:
       - https://www.eventbrite.com/o/vintage-synthesizer-museum-17848682270   # Vintage Synthesizer Museum
       - https://www.eventbrite.com/o/nightmare-productions-50338468843   # Nightmare Productions
@@ -346,6 +346,11 @@ sources:
       Both extract the event's *own* organizer from JSON-LD and append it here, deduped.
       FUTURE: retry open browse discovery if the AWS WAF CAPTCHA is ever lifted, or via a
       headless/authed path — would replace the need to hand-curate organizers.
+      Marked flaky 2026-11-30 — failed inside run_digest three runs running (11/28–11/30): the
+      58-organizer crawl exceeds the core's 200s fetch timeout when run alongside the other
+      fetchers. NOT dead: a standalone `fetch_eventbrite.py --days 120` retry finishes in ~2.5 min
+      (99 events 11/30) and is layered in by hand each run. Fix = raise the eventbrite
+      fetch_timeout in run_digest.py (or parallelize the organizer crawl), then revert to active.
 
   # ── Markets / fleas — Discover 2026-07-17 (source-scout; approved by Ari) ──────
   # The fixed weeklies/monthlies live in recurring.yaml (materialized into catalog rows by

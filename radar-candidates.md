@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 11/29/2026 deterministically (no API). 163 candidates. Signals: big-venue 140, festival 21, tracked 3._
+_Generated 11/30/2026 deterministically (no API). 163 candidates. Signals: big-venue 140, festival 21, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
