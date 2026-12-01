@@ -1,72 +1,56 @@
-# LA Events — 2026-11-30
+# LA Events — 2026-12-01
 *Your week ahead, the weekends after, and what's on the radar — ranked for your taste · ⭐ = top pick*
-*Updated Mon 11/30 · 1 updated since the last pull · 🆕 new · ↻ updated*
+*Updated Tue 12/1 · 1 updated since the last pull · 🆕 new · ↻ updated*
 
-<!-- take: A dead-quiet Monday before the warehouses wake up — TUNNEL turns five on Saturday, and two all-nighters are fighting over Friday. -->
-The post-holiday week starts slow: Monday through Wednesday is afters-only, and the first real reason to leave the house is Thursday. Then the underground takes the weekend. Friday 12/4 splits between Rebekah playing all night long for WORK and the Bodyshop all-nighter downtown, with Zhu opening Reframe's indoor room for the big-ticket crowd; Saturday 12/5 belongs to TUNNEL's fifth anniversary, 11 to 6 with Roza Terenzi and a still-unnamed Berghain guest. The following Friday 12/11 puts John Summit at the Coliseum against Adam Beyer's Drumcode night — if you can only do one, take Drumcode for the room and Summit for the spectacle — and Certified Groovers run to 8am the night after.
+<!-- take: Sleepy start, loud finish — Unkle at the Lodge Room tomorrow, then TUNNEL turns five in a warehouse on Saturday. -->
+A slow-fuse week: tonight is afters-only, but Wednesday 12/2 already has a real one — Unkle live at the Lodge Room with Heidi Lawden and Love Fingers on the decks — and Thursday puts Dave Aju in the tiny room at Club Tee Gee. Then the warehouses take over. Friday 12/4 is a three-way fight between Rebekah all night long for WORK, a four-hour all-vinyl DJ TOOL set downtown, and Zhu at Reframe; Saturday 12/5 belongs to TUNNEL's fifth anniversary, 11 to 6 with Roza Terenzi and a still-unnamed Berghain guest. The Friday after, 12/11, John Summit at the Coliseum collides with Adam Beyer's Drumcode night — if you can only do one, take Drumcode for the room and Summit for the spectacle — and Certified Groovers run to 8am the night after that.
 
 ## Tonight & tomorrow
 
-Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, but the honest move is to stay in and save it for Friday.
+Skip tonight and spend it on tomorrow: Unkle with Heidi Lawden and Love Fingers at the Lodge Room is the best Wednesday on the board, doors at 7.
 
-- `Today 11pm` **[AFTERS 11- 30 ( MONDAY )](https://posh.vip/e/afters-11-30-monday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=3f9a1614e7fe)
-- `Today 11pm-5am` **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2591125)** — The Lexington, DTLA · afters · free w/rsvp b4 1 / $23 · [card ↗](https://arinazari.github.io/la-events/?e=74225c6f3165) — *Monday night of an 8-night Lexington after-hours run with no lineup listed. It's a free-RSVP tech-house bar night, so fine for a drop-in but not worth planning around.*
-- `Today 8pm` **[mmm… Collection 3 Runway](https://posh.vip/e/mmm-collection-3-runway)** — 1148 S Broadway, DTLA · $10.01 · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=f7a601b4c7ca)
-- `Tomorrow 11pm` **[AFTERS 12-01 ( TUESDAY ) ](https://posh.vip/e/afters-1201-tuesday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=ec88366808d0)
-- `Tomorrow 7:30pm` **[Oh, Mary! (Touring)](https://www.centertheatregroup.org/)** — Ahmanson Theatre, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=c063654a8b5b)
-- `Tomorrow 7pm` **[Rita Wilson](https://www.troubadour.com/)** — Troubadour, West Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=d7543b82fac7)
+- `Today 11pm` **[AFTERS 12-01 ( TUESDAY ) ](https://posh.vip/e/afters-1201-tuesday-)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=ec88366808d0)
+- `Today 7:30pm` **[Oh, Mary! (Touring)](https://www.centertheatregroup.org/)** — Ahmanson Theatre, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=c063654a8b5b)
+- `Today 11pm-5am` **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2591126)** — The Lexington, DTLA · afters · free w/rsvp b4 1 / $23 · [card ↗](https://arinazari.github.io/la-events/?e=3e2abb6e5eea) — *Tuesday night of the same Nightshift run with no lineup listed. Treat the run as one thing and pick a later night.*
+- `Tomorrow 7pm` **[Unkle, Kyle NG (of Brain Dead), Heidi Lawden and Love Fingers](https://www.facebook.com/events/1356567170022420/)** — Lodge Room (Los Angeles), Highland Park · $46+ · [card ↗](https://arinazari.github.io/la-events/?e=81cb51c52ff1) — *Heidi Lawden is core in your rotation, and Love Fingers is her frequent partner. Unkle is a rare live show, at the Lodge Room, which you love. The bill mixes a live set with house, so it's a strong Wednesday.*
+- `Tomorrow 6:30pm` **[KCRW Presents: Moon Panda](https://www.ticketmaster.com/moon-panda-los-angeles-california-12-02-2026/event/09006527DA548ECE)** — The Moroccan Lounge, Arts District · [card ↗](https://arinazari.github.io/la-events/?e=b4645a5aaefc)
+- `Tomorrow 11am` **[THE GENTLEMEN’S LOUNGE](https://posh.vip/e/the-gentlemens-lounge)** — The Gentlemen's Club · day party · free · [card ↗](https://arinazari.github.io/la-events/?e=29707ec8a2f4)
 
 ## Don't miss
 
-- `Thu 12/3` **[Anna Luna](https://dice.fm/event/8edkxw-minty-boi-presents-anna-luna-live-in-los-angeles-3rd-dec-el-cid-los-angeles-tickets)** — El Cid (Los Angeles), Silver Lake · $26.96 · [card ↗](https://arinazari.github.io/la-events/?e=7984addbf2ad)  
-  A synthpop and shoegaze live show, not a house night — the genre tag oversold it. The case for it is El Cid: a walkable Silver Lake room on a Thursday with nothing else on. <!-- tier3:why 7984addbf2ad -->
 - `Fri 12/4` **[102.7 KIIS FM's Jingle Ball Presented by Capital One](https://www.ticketmaster.com/1027-kiis-fms-jingle-ball-presented-inglewood-california-12-04-2026/event/09006524E7B61513)** — Intuit Dome, Inglewood · [card ↗](https://arinazari.github.io/la-events/?e=423855c65a48)  
-  The annual iHeartRadio pop mega-bill, well outside your usual nights. It's here because Olivia Rodrigo is a real arena headliner, if mainstream pop is ever on the table. <!-- tier3:why 423855c65a48 -->
+  Nowhere near your usual rooms — this is the iHeartRadio pop mega-bill — but Olivia Rodrigo is a real arena headliner if you're ever in the mood for one. <!-- tier3:why 423855c65a48 -->
 - `Sat 12/5` **[TUNNEL 5YR: Special Guest (Berghain), ROZA Terenzi, Dj Warning, James Axon, & OZA](https://ra.co/events/2477620)** — TBA, Los Angeles · $40-50 · *📍 location TBA — watch for the drop* · [card ↗](https://arinazari.github.io/la-events/?e=e0f171a317bc)  
-  TUNNEL's fifth anniversary: 11pm to 6am at a location still to be announced, with Roza Terenzi and an unnamed Berghain guest. James Axon on the bill keeps it from being all hard edges. <!-- tier3:why e0f171a317bc -->
+  TUNNEL turns five with Roza Terenzi and a Berghain guest they still haven't named. 11 to 6 at an unannounced address is LA afterhours done properly, and James Axon keeps it from going all hard edges. <!-- tier3:why e0f171a317bc -->
+- `Sat 12/5` **[Analog Outlaw: Analog Media Fair](https://dice.fm/event/6acd5c7cacb2f70001f28876)** — 2220 Arts + Archives, Historic Filipinotown · [card ↗](https://arinazari.github.io/la-events/?e=e50bbb84b1b4)  
+  Records, tapes and zines at 2220 Arts, a room you already love. The listing is thin, but it's a cheap afternoon of crate-digging before the night starts. <!-- tier3:why e50bbb84b1b4 -->
 - `Fri 12/11` **[JOHN SUMMIT - CTRL ESCAPE TOUR](https://www.ticketmaster.com/john-summit-ctrl-escape-tour-los-angeles-california-12-11-2026/event/0A00651177664037)** — Los Angeles Memorial Coliseum, Exposition Park · [card ↗](https://arinazari.github.io/la-events/?e=86b0d4f3bbcf)  
-  John Summit at the Coliseum is tech house at stadium scale, a milestone for someone who was packing small rooms a few years ago. Go for the production and the singalongs, not for deep selection. <!-- tier3:why 86b0d4f3bbcf -->
+  Tech house at stadium scale, from a guy who was filling small rooms a few years ago. Go for the production and the singalong drops, not for deep selection. <!-- tier3:why 86b0d4f3bbcf -->
 - `Sat 12/12` **[Certified Groovers: Maher Daniel, Federico Daiup, Ian & Gilberto](https://ra.co/events/2576579)** — TBA - Downtown Los Angeles, DTLA · $25 · *📍 location TBA — watch for the drop* · [card ↗](https://arinazari.github.io/la-events/?e=a83a0a8734fa)  
-  A secret-location DTLA overnighter from the Certified Groovers crew that runs to 8am, for $25. It's a long, patient night, so plan to arrive late and stay. <!-- tier3:why a83a0a8734fa -->
+  Eight-plus hours at a secret downtown address from the Certified Groovers crew, with two of their regulars on the bill — long, patient sets, and only $25. <!-- tier3:why a83a0a8734fa -->
 - `Thu 12/31` **[Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate](https://ra.co/events/2582316)** — Belasco Theater, DTLA · $37-172 · [card ↗](https://arinazari.github.io/la-events/?e=f03660cbcfd0)  
-  A DJ-first New Year's Eve at the Belasco: Chris Cruse back from Berlin, with Heidi Lawden b2b Masha Mar behind him. Tickets run $37 to $172, so buy early while the low tiers last. <!-- tier3:why f03660cbcfd0 -->
+  A DJ-first New Year's Eve at the Belasco: Chris Cruse back from Berlin with LA's house regulars behind him. Prices run $37 to $172, so check which tier you're buying. <!-- tier3:why f03660cbcfd0 -->
 
 ## What changed
 
 
 **New to the slate**
-- `Sun 12/6` 🆕 **[Sunday Sessions LA (Vinyl Only) Open Air](https://ra.co/events/2596218)** — Apotheke, Chinatown · day party · [card ↗](https://arinazari.github.io/la-events/?e=c8f7087d918f)
-- `Thu 12/10` 🆕 **[AFTERS 12-10 ( THURSDAY )](https://posh.vip/e/afters-1210-thursday-)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=26be2f0e0bf6)
-- `Fri 12/25` 🆕 **[MISTLETOPIA](https://ra.co/events/2596364)** — TBA - DTLA, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=23d7ab9b9ef4)
-- `Sun 12/27` 🆕 **[Compra Y Venta](https://ra.co/events/2596491)** — The Redwood Bar And Grill, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=1b4746d5bb57)
-- `Fri 1/1` 🆕 **[LEFT ON RAD](https://santamonica.harvelles.com/events/148071)** — Harvelle's, Santa Monica · [card ↗](https://arinazari.github.io/la-events/?e=a252d880b538)
-- `Sun 1/3` 🆕 **[Silverlake Flea](https://www.silverlakeflea.com/)** — 4561 W Colorado Blvd (Atwater Village), Atwater Village · [card ↗](https://arinazari.github.io/la-events/?e=de902d2faa7d)
-- `Sun 1/3` 🆕 **[Smorgasburg LA](https://www.smorgasburg.com/)** — ROW DTLA, 777 S Alameda St, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=9f6cdef3debd)
-- `Sun 1/3` 🆕 **[Atwater Village Farmers Market](https://www.seela.org/atwater-village)** — 3528 Larga Ave (Atwater Village), Atwater Village · [card ↗](https://arinazari.github.io/la-events/?e=7beb0b340e36)
+- `Thu 12/3` 🆕 **[Machine Club 12/3: Dave Aju + Annika's Bday](https://ra.co/events/2597329)** — Club Tee Gee, Atwater Village · [card ↗](https://arinazari.github.io/la-events/?e=bb570ec96dee) — *Dave Aju (Circus Company, Panorama Bar alum) plus Stacy Christine at Tee Gee is a deep, soulful-minimal booking for a short drive and little money; the pick of this stretch.*
+- `Mon 12/7` (+4 more dates) 🆕 **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2597453)** — The Lexington, DTLA · afters · [card ↗](https://arinazari.github.io/la-events/?e=cec10510866a)
+- `Sun 12/13` (+1 more date) 🆕 **[Sunday Sessions LA (Vinyl Only) Open Air](https://ra.co/events/2597300)** — TBA, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=ca977ec0d9ba)
+- `Sun 12/27` 🆕 **[Salsa & Vinyls Brunch](https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745)** — The Venice West, Venice · [card ↗](https://arinazari.github.io/la-events/?e=38db1aa25e04)
 
 **Updated**
-- `Mon 11/30` **[AFTERS 11- 30 ( MONDAY )](https://posh.vip/e/afters-11-30-monday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=3f9a1614e7fe)
-- `Mon 11/30` **[mmm… Collection 3 Runway](https://posh.vip/e/mmm-collection-3-runway)** — 1148 S Broadway, DTLA · $10.01 · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=f7a601b4c7ca)
-- `Tue 12/1` **[AFTERS 12-01 ( TUESDAY ) ](https://posh.vip/e/afters-1201-tuesday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=ec88366808d0)
-- `Sun 12/13` **[Synthesizer Soundbath 12pm-1:30pm feat. Chrome Sparks](https://www.eventbrite.com/e/synthesizer-soundbath-12pm-130pm-feat-chrome-sparks-tickets-2004686317741)** — Vintage Synthesizer Museum (Los Angeles), Los Angeles · afters · $15 · ↻ updated (start) · [card ↗](https://arinazari.github.io/la-events/?e=389aa85a988a)
 - `Fri 1/1` **[Project X New Years Day | Club Decades](https://www.eventbrite.com/e/project-x-new-years-day-club-decades-tickets-2004470951575)** — Boardner's by La Belle, Los Angeles · afters · $10.92-18.91 · ↻ updated (start) · [card ↗](https://arinazari.github.io/la-events/?e=7f5300c4364a)
 - `Sat 1/2` **[Second Wind:  Lee Burridge, RY X (DJ Set), JAMIIE](https://ra.co/events/2593373)** — ORIGIN, Los Angeles · afters · ↻ updated (start) · [card ↗](https://arinazari.github.io/la-events/?e=7a12a6b4a415)
 
 ## Next two weeks
 
-### Monday · November 30
-
-**Electronic & dance**
-- `11pm-5am` (Mon 11/30 +6 more) **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2591128)** — The Lexington, DTLA · afters · free w/rsvp b4 1 / $23 · [card ↗](https://arinazari.github.io/la-events/?e=91c754c1f681) — *Thursday is the best night of the Nightshift run for a late tech-house/minimal after-hours, and it's walkable DTLA. With no lineup listed, it's still only solid.*
-- `11pm` **[AFTERS 11- 30 ( MONDAY )](https://posh.vip/e/afters-11-30-monday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=3f9a1614e7fe)
-- `8pm` **[mmm… Collection 3 Runway](https://posh.vip/e/mmm-collection-3-runway)** — 1148 S Broadway, DTLA · $10.01 · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=f7a601b4c7ca)
-
-- *Also:* [YaYENNINGS ELECTRIC BAND](https://thebakedpotato.thundertix.com/events/271285) (The Baked Potato) · [Gary Wilson, Alley Girl, Good Dog Nigel](https://dice.fm/event/6af2192438f2800001f9969a) (Zebulon)
-
 ### Tuesday · December 1
 
 **Electronic & dance**
-- `11pm` **[AFTERS 12-01 ( TUESDAY ) ](https://posh.vip/e/afters-1201-tuesday-)** — 129 E 3rd St, DTLA · afters · free · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=ec88366808d0)
+- `11pm-5am` (Tue 12/1 +10 more) **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2591128)** — The Lexington, DTLA · afters · free w/rsvp b4 1 / $23 · [card ↗](https://arinazari.github.io/la-events/?e=91c754c1f681) — *Thursday is the best night of the Nightshift run for a late tech-house/minimal after-hours, and it's walkable DTLA. With no lineup listed, it's still only solid.*
+- `11pm` **[AFTERS 12-01 ( TUESDAY ) ](https://posh.vip/e/afters-1201-tuesday-)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=ec88366808d0)
 - `9pm` **[3rd Annual Red Bow Pageant 2027](https://posh.vip/e/3rd-annual-red-bow-pageant-2027)** — Precinct DTLA, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=a53720a3491f)
 
 **Live music**
@@ -89,20 +73,21 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 ### Thursday · December 3
 
 **Electronic & dance**
-- `11pm-5am` **[Kingpins, DJ Rave God, DJ Swerve, DJ Chlophonic, DJ Kimix](https://ra.co/events/2592187)** — Los Globos, Silver Lake · afters · $20.70-25.30 · [card ↗](https://arinazari.github.io/la-events/?e=259b9b0e5ac2) — *Los Globos late-night, 11pm-5am, walkable from Silver Lake, but the billing is a roster of unknown local DJs. Fine for a nearby late night, nothing to plan around.*
+- `10pm` 🆕 **[Machine Club 12/3: Dave Aju + Annika's Bday](https://ra.co/events/2597329)** — Club Tee Gee, Atwater Village · [card ↗](https://arinazari.github.io/la-events/?e=bb570ec96dee)  
+  Dave Aju is a proper deep cut for a small Atwater room, and Stacy Christine is the right local to pair him with. Machine Club is a dependable low-key house night, and this is a good one.
 - `9pm` **[Art Night After](https://posh.vip/e/art-night-after-5)** — Florentín Rooftop Bar · day party · free · [card ↗](https://arinazari.github.io/la-events/?e=81704c541d2f)
 
 **Live music**
-- `10pm-2am` **[Anna Luna](https://dice.fm/event/8edkxw-minty-boi-presents-anna-luna-live-in-los-angeles-3rd-dec-el-cid-los-angeles-tickets)** — El Cid (Los Angeles), Silver Lake · $26.96 · [card ↗](https://arinazari.github.io/la-events/?e=7984addbf2ad)
+- `10pm-2am` **[Anna Luna](https://dice.fm/event/8edkxw-minty-boi-presents-anna-luna-live-in-los-angeles-3rd-dec-el-cid-los-angeles-tickets)** — El Cid (Los Angeles), Silver Lake · $26.96 · [card ↗](https://arinazari.github.io/la-events/?e=7984addbf2ad) — *Synthpop/witch-house/shoegaze live show at El Cid, not a house night; the genre tag oversold it, but it is a walkable Silver Lake room.*
 
 ### Friday · December 4
-*The night:* pizza at Pizzeria Bianco downtown around 8:30, then pick a lane — Rebekah all night long (in before midnight for $25) or Bodyshop until 6. Zhu at Reframe from 10 is the pricier, earlier alternative. Ask the concierge for the full plan.
+*The night: pizza at Pizzeria Bianco downtown around 8, then pick your all-nighter — DJ TOOL's four-hour vinyl set from 10, or Rebekah open-to-close from 11. Both rooms are still unannounced, so let whichever address drops first decide; the concierge can time the full plan.*
 
 **Electronic & dance**
-- `11pm-6am` **[Bodyshop: Fashion, John Bryars, Katie Rex, Mazibody](https://ra.co/events/2583128)** — TBA - DTLA, DTLA · $35-50 · [card ↗](https://arinazari.github.io/la-events/?e=e467a3798128)  
-  Secret-location DTLA all-nighter that runs to 6am, with a bill of local up-and-comers and a Brooklyn guest. It leans harder and darker than your groove side, but the warehouse-until-sunrise format is the draw. Check the address drop before buying.
 - `11pm-5am` **[WORK Harder presents: Rebekah [All Night Long]](https://ra.co/events/2550792)** — TBA - Los Angeles, Los Angeles · $25 b4 12 / $35-42 · [card ↗](https://arinazari.github.io/la-events/?e=d49b0edf123d)  
   An all-night-long set from a proper UK techno veteran, location still secret. That open-to-close format is the draw; expect it to be hard-leaning.
+- `10pm-6am` **[Information - All Vinyl Night: DJ TOOL (4 hour set) + Daura + Yessi](https://ra.co/events/2576226)** — TBA - Secret Location DTLA , DTLA · $17.25-40.25 · [card ↗](https://arinazari.github.io/la-events/?e=92b79284bfc3)  
+  A four-hour DJ TOOL set on all vinyl is the hook: long format, no rush, secret DTLA room. Details are thin so treat it as a maybe until the location drops, but the format alone makes it worth watching.
 - `10pm-3am` **[Zhu](https://dice.fm/event/6dgvq8-zhu-opening-party-4th-dec-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles) · big room · $70+ · [card ↗](https://arinazari.github.io/la-events/?e=611b75bdc0b1)  
   Zhu is a real name with a moody, synthy house sound, and $70+ buys you a headliner-only night at a new-ish room. Go for the set, not for discovery.
 - `4pm` **[Grace Bones presents House of Chic](https://ra.co/events/2594377)** — TBA -  Select Fm London, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=744da48149fd)
@@ -112,7 +97,7 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `8:30pm` **[So Cal Emo and Pablo House present…      Lágrimas    Abbeys Garden ‍  ‍ (Las Veg](https://www.thesmell.org/events/friday-december-4-2026)** — The Smell, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=da20ebd66222)
 
 ### Saturday · December 5
-*The night:* oysters at Found Oyster, Heidi Lawden at Good Boy from 10, then TUNNEL's fifth once the location drops — it runs to 6, so there's no rush to get there before 1. Ask the concierge for the full plan.
+*The night: dig through Analog Outlaw at 2220 Arts from noon, catch Heidi Lawden at the EDITION from 10, then cross town for TUNNEL once it's properly going around 1 and stay till 6. Ask the concierge for dinner in between.*
 
 **Electronic & dance**
 - `11pm-6am` ⭐ **[TUNNEL 5YR: Special Guest (Berghain), ROZA Terenzi, Dj Warning, James Axon, & OZA](https://ra.co/events/2477620)** — TBA, Los Angeles · $40-50 · [card ↗](https://arinazari.github.io/la-events/?e=e0f171a317bc)
@@ -122,15 +107,12 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
   Location-TBA, 11pm-6am is the right shape for a proper late one, but I can't vouch for the lineup. It's a punt on the WORK crew and the format.
 - `10pm-4am` **[CSW x Earthdog Records - Woody92, djfix, jek](https://ra.co/events/2586932)** — TBA - Downtown, DTLA · $16.50-38.55 · [card ↗](https://arinazari.github.io/la-events/?e=f65daee839dc)  
   A Dutch DJ plus the two Earth Dog Records label heads from New York is a more interesting booking than most DTLA TBA nights. It runs 10pm to 4am, and the location is still a secret, so confirm the address before you commit.
-- `5pm` **[Deorro Botas Y Rave](https://insomniac.frontgatetickets.com/event/zue8vpc11kfkfz5n/?utm_source=promoters&utm_medium=19hz&utm_campaign=deorrola1205)** — Grand Park (Los Angeles), DTLA · day party · $74+ · [card ↗](https://arinazari.github.io/la-events/?e=25dd85f29887) — *Deorro's Botas Y Rave is big-room house with a regional Mexican crossover. It's a fun daytime Grand Park show but not the groove you're after.*
+- `5pm` (Sat 12/5 + Sun 12/6) **[Deorro Botas Y Rave](https://insomniac.frontgatetickets.com/event/zue8vpc11kfkfz5n/?utm_source=promoters&utm_medium=19hz&utm_campaign=deorrola1205)** — Grand Park (Los Angeles), DTLA · day party · $74+ · [card ↗](https://arinazari.github.io/la-events/?e=25dd85f29887) — *Deorro's Botas Y Rave is big-room house with a regional Mexican crossover. It's a fun daytime Grand Park show but not the groove you're after.*
 
 **Live music**
 - `12pm` **[Analog Outlaw: Analog Media Fair](https://dice.fm/event/6acd5c7cacb2f70001f28876)** — 2220 Arts + Archives, Historic Filipinotown · [card ↗](https://arinazari.github.io/la-events/?e=e50bbb84b1b4)
 
 ### Sunday · December 6
-
-**Electronic & dance**
-- `5pm` 🆕 **[Sunday Sessions LA (Vinyl Only) Open Air](https://ra.co/events/2596218)** — Apotheke, Chinatown · day party · [card ↗](https://arinazari.github.io/la-events/?e=c8f7087d918f)
 
 **Live music**
 - `9pm` **[LANNDS](https://app.opendate.io/e/laands-small-shake-december-06-2026-758579)** — Permanent Records Roadhouse, Cypress Park · $10 ADVANCE $15 DOS · [card ↗](https://arinazari.github.io/la-events/?e=fbb69b434a89)
@@ -147,7 +129,7 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `8pm` **[Telemakus *Eight Ring Revival* Album Release](https://dice.fm/event/6ac84e669598710001bb50ff)** — 2220 Arts + Archives, Historic Filipinotown · $16.85 · [card ↗](https://arinazari.github.io/la-events/?e=60c31f2fef4c)
 - `6pm` **[Tommy Stinson](https://app.opendate.io/e/tommy-stinson-december-07-2026-795250)** — Permanent Records Roadhouse, Cypress Park · $25 · [card ↗](https://arinazari.github.io/la-events/?e=29e3dc8f5766)
 
-- *Also:* [ALL-STAR JAM SESSION BENEFIT](https://santamonica.harvelles.com/events/146237) (Harvelle's) · [DREW LAWRENCE PRESENTS](https://santamonica.harvelles.com/events/145164) (Harvelle's)
+- *Also:* [ALL-STAR JAM SESSION BENEFIT](https://santamonica.harvelles.com/events/146237) (Harvelle's)
 
 ### Tuesday · December 8
 
@@ -157,7 +139,6 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 
 **Live music**
 - `4:30pm` **[L. Young featuring Crystal Starr: Soul for the Holiday](https://www.vibratogrilljazz.com/music/l-young-featuring-crystal-starr-soul-for-the-holiday)** — Vibrato Grill Jazz, Bel Air · [card ↗](https://arinazari.github.io/la-events/?e=be0206c09684)
-- `8pm` **[L'Rain, zayALLCAPS](https://dice.fm/event/6a4aa2fb1634340001eed0df)** — 2220 Arts + Archives, Historic Filipinotown · $28.33 · [card ↗](https://arinazari.github.io/la-events/?e=9835cecfb06d)
 
 - *Also:* [Destiny of Desire](https://www.musiccenter.org/tmc-offstage/#) (Mark Taper Forum)
 
@@ -169,7 +150,6 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 
 **Live music**
 - `6pm` **[Basic](https://app.opendate.io/e/basic-december-09-2026-730423)** — Permanent Records Roadhouse, Cypress Park · $20 · [card ↗](https://arinazari.github.io/la-events/?e=9ba867bcc9e0)
-- `8pm` **[Frost Children - 3rd Show Added!](https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets)** — Fonda Theatre, Hollywood · $101-239 · [card ↗](https://arinazari.github.io/la-events/?e=89fb3d7a6a0d)
 
 - *Also:* [Elf the Musical (Touring)](https://www.ticketmaster.com/elf-the-musical-touring-los-angeles-california-12-09-2026/event/0B006521A8C8414E) (Hollywood Pantages Theatre)
 
@@ -178,13 +158,12 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 **Electronic & dance**
 - `time TBA` **[Afterlife Afterparty: Frost Children (DJ Set), Syzy](https://avalonhollywood.com/event/afterlife-afterparty-frost-children-dj-set-upcoming-edm-shows-nightlife-concerts-events-tonight-tomorrow-2026-dec-10-best-nightclub-near-me-hollywood-los-angeles/)** — Avalon Hollywood, Hollywood · big room · [card ↗](https://arinazari.github.io/la-events/?e=6faf4d65fd9f) — *Afterlife branding and Syzy carry it, but Frost Children's DJ set is hyperpop/hardstyle-leaning chaos, which isn't the melodic Afterlife sound.*
 - `10pm` **[Change the Beat: Sound Los Angeles — Conference & Club Night](https://laylo.com/changethebeat/CTBLA)** — Sound Nightclub (Los Angeles), Hollywood · $17 · [card ↗](https://arinazari.github.io/la-events/?e=8d66b12b744f)
-- `11pm` 🆕 **[AFTERS 12-10 ( THURSDAY )](https://posh.vip/e/afters-1210-thursday-)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=26be2f0e0bf6)
 
 **Live music**
 - `6pm` **[Tiger Le Flor](https://link.dice.fm/N5120577da9e)** — Permanent Records Roadhouse, Cypress Park · [card ↗](https://arinazari.github.io/la-events/?e=e77d21b53ba0)
 
 ### Friday · December 11
-*The night:* Summit at the Coliseum from 8 if you want the spectacle, then Beyer's Drumcode night at Reframe runs to 3 — or skip the stadium and do Drumcode properly from the start. Putivuelta at District 7 goes to 5 if you still have legs.
+*The night: it's a fork, not a sequence — Summit at the Coliseum at 8 and then District 7 till 5 if you want more, or skip the stadium and give the whole night to Beyer at Reframe, 10 to 3.*
 
 **Electronic & dance**
 - `10pm-3am` ⭐ **[Drumcode: Adam Beyer, Dreya V, Marco Faraone](https://dice.fm/event/mxyk5l-drumcode-la-11th-dec-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles) · $68+ · [card ↗](https://arinazari.github.io/la-events/?e=2272a7be3b9b)  
@@ -205,7 +184,7 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `7:30pm` **[Cirque Musica Holiday Wonderland](https://www.ticketmaster.com/cirque-musica-holiday-wonderland-los-angeles-california-12-11-2026/event/090064ED94A04FF3)** — Orpheum Theatre, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=a6023895f148)
 
 ### Saturday · December 12
-*The night:* the Venice day party from 2 if you want an afternoon, Thai at Night + Market Song, A Club Called Rhonda at Los Globos before 11 for the cheap door, then Certified Groovers downtown from midnight until whenever you give up (it runs to 8am).
+*The night: the Anjunadeep-inspired afternoon in Venice from 2, a long dinner break, then Certified Groovers downtown from 11 — it runs to 8am, so there's no rush to arrive.*
 
 **Electronic & dance**
 - `11pm-8am` **[Certified Groovers: Maher Daniel, Federico Daiup, Ian & Gilberto](https://ra.co/events/2576579)** — TBA - Downtown Los Angeles, DTLA · $25 · [card ↗](https://arinazari.github.io/la-events/?e=a83a0a8734fa)
@@ -221,17 +200,23 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 ### Sunday · December 13
 
 **Electronic & dance**
-- `2pm` **[Synthesizer Soundbath 12pm-1:30pm feat. Chrome Sparks](https://www.eventbrite.com/e/synthesizer-soundbath-12pm-130pm-feat-chrome-sparks-tickets-2004686317741)** — Vintage Synthesizer Museum (Los Angeles), Los Angeles · afters · $15 · ↻ updated (start) · [card ↗](https://arinazari.github.io/la-events/?e=389aa85a988a)
+- `6pm` 🆕 **[Sunday Sessions LA (Vinyl Only) Open Air](https://ra.co/events/2597300)** — TBA, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=ca977ec0d9ba)
 
 **Live music**
 - `8:30pm` **[Gamma](https://www.thesmell.org/events/sunday-december-13-2026)** — The Smell, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=e2009cfe8a07)
-- `6pm` **[The Heeters](https://app.opendate.io/e/the-heeters-december-13-2026-751109)** — Permanent Records Roadhouse, Cypress Park · $10 ADVANCE $15 DOS · [card ↗](https://arinazari.github.io/la-events/?e=8cdadaf13ba7)
+
+### Monday · December 14
+
+**Live music**
+- `8pm` **[Jason Achilles](https://ra.co/events/2580220)** — The Redwood Bar And Grill, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=22241dfe8a2f)
+
+- *Also:* [Holidays in United States, Stella + punxsutawney](https://dice.fm/event/6ad2816baadbc90001b06525) (Zebulon) · [PBW Presents: daine](https://www.ticketmaster.com/pbw-presents-daine-los-angeles-california-12-14-2026/event/09006518DD11CC7F) (The Echo) · [Echoe Events Present: Skaiwater](https://www.ticketmaster.com/echoe-events-present-skaiwater-los-angeles-california-12-14-2026/event/090065181D07660D) (Echoplex) · [Fantastic Reality x Make Out Music Present: nihmune](https://www.ticketmaster.com/fantastic-reality-x-make-out-music-los-angeles-california-12-14-2026/event/09006519032C3789) (The Moroccan Lounge)
 
 ## Weekends ahead
 
 ### Weekend of Fri 12/18
 - `Sat 12/19` **[Whynotus w/ Kimonos, Malone, Sabrosura Boyz, Ferra Black](https://www.ticketweb.com/event/whynotus-w-kimonos-malone-sabrosura-academy-la-tickets/14373514?REFID=clientsitewp&_gl=1*3hlvuo*_gcl_au*MTcwNjE4NTgxMS4xNzkxNTAxNzkzLjEwMjAwOTM1MjkuMTc5MjAyMzA2OC4xNzkyMDIzMDY3LjYwMzgyMjQ4My4xNzkyMDIzMDY4LjE3OTIwMjMwNjc.*_ga*OTI2OTkxNzMxLjE3OTE1MDE3OTM.*_ga_6WW85J13VG*czE3OTIwMjMwNjYkbzMkZzAkdDE3OTIwMjQ1ODEkajYwJGwwJGgxOTkxNzQ4MzUy)** — Academy (Los Angeles), Hollywood · big room · 21+ · [card ↗](https://arinazari.github.io/la-events/?e=749eaa0bcbb1) — *Tech-house night at the Academy with Sabrosura Boyz, a groove-forward LA duo cosigned by the Martinez Brothers. The rest of the bill is unknown, but it's squarely your genre. This is a hall-scale club night, not a warehouse.*
-- `Sat 12/19` **[Nora En Pure](https://dice.fm/event/xegxka-nora-en-pure-19th-dec-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles) · $68+ · [card ↗](https://arinazari.github.io/la-events/?e=570fe74d9c31) — *Nora En Pure is a melodic and deep house name with real draw, in the Anjuna-adjacent lane. $68+ is steep, and the Reframe room is a guess.*
+- `Sat 12/19` **[WORK presents 999999999 Invites: 999999999, Annika Wolfe, Boston 168 [Live], & Kaiser](https://ra.co/events/2556546)** — TBA - Los Angeles, Los Angeles · $50-70 · [card ↗](https://arinazari.github.io/la-events/?e=1bce172f4553) — *WORK is a proper TBA-location 11pm-6am party, with Annika Wolfe and a live Boston 168 set on the electro/techno edge. It leans harder than your groove lane but it's real warehouse energy.*
 - `Sat 12/19` **[Paradisco](https://ra.co/events/2584271)** — Kiss Kiss Bang Bang, Koreatown · free · [card ↗](https://arinazari.github.io/la-events/?e=99d98a2d0aaf) — *Free house/disco night at Kiss Kiss Bang Bang. The groove fits and there's no cover, but no lineup is posted, so it's a casual drop-in. Second of two dates.*
 - `Fri 12/18` **[Taylor Torrance, Nina J, Drakk, Vangar](https://www.ticketweb.com/event/taylor-torrence-exchange-la-tickets/15068993?REFID=clientsitewp&_gl=1*1xwpqrf*_gcl_au*MjExMjc1Njk3MS4xNzk1MDQ3ODk2LjczOTQ2NjM3Ni4xNzk1NzE0MTk4LjE3OTU3MTQxOTguMjAxNjA3MjkxMS4xNzk1NzE0MTk4LjE3OTU3MTQxOTg.*_ga*NjMzMzAyOTA4LjE3ODcxOTM1Nzg.*_ga_BTS527YBS4*czE3OTU3MTQxOTckbzEyJGcwJHQxNzk1NzE0MTk4JGo1OSRsMCRoNzAzNjg0MzQ0)** — Exchange (Los Angeles), DTLA · free w/rsvp b4 11pm / $15 · [card ↗](https://arinazari.github.io/la-events/?e=afff7e6cfcad) — *Free-RSVP techno/trance at Exchange with local names. Fine DTLA filler, but it's not a destination night.*
 - *…plus 18 more that weekend — full list: [weekend digest](weekends/2026-12-18.md)*
@@ -248,7 +233,7 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `Thu 12/31` ⭐ **[Countdown NYE 2026](https://ra.co/events/2523929)** — NOS Event Center, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=535f6e34e59c)
 - `Fri 1/1` ⭐ **[Sidepiece](https://dice.fm/event/yy232r-sidepiece-1st-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · $53.26 · [card ↗](https://arinazari.github.io/la-events/?e=d1f90cf65cc7)
 - `Thu 12/31` **[Get It Together New Year's Eve 2026 - Oscar P, Coflo, Seeps](https://ra.co/events/2572827)** — Commonality Collective, Los Angeles · afters · $23-57.45 · [card ↗](https://arinazari.github.io/la-events/?e=5955f9fe8e2c)
-- *…plus 13 more that weekend — full list: [weekend digest](weekends/2027-01-01.md)*
+- *…plus 14 more that weekend — full list: [weekend digest](weekends/2027-01-01.md)*
 
 ## On the marquee
 
@@ -268,17 +253,17 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 ## Around town
 
 *Notable around the city — not ranked to taste; here so you stay apprised.*
-- `Mon 11/30` **L.A. County Tree Lighting Ceremony** — The Music Center, Jerry Moss Plaza · DTLA  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=77a407e858b0) <!-- tier3:gloss 77a407e858b0 -->
+- `Wed 12/2` **[Popular Kids Club Comedy Show](https://dice.fm/event/6b0773544583b90001ebaab5)** — Permanent Records Roadhouse · Cypress Park  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=2199203fd541) <!-- tier3:gloss 2199203fd541 -->
 - `Wed 12/2` **Paul McCarthy's Chocolate Factory** — The Performance Art Museum · Chinatown  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=1e2626ab90b2) <!-- tier3:gloss 1e2626ab90b2 -->
+- `Thu 12/3` **DTLA ArtNight** — Downtown L.A. galleries; Vendor Night Market at the Spring Arcade · DTLA  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=a8f84cc76fe7) <!-- tier3:gloss a8f84cc76fe7 -->
+- `Fri 12/4` **[The Neighbourhood: THE WOURLD TOUR](https://www.ticketmaster.com/the-neighbourhood-the-wourld-tour-inglewood-california-12-04-2026/event/09006443CD5C89D1)** — Kia Forum · Inglewood  ·  *editorial, big-venue* · [card ↗](https://arinazari.github.io/la-events/?e=36248b29c86d) <!-- tier3:gloss 36248b29c86d -->
 - `Fri 12/4` **[Angine de Poitrine](https://www.ticketmaster.com/angine-de-poitrine-los-angeles-california-12-04-2026/event/090064A7ABE2D617)** — The Wiltern · Koreatown  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=2c1594f123c1) <!-- tier3:gloss 2c1594f123c1 -->
+- `Fri 12/4` **[Pretty But Wicked Presents: Alison's Halo](https://www.ticketmaster.com/pretty-but-wicked-presents-alisons-halo-los-angeles-california-12-04-2026/event/09006523C656ABB3)** — Teragram Ballroom · Westlake  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=3cbcbb49aec1) <!-- tier3:gloss 3cbcbb49aec1 -->
 - `Sat 12/5` **The Venice Fest** — Along Venice Boulevard · Mar Vista  ·  *editorial, festival* · [card ↗](https://arinazari.github.io/la-events/?e=7f929938deb1) <!-- tier3:gloss 7f929938deb1 -->
 - `Sat 12/5` **Candy Canes, Carols and Cheer: The Master Chorale Salutes the Holidays** — Walt Disney Concert Hall · DTLA  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=e8f7cc01b29f) <!-- tier3:gloss e8f7cc01b29f -->
-- `Sat 12/5` **In Todo** — SUAY Sew Shop · Silver Lake  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=6ce7bb178f31) <!-- tier3:gloss 6ce7bb178f31 -->
-- `Sat 12/5` **Holidayfest** — South Lake Avenue; artisan market at The Commons (140 S Lake Ave) · Pasadena  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=dd9eccdfeaef) <!-- tier3:gloss dd9eccdfeaef -->
-- `Sat 12/5` **The Chocolate Dispensary Holiday Market** — Outside The Chocolate Dispensary · Echo Park  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=d2a69b1c1023) <!-- tier3:gloss d2a69b1c1023 -->
+- `Sun 12/6` **Hanukkah Festival** — Skirball Cultural Center  ·  *editorial, festival* · [card ↗](https://arinazari.github.io/la-events/?e=2c70d96210d6) <!-- tier3:gloss 2c70d96210d6 -->
 - `Sat 12/12` **Marina del Rey Holiday Boat Parade** — Fisherman's Village / Burton Chace Park · Marina Del Rey  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=1a3ccf06f238) <!-- tier3:gloss 1a3ccf06f238 -->
 - `Sat 12/12` **[KROQ Almost Acoustic Christmas](https://www.ticketmaster.com/kroq-almost-acoustic-christmas-inglewood-california-12-12-2026/event/0900655BD381EF41)** — Kia Forum · Inglewood  ·  *editorial, big-venue* · [card ↗](https://arinazari.github.io/la-events/?e=116c427531c7) <!-- tier3:gloss 116c427531c7 -->
-- `Sat 12/12` **[Spanish Harlem Orchestra: Salsa Navidad](https://www.thesoraya.org)** — The Soraya · Northridge  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=c8dca4acbae5) <!-- tier3:gloss c8dca4acbae5 -->
 - `Sun 12/13` **[Rose Bowl Flea Market Sunday, December 13, 2026](https://www.eventbrite.com/e/rose-bowl-flea-market-sunday-december-13-2026-tickets-1977732048797)** — Rose Bowl Stadium · Pasadena  ·  *editorial, big-venue* · [card ↗](https://arinazari.github.io/la-events/?e=68bb367675f8) <!-- tier3:gloss 68bb367675f8 -->
 
 ## On the radar
@@ -293,6 +278,7 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `Fri 2/5` **[Hot Since 82](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles)  ·  *Hot Since 82* · [card ↗](https://arinazari.github.io/la-events/?e=9b53596f2eb9) <!-- tier3:gloss 9b53596f2eb9 -->
 - `Fri 2/5` **[Dark Star Orchestra 2 Day Pass](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91)** — The Wiltern · Koreatown  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=a54d090cdd4b) <!-- tier3:gloss a54d090cdd4b -->
 - `Sat 2/6` **[Classics : Painting in Notes](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922)** — Terrace Theater - Long Beach Convention and Entertainment Center · Long Beach  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=48a79589a6a4) <!-- tier3:gloss 48a79589a6a4 -->
+- `Sat 2/6` **[CCCA CNYP 2027 presents 2027 Spring Festival Gala](https://www.ticketmaster.com/ccca-cnyp-2027-presents-2027-spring-thousand-oaks-california-02-06-2027/event/0B00656CDFCE62BA)** — Fred Kavli Theatre- B of A Performing Arts Center,Thousand Oaks · Thousand Oaks  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=01b1779585a2) <!-- tier3:gloss 01b1779585a2 -->
 - `Sat 2/20` **[Patrick Topping](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles) · Hollywood  ·  *Patrick Topping* · [card ↗](https://arinazari.github.io/la-events/?e=d46d3fbcf082) <!-- tier3:gloss d46d3fbcf082 -->
 - `Sat 2/20` **[Hellfest West 2027](https://www.ticketweb.com/event/hellfest-west-2027-the-fox-theater-tickets/15054963?REFERRAL_ID=tmfeed)** — The Fox Theater - Pomona · Pomona  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=5bf372566b12) <!-- tier3:gloss 5bf372566b12 -->
 - `Tue 2/23` **[The Flaming Lips - 2 Day Pass](https://www.ticketmaster.com/the-flaming-lips-223-los-angeles-california-02-23-2027/event/09006557B75417C7)** — The Bellwether · DTLA  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=df7c23bbe674) <!-- tier3:gloss df7c23bbe674 -->
@@ -304,17 +290,16 @@ Quiet Monday, quiet Tuesday: the free DTLA afters are there if you're restless, 
 - `Fri 3/19` **[2 Day Pass: The Growlers - City Club 10 Year Anniversary Tour](https://www.ticketmaster.com/2-day-pass-the-growlers-city-los-angeles-california-03-19-2027/event/0900654CF004D2A7)** — The Wiltern · Koreatown  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=a159acdea712) <!-- tier3:gloss a159acdea712 -->
 
 **April 2027**
-- `Sat 4/10` **[Basscon presents Lil Texas](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A)** — Hollywood Palladium · Hollywood  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=a69647972351) <!-- tier3:gloss a69647972351 -->
+- `Sat 4/10` **[2 DAY PASS - Lil Texas (4/9 & 4/10)](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A)** — Hollywood Palladium · Hollywood  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=45fa1ea0811f) <!-- tier3:gloss 45fa1ea0811f -->
 
 **May 2027**
 - `Sat 5/8` **[Kristin Key: Curveball Comedy Festival](https://www.ticketmaster.com/kristin-key-curveball-comedy-festival-palm-springs-california-05-08-2027/event/0A00656D9C228E82)** — Plaza Theatre · Palm Springs  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=1ddc01544fa0) <!-- tier3:gloss 1ddc01544fa0 -->
 - `Fri 5/14` **[Tig Notaro: Curveball Comedy Festival](https://www.ticketmaster.com/tig-notaro-curveball-comedy-festival-palm-springs-california-05-14-2027/event/0A00656BF723526D)** — Plaza Theatre · Palm Springs  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=461eb5610294) <!-- tier3:gloss 461eb5610294 -->
 - `Sat 5/15` **[Joel Kim Booster: Curveball Comedy Festival](https://www.ticketmaster.com/joel-kim-booster-curveball-comedy-festival-palm-springs-california-05-15-2027/event/0A00656BF14347F6)** — Plaza Theatre · Palm Springs  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=d043b8f8d67a) <!-- tier3:gloss d043b8f8d67a -->
-- `Sat 5/15` **[Bob The Drag Queen: Curveball Comedy Festival](https://www.ticketmaster.com/bob-the-drag-queen-curveball-comedy-palm-springs-california-05-15-2027/event/0A00656BD28E0EC3)** — Plaza Theatre · Palm Springs  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=e4002a923227) <!-- tier3:gloss e4002a923227 -->
 
 **The watch-list** — *festivals worth planning around*
 - **[Coachella 2027](https://www.coachella.com/)** — 4/9–11 and 4/16–18 · Empire Polo Club, Indio CA · **lineup pending** — Advance GA already sold out (~$549–599); official lineup not yet announced. Industry trades (Hits Daily Double) rumor Tame Impala + Dua Lipa headlining with Fred again.. in the "Returning to the Desert" slot — unconfirmed, ~7 months out.
 
 
 ---
-*Coverage note: the Gmail "Events" label was skipped this run (connector not available in the session); Eventbrite timed out in the core fetch for the third day running and was recovered on a standalone retry (99 events) — it is now marked flaky in sources.yaml; Beatport returned no events; the Pantages JSON-LD page returned no events; The Dresden, Vitello's and TRiP list only undated residencies; The Baked Potato, the Academy Museum and the UCLA Film & TV Archive calendars are JavaScript-rendered and could not be read; KCRW Presents returned HTTP 429; Harvelle's is partial (through 1/31) and Sam First is partial (through 1/16). Editorial roundups: Eater LA, Secret LA and Dirty Epic could not be read; 6AM has no current LA picks; We Like LA and Discover LA had only published through 11/29. Spotify sync failed for 2 of 3 connected profiles (Worker 502) — those feeds keep their last good music layer.*
+*Coverage note: the Gmail "Events" label was skipped this run (connector not available in the session); Eventbrite failed in the core fetch for the fourth day running and was recovered on a standalone retry (101 events) — it stays marked flaky in sources.yaml; Beatport returned no events; Harvelle's is partial (through 1/31) and Sam First is partial (through 1/6); The Dresden, TRiP, Vitello's, The Baked Potato and KCRW Presents were not read this run (undated or unreadable calendars). Editorial roundups: LAist has not posted a new roundup since Thanksgiving week; UncoverLA's newest pop-ups post is from 10/2; Eater LA, Secret LA and the LA Times are flaky and were skipped; Time Out LA, We Like LA and Discover LA were read. Spotify sync failed for 2 of 3 connected profiles (Worker 502) for the second day running — those feeds keep their last good music layer.*

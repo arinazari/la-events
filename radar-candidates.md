@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 11/30/2026 deterministically (no API). 163 candidates. Signals: big-venue 140, festival 21, tracked 3._
+_Generated 12/1/2026 deterministically (no API). 168 candidates. Signals: big-venue 144, festival 22, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -36,7 +36,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 4/10 | 4 | Basscon presents Lil Texas | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A) |
+| Sat 4/10 | 4 | 2 DAY PASS - Lil Texas (4/9 & 4/10) | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A) |
 
 ## February 2027
 
@@ -53,6 +53,12 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sat 3/6 | 3 | Boots in the Park | SilverLakes Festival Grounds | festival | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAx-_) |
 | Fri 3/19 | 3 | 2 Day Pass: The Growlers - City Club 10 Year Anniversary T | The Wiltern | festival | [link](https://www.ticketmaster.com/2-day-pass-the-growlers-city-los-angeles-california-03-19-2027/event/0900654CF004D2A7) |
+
+## February 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 2/6 | 2 | CCCA CNYP 2027 presents 2027 Spring Festival Gala | Fred Kavli Theatre- B of A Perform | festival | [link](https://www.ticketmaster.com/ccca-cnyp-2027-presents-2027-spring-thousand-oaks-california-02-06-2027/event/0B00656CDFCE62BA) |
 
 ## May 2027
 
@@ -139,6 +145,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 1/22 | 3 | Pancho Barraza | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC) |
 | Sat 1/23 | 3 | Joyce Manor | Kia Forum | big-venue | [link](https://www.ticketmaster.com/joyce-manor-inglewood-california-01-23-2027/event/090064F8E444D2E7) |
 | Sat 1/23 | 3 | Swimming Paul | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1645234/swimming-paul-tickets) |
+| Sat 1/23 | 3 | Cash Money & No Limit Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/cash-money-no-limit-tour-inglewood-california-01-23-2027/event/09006579F573BD28) |
 | Fri 1/29 | 3 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-29-2027/event/090064A4B7E1FA1A) |
 | Fri 1/29 | 3 | AYYBO | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1629391/ayybo-tickets) |
 | Sat 1/30 | 3 | Hassan Shamaizadeh: Final Curtain | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/hassan-shamaizadeh-final-curtain-inglewood-california-01-30-2027/event/0A006575FBB499BC) |
@@ -155,6 +162,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 2/13 | 3 | Los Tucanes De Tijuana | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/los-tucanes-de-tijuana-inglewood-california-02-13-2027/event/090064DEC0F49512) |
 | Sat 2/13 | 3 | Diana Ross - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sat 2/13 | 3 | Forever In My Soul Valentine's Concert | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/forever-in-my-soul-valentines-concert-ontario-california-02-13-2027/event/090065799B8F537E) |
+| Sat 2/13 | 3 | 16th Annual NFL Honors - Live On Netflix, Hosted By Jamie  | Kia Forum | big-venue | [link](https://www.ticketmaster.com/16th-annual-nfl-honors-live-on-inglewood-california-02-13-2027/event/090065788B503E04) |
 | Fri 2/19 | 3 | Conjunto Primavera | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC) |
 | Sat 2/20 | 3 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-20-2027/event/0A006521AE4654FC) |
 | Fri 2/26 | 3 | Morat YEM World Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/morat-yem-world-tour-2027-inglewood-california-02-26-2027/event/090064AFF1A0DF67) |
@@ -204,6 +212,8 @@ _Review → fold keepers into `festivals.yaml`._
 | Wed 5/19 | 3 | Deftones - North American Tour 2027 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26) |
 | Sat 5/22 | 3 | Niall Horan: Dinner Party Live On Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/niall-horan-dinner-party-live-on-inglewood-california-05-22-2027/event/090064A700F6CCC2) |
 | Wed 5/26 | 3 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/event/0900655401385F29) |
+| Sat 5/29 | 3 | Stray Kids World Tour [RUN IT LOS ANGELES] | SoFi Stadium | big-venue | [link](https://www.ticketmaster.com/stray-kids-world-tour-run-it-inglewood-california-05-29-2027/event/0A00655CEBC68D2B) |
+| Sat 5/29 | 3 | Calvin Harris - North America Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-29-2027/event/09006550C750EB26) |
 
 ## January 2027
 

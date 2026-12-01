@@ -2,7 +2,7 @@
 
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
-| [2026-12-04](2026-12-04.md) | 17 | TUNNEL 5YR: Special Guest (Berghain), ROZA Terenzi, Dj Warning, James Axon, & OZA |
+| [2026-12-04](2026-12-04.md) | 16 | TUNNEL 5YR: Special Guest (Berghain), ROZA Terenzi, Dj Warning, James Axon, & OZA |
 | [2026-12-11](2026-12-11.md) | 19 | Drumcode: Adam Beyer, Dreya V, Marco Faraone |
 | [2026-12-18](2026-12-18.md) | 20 | Taylor Torrance, Nina J, Drakk, Vangar |
 | [2026-12-25](2026-12-25.md) | 19 | DJ Isaac |
@@ -15,6 +15,6 @@
 | [2027-02-12](2027-02-12.md) | 15 | WORK presents Dubfire20: Dubfire, Truncate, & NEKTER |
 | [2027-02-19](2027-02-19.md) | 19 | Patrick Topping |
 | [2027-02-26](2027-02-26.md) | 19 | Romain Garcia |
-| [2027-03-05](2027-03-05.md) | 19 | Boogie T |
+| [2027-03-05](2027-03-05.md) | 18 | Boogie T |
 | [2027-03-12](2027-03-12.md) | 18 | Fatboy Slim |
 | [2027-03-19](2027-03-19.md) | 18 | Details coming soon... |
