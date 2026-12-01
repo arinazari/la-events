@@ -129,7 +129,8 @@ def catalog_eventbrite_urls() -> list:
     urls = []
     for rec in cat:
         for link in rec.get("links", []):
-            u = link.get("url", "")
+            # links are normally {url, ...} dicts, but some merged records carry bare URL strings
+            u = link if isinstance(link, str) else (link or {}).get("url", "")
             if EVENT_LINK.match(u or ""):
                 urls.append(u)
     return urls
