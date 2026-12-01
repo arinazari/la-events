@@ -1,15 +1,209 @@
 {
-  "version": "766c5d236872",
-  "content_version": "5201ea899c60",
-  "count": 2898,
-  "fetched_at": "2026-11-30T13:16:29+00:00",
-  "added": 0,
-  "updated": 1,
+  "version": "a54002baf2e3",
+  "content_version": "e291421f1034",
+  "count": 2963,
+  "fetched_at": "2026-12-01T13:13:06+00:00",
+  "added": 100,
+  "updated": 53,
   "changes": [
     {
-      "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
-      "date": "2026-12-13",
-      "venue": "Rose Bowl Stadium",
+      "title": "Recall: MoRuf, Devin Tracy, Silas Short",
+      "date": "2026-12-01",
+      "venue": "Gold Diggers",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Beats n Babes DJ Workshop",
+      "date": "2026-12-01",
+      "venue": "Pirate Studios Silverlake",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "First Tuesdays: World AIDS Day & Deviant Game Night",
+      "date": "2026-12-01",
+      "venue": "Precinct",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "CSUN Freaky Friday",
+      "date": "2026-12-01",
+      "venue": "CSUN Function House",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Gila Monster Tour featuring De La Preme, Full Speed Family, Black Cat Bill",
+      "date": "2026-12-01",
+      "venue": "The Mint",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Popular Kids Club Comedy Show",
+      "date": "2026-12-02",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "price",
+        "start",
+        "lineup"
+      ]
+    },
+    {
+      "title": "The Gila Monster Tour",
+      "date": "2026-12-02",
+      "venue": "The Mint",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "The Residency - Sound Connections - Vol. 51 - \u201cAnchor\u201d - Mendeleyev x ITAI",
+      "date": "2026-12-03",
+      "venue": "Zula Den",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "The Sapphic Raver Presents: Big Gay Winter Rave at Beaches Tropicana",
+      "date": "2026-12-03",
+      "venue": "Beaches Tropicana",
+      "fields": [
+        "lineup"
+      ]
+    },
+    {
+      "title": "GORILLA GLUE & LIL NAKUR | AFTER PARTY by GOVORYAT.LA",
+      "date": "2026-12-03",
+      "venue": "Don Quixote",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Far Far Away A Shrek Dance Party | Club Decades",
+      "date": "2026-12-04",
+      "venue": "Boardner's By La Belle (Los Angeles) (Los Angeles)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Los Angeles: HOW THE GRINCH STOLE RIDDIM @ Catwalk Club [18+]",
+      "date": "2026-12-04",
+      "venue": "The Catwalk Club",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Indeed Indeed Presents: XL Middleton Album Release Party",
+      "date": "2026-12-04",
+      "venue": "Hello Stranger",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "2YR ANNIVERSARY [DAY 1]",
+      "date": "2026-12-04",
+      "venue": "TBA DTLA WAREHOUSE",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Casa de Chulas",
+      "date": "2026-12-04",
+      "venue": "Mi Coraz\u00f3n in Silver Lake",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "WA$TED x TRINITY: OMAKS (LA DEBUT) @ 1720 Warehouse [18+]",
+      "date": "2026-12-05",
+      "venue": "1720",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "HANDS ON YOUR HIPS",
+      "date": "2026-12-05",
+      "venue": "TBA - DTLA",
+      "fields": [
+        "lineup"
+      ]
+    },
+    {
+      "title": "SUNDAZE IN LA",
+      "date": "2026-12-06",
+      "venue": "TBA (drops after RSVP/approval)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+      "date": "2026-12-10",
+      "venue": "Vista Theater",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "RECOLLECT UNDERGROUND",
+      "date": "2026-12-10",
+      "venue": "TBD",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Oliver Koletzki",
+      "date": "2026-12-11",
+      "venue": "613 Imperial St",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Blade Runner 2026 | Club Decades",
+      "date": "2026-12-11",
+      "venue": "Boardner's by La Belle",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Orange County: SAMPLIFIRE w/ WARLORD @ The Circle OC [18+]",
+      "date": "2026-12-11",
+      "venue": "The Circle OC (Huntington Beach)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Storefront Church",
+      "date": "2026-12-11",
+      "venue": "Gold Diggers",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "WA$TED x TRINITY: ROOLER @ Globe Theatre [18+]",
+      "date": "2026-12-12",
+      "venue": "The Globe Theatre (Los Angeles)",
       "fields": [
         "start"
       ]
