@@ -3618,6 +3618,9 @@
       "price",
       "start",
       "lineup"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
     ]
   },
   {
@@ -3817,7 +3820,8 @@
     "url": "https://www.pamuseum.org/",
     "detail": "Wed-Sat 2-7pm through Dec 26.",
     "editorial_mentions": [
-      "We Like LA"
+      "We Like LA",
+      "Time Out LA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -5939,7 +5943,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "21+"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -6027,6 +6033,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "residency"
       ],
       "region": null,
@@ -7294,6 +7301,92 @@
     }
   },
   {
+    "source": "editorial",
+    "title": "Krampus at Red Lion Tavern",
+    "date": "2026-12-03",
+    "start": "18:00",
+    "venue": "Red Lion Tavern",
+    "neighborhood": "Silver Lake",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$18",
+    "url": "https://www.eventbrite.com/e/krampus-at-red-lion-tavern-tickets-2004739904019",
+    "detail": "Krampus night at the German tavern, 6 p.m.–2 a.m.; $18 advance / $20 door includes one drink ticket.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Downtown Culver City Holiday Tree Lighting Sled-tacular",
+    "date": "2026-12-03",
+    "start": "17:00",
+    "venue": "Town Plaza at The Culver Steps",
+    "neighborhood": "Culver City",
+    "category": "community",
+    "lineup": [],
+    "price": "Free",
+    "url": "https://downtownculvercity.com/event/2026-annual-downtown-culver-city-tree-lighting-sled-tacular/",
+    "detail": "Annual tree lighting starting 5 p.m. with the ceremony at 6 p.m.; free admission, advance registration required for sledding wristbands.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "DTLA ArtNight",
+    "date": "2026-12-03",
+    "start": "18:00",
+    "venue": "Downtown L.A. galleries; Vendor Night Market at the Spring Arcade",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [],
+    "price": "Free",
+    "url": "https://dtlaartnight.com/",
+    "detail": "First-Thursday art walk, 6–10 p.m., across 50+ galleries, museums and art spaces with a vendor night market at the Spring Arcade and a free shuttle until 1 a.m.",
+    "editorial_mentions": [
+      "We Like LA",
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "The Neighbourhood: THE WOURLD TOUR",
     "date": "2026-12-04",
     "start": "19:00",
@@ -7335,7 +7428,10 @@
       "near_home": false
     },
     "image": "https://s1.ticketm.net/dam/a/be9/38d164e7-789d-4134-8110-86f79e303be9_SOURCE",
-    "lineup_genre": "Rock"
+    "lineup_genre": "Rock",
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "Fetty Wap: Nostalgia Tour",
@@ -7426,7 +7522,8 @@
       "lineup"
     ],
     "editorial_mentions": [
-      "LAist"
+      "LAist",
+      "DiscoverLA"
     ]
   },
   {
@@ -7554,7 +7651,10 @@
       "near_home": false
     },
     "image": "https://s1.ticketm.net/dam/a/c6a/605ad60e-ac67-4366-8424-b9cb6fe24c6a_SOURCE",
-    "lineup_genre": "Comedy"
+    "lineup_genre": "Comedy",
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "Whethan - WAREHOUSE.WAVS TOUR (360 SHOW) - Ages 18+",
@@ -7763,6 +7863,9 @@
     "updated_at": "2026-11-29",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -8382,7 +8485,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -8759,6 +8864,9 @@
     "updated_at": "2026-09-16",
     "changed_fields": [
       "lineup"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -8813,7 +8921,8 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ]
   },
   {
@@ -10215,6 +10324,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp",
         "18+"
@@ -10668,6 +10778,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "album-release"
       ],
       "region": null,
@@ -12358,7 +12469,8 @@
     "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
     "detail": "Ticketed preview night 6-9pm for the Dec 4-6 makers market.",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -12386,7 +12498,8 @@
     "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
     "detail": "Rooftop screening series running Dec 4-23.",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -12687,7 +12800,7 @@
     "start": "2026-12-04T22:00:00-08:00",
     "end": "2026-12-05T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -12697,7 +12810,47 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198959875%2F473461263511%2F1%2Foriginal.20261201-021325?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1672%2C836&s=dafd54c6b420d35fa80a834a93902424",
     "url": "https://www.eventbrite.com/e/chapter-fridays-tickets-2004733650314",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Chef Alon Shaya at One Big Kitchen LA",
+    "date": "2026-12-04",
+    "start": null,
+    "venue": "One Big Kitchen LA",
+    "neighborhood": null,
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$50",
+    "url": "https://luma.com/68ujcql7",
+    "detail": "First-night-of-Chanukah event with chef Alon Shaya hosted by Aliza Sokolow; $50 includes latkes, coffee, sufganiyot and a signed copy of his book.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -12839,6 +12992,9 @@
     "updated_at": "2026-11-23",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -13019,6 +13175,9 @@
     "updated_at": "2026-08-06",
     "changed_fields": [
       "lineup"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -13334,6 +13493,9 @@
     "updated_at": "2026-11-29",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -13432,6 +13594,9 @@
     "updated_at": "2026-11-28",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -14878,7 +15043,10 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "Wooli: Mammoth Park",
@@ -15295,7 +15463,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "ICEF Performing Arts Presents Disney's \"DESCENDENTS THE MUSICAL\"",
@@ -15730,6 +15901,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -19304,7 +19476,8 @@
     "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
     "detail": "Holiday makers market, Sat & Sun 11am-5pm (run Dec 4-6).",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -19509,7 +19682,8 @@
     "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
     "detail": "L.A. Master Chorale holiday concert.",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -20189,6 +20363,9 @@
     "updated_at": "2026-11-29",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "DiscoverLA"
     ]
   },
   {
@@ -20407,7 +20584,10 @@
       "vibe": [],
       "region": "valley",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "Exhumed",
@@ -21078,7 +21258,10 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "editorial_mentions": [
+      "DiscoverLA"
+    ]
   },
   {
     "title": "Permanent Damage",
@@ -22150,7 +22333,9 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "21+"
+      ],
       "region": "westside",
       "near_home": false
     }
@@ -23277,7 +23462,8 @@
     "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
     "detail": "Holiday makers market, Sat & Sun 11am-5pm (run Dec 4-6).",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "DiscoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -23666,6 +23852,35 @@
       ],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Hanukkah Festival",
+    "date": "2026-12-06",
+    "start": null,
+    "venue": "Skirball Cultural Center",
+    "neighborhood": null,
+    "category": "community",
+    "lineup": [],
+    "price": null,
+    "url": "https://www.skirball.org/programs/hanukkah-festival",
+    "detail": "Afternoon Hanukkah festival at the Skirball ending with a sunset candle-lighting.",
+    "editorial_mentions": [
+      "DiscoverLA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sunset"
+      ],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -29305,7 +29520,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "all-ages"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -31323,7 +31540,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -31366,7 +31585,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -34250,7 +34471,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198962160%2F1372684577053%2F1%2Foriginal.20261201-030751?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C6480%2C3240&s=610398238b2d2fa23624c00a27be0695",
     "url": "https://www.eventbrite.com/e/w3n-fridays-friendsmas-1211-tickets-2005670986913",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
     "source": "eventbrite",
@@ -34260,7 +34490,7 @@
     "start": "2026-12-11T22:00:00-08:00",
     "end": "2026-12-12T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -34270,27 +34500,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198959975%2F473461263511%2F1%2Foriginal.20261201-021542?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1672%2C836&s=fe497952342178a13e574bfa64600d0a",
     "url": "https://www.eventbrite.com/e/chapter-fridays-tickets-2004733773683",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "title": "Daft Disko: Portland, OR",
-    "date": "2026-12-11",
-    "start": "2026-12-11T21:00:00-08:00",
-    "end": "2026-12-12",
-    "venue": "The Get Down",
-    "neighborhood": "Portland",
-    "address": "680 SE 6th Ave., Portland, OR 97214",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "13.33",
-    "detail": "Daft Disko returns to Portland!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187593506%2F290918113901%2F1%2Foriginal.20260624-203547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.987&fp-y=0.632&s=8c3bb42709776a2fa90a84666ac1d40a",
-    "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -36748,6 +36971,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": null,
@@ -40670,12 +40894,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -40707,7 +40931,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-01",
     "changed_fields": [
       "start"
     ],
@@ -42392,7 +42616,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -42919,7 +43143,18 @@
     "url": "https://avalonhollywood.com/event/depeche-mode-convention-los-angeles-2026-december-13/",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": "hall",
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
@@ -45066,7 +45301,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -48405,7 +48642,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -49246,7 +49485,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -50812,7 +51053,7 @@
     "start": "2026-12-18T22:00:00-08:00",
     "end": "2026-12-19T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -50822,7 +51063,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198960057%2F473461263511%2F1%2Foriginal.20261201-021715?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1672%2C836&s=a28fd2d79b6f205f858e2424403add53",
     "url": "https://www.eventbrite.com/e/chapter-fridays-tickets-2004733851917",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -52870,7 +53124,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -57463,6 +57719,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -58557,7 +58814,20 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-devin-daniels-23",
     "detail": "Devin Daniels, one of the most unique and exciting voices from LA's thriving creative music scene.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
@@ -59186,7 +59456,22 @@
     "url": "https://www.samfirstbar.com/events/joshua-wellington-wong-free-play-album-release-with-devin-daniels-matt-stubbs-jermaine-paul-angelo-velasquez",
     "detail": "LA-based pianist and composer Joshua Wellington Wong celebrates the release of his debut album.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "album-release"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "2026 Premium Season Tickets",
@@ -60440,7 +60725,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -60571,6 +60858,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "queer"
       ],
       "region": null,
@@ -62599,7 +62887,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -62684,7 +62974,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -62777,7 +63069,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -63968,7 +64262,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -69483,7 +69779,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198968509%2F139732991620%2F1%2Foriginal.20261201-063422?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=09c12c4ebf0a40255947ead5e4716b65",
     "url": "https://www.eventbrite.com/e/origin-presents-reborn-project-with-armen-miran-hraach-tickets-2005489436892",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
@@ -70395,7 +70704,20 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -82635,7 +82957,18 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-femmes-presents-pink-pony-brunch-216717",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Madds Buckley",
@@ -98694,7 +99027,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -108940,7 +109275,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -110599,6 +110936,33 @@
       ],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Alon Shaya Dinner at Max & Helen's",
+    "date": "2026-12-07",
+    "start": "16:00",
+    "venue": "Max & Helen's",
+    "neighborhood": null,
+    "category": "food-drink",
+    "lineup": [],
+    "price": null,
+    "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-11-30-2026-to-12-4-2026/",
+    "detail": "One-night visit from chef Alon Shaya with reservations 4–8 p.m.; regular menu plus signed books available.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
     }
   },
   {
