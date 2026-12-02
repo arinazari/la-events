@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/1/2026 deterministically (no API). 168 candidates. Signals: big-venue 144, festival 22, tracked 3._
+_Generated 12/2/2026 deterministically (no API). 172 candidates. Signals: big-venue 148, festival 22, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -167,6 +167,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 2/20 | 3 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-20-2027/event/0A006521AE4654FC) |
 | Fri 2/26 | 3 | Morat YEM World Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/morat-yem-world-tour-2027-inglewood-california-02-26-2027/event/090064AFF1A0DF67) |
 | Fri 2/26 | 3 | Joe - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
+| Fri 2/26 | 3 | Ricardo Arjona - Lo Que El Seco No Dijo Parte II | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB) |
 | Sat 2/27 | 3 | Kenia OS: K de Karma Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/kenia-os-k-de-karma-tour-inglewood-california-02-27-2027/event/0A00653EC6F228E1) |
 
 ## March 2027
@@ -219,7 +220,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Tue 1/5 | 2 | Styx | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Wed 1/6 | 2 | Styx | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Tue 1/12 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2) |
 | Wed 1/13 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418) |
@@ -249,6 +249,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Thu 2/18 | 2 | PABLO ALBORAN - GLOBAL TOUR KM0 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8) |
 | Sun 2/21 | 2 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-21-2027/event/0A006524AD56A71F) |
 | Tue 2/23 | 2 | Santana - 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
+| Thu 2/25 | 2 | Ricardo Arjona - Lo Que El Seco No Dijo Parte II | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD) |
 | Fri 2/26 | 2 | The Basement Yard Live | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/the-basement-yard-live-inglewood-california-02-26-2027/event/0A0064C2CCB3BA66) |
 
 ## March 2027
@@ -258,6 +259,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Mon 3/1 | 2 | Westlife 25 - The Anniversary North American Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/westlife-25-the-anniversary-north-american-inglewood-california-03-01-2027/event/0A00656ADC0EABE4) |
 | Fri 3/5 | 2 | Tim Allen - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 3/7 | 2 | Elevation Worship & Steven Furtick | Kia Forum | big-venue | [link](https://www.ticketmaster.com/elevation-worship-steven-furtick-inglewood-california-03-07-2027/event/09006528E7F4DAA3) |
+| Sun 3/21 | 2 | Dustin Lynch - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAIrp) |
 
 ## April 2027
 
@@ -288,6 +290,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 5/16 | 2 | TINASHE - 2nd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets) |
 | Tue 5/18 | 2 | TINASHE - 3rd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets) |
 | Wed 5/19 | 2 | Megadeth: Vaccination Of The Nations Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-inglewood-california-05-19-2027/event/09006567044C4559) |
+| Sun 5/30 | 2 | Calvin Harris - North America Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-30-2027/event/09006550C75DEB4A) |
 
 ## February 2027
 
@@ -298,6 +301,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 2/13 | 1 | La Arrolladora Banda El Limon: Si Las Miradas Matan | Honda Center | big-venue | [link](https://www.ticketmaster.com/la-arrolladora-banda-el-limon-si-anaheim-california-02-13-2027/event/09006543C9DE61DB) |
 | Thu 2/18 | 1 | Penn And Teller | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/25 | 1 | Puppers Presents Letterkenny Live | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/puppers-presents-letterkenny-live-inglewood-california-02-25-2027/event/0A0064C9D0ACDE80) |
+| Sun 2/28 | 1 | Yo-Yo Ma: Dear Fellow Humans | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yoyo-ma-dear-fellow-humans-inglewood-california-02-28-2027/event/0A006578BAD5A818) |
 
 ## March 2027
 

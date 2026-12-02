@@ -3,9 +3,9 @@
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
 | [2026-12-04](2026-12-04.md) | 16 | TUNNEL 5YR: Special Guest (Berghain), ROZA Terenzi, Dj Warning, James Axon, & OZA |
-| [2026-12-11](2026-12-11.md) | 19 | Drumcode: Adam Beyer, Dreya V, Marco Faraone |
-| [2026-12-18](2026-12-18.md) | 20 | Taylor Torrance, Nina J, Drakk, Vangar |
-| [2026-12-25](2026-12-25.md) | 19 | DJ Isaac |
+| [2026-12-11](2026-12-11.md) | 19 | JOHN SUMMIT - CTRL ESCAPE TOUR |
+| [2026-12-18](2026-12-18.md) | 20 | CLUB PIVETE |
+| [2026-12-25](2026-12-25.md) | 18 | DJ Isaac |
 | [2027-01-01](2027-01-01.md) | 20 | Sidepiece |
 | [2027-01-08](2027-01-08.md) | 20 | Mutate: Luca Lush, Angel Cannon, Amayah |
 | [2027-01-15](2027-01-15.md) | 18 | Nocturna |
@@ -17,4 +17,4 @@
 | [2027-02-26](2027-02-26.md) | 19 | Romain Garcia |
 | [2027-03-05](2027-03-05.md) | 18 | Boogie T |
 | [2027-03-12](2027-03-12.md) | 18 | Fatboy Slim |
-| [2027-03-19](2027-03-19.md) | 18 | Details coming soon... |
+| [2027-03-19](2027-03-19.md) | 18 | WORK Harder presents: Clara Cuvé, Casska, & EMILIANA |
