@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/2/2026 deterministically (no API). 172 candidates. Signals: big-venue 148, festival 22, tracked 3._
+_Generated 12/3/2026 deterministically (no API). 173 candidates. Signals: big-venue 149, festival 22, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -191,7 +191,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 4/2 | 3 | Full Throttle Rock featuring Queensryche, Warrant and Quie | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sat 4/3 | 3 | FINAL FANTASY 40th Anniversary | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1621573/final-fantasy-40th-anniversary-tickets) |
 | Sat 4/3 | 3 | Distant Worlds: Music from Final Fantasy | Shrine Auditorium-CA | big-venue | [link](http://www.shrineauditorium.com/) |
-| Sat 4/10 | 3 | Jay Wheeler - La Voz Favorita Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A) |
+| Fri 4/9 | 3 | Jay Wheeler - La Voz Favorita Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-09-2027/event/0A00654405517B6A) |
 | Fri 4/16 | 3 | Fonseca: Antes Que El Tiempo Se Vaya Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84) |
 | Sat 4/17 | 3 | Jesse & Joy - El Amor De Mexico | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207) |
 | Fri 4/23 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4) |
@@ -220,7 +220,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Wed 1/6 | 2 | Styx | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Tue 1/12 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2) |
 | Wed 1/13 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418) |
 | Sat 1/16 | 2 | Iliza Shlesinger (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
@@ -244,6 +243,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Thu 2/4 | 2 | WayV | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1695099/wayv-tickets) |
 | Thu 2/11 | 2 | La Arrolladora Banda El Limon (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/11 | 2 | Eslabon Armado | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/eslabon-armado-ontario-california-02-11-2027/event/0900654EB49CA10C) |
+| Thu 2/11 | 2 | YG: THE GENTLEMEN'S CLUB TOUR | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F) |
 | Sun 2/14 | 2 | Diana Ross - Ages 21+ | Yaamava Resort & Casino at San Man | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Wed 2/17 | 2 | Yuridia - 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/18 | 2 | PABLO ALBORAN - GLOBAL TOUR KM0 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8) |
@@ -259,6 +259,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Mon 3/1 | 2 | Westlife 25 - The Anniversary North American Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/westlife-25-the-anniversary-north-american-inglewood-california-03-01-2027/event/0A00656ADC0EABE4) |
 | Fri 3/5 | 2 | Tim Allen - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 3/7 | 2 | Elevation Worship & Steven Furtick | Kia Forum | big-venue | [link](https://www.ticketmaster.com/elevation-worship-steven-furtick-inglewood-california-03-07-2027/event/09006528E7F4DAA3) |
+| Wed 3/17 | 2 | Don Omar "The Last King World Tour" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-03-17-2027/event/090064AFE55AB260) |
 | Sun 3/21 | 2 | Dustin Lynch - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAIrp) |
 
 ## April 2027
