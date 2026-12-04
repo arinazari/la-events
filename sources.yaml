@@ -94,7 +94,7 @@ sources:
     method: beatport
     url: https://www.beatportal.com/events?city_name=Los+Angeles&country_code=US&radius=100
     priority: 2
-    status: active
+    status: flaky
     notes: >
       Beatport's ticketing arm (Beatport Tickets, powered by Weeztix) incl. the touring
       "Beatport Live" event/stage brand. TWO lanes, one fetcher (scripts/fetch_beatport.py,

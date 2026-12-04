@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/3/2026 deterministically (no API). 173 candidates. Signals: big-venue 149, festival 22, tracked 3._
+_Generated 12/4/2026 deterministically (no API). 178 candidates. Signals: big-venue 153, festival 23, tracked 3._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -69,6 +69,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/15 | 2 | Joel Kim Booster: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/joel-kim-booster-curveball-comedy-festival-palm-springs-california-05-15-2027/event/0A00656BF14347F6) |
 | Sat 5/15 | 2 | Bob The Drag Queen: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/bob-the-drag-queen-curveball-comedy-palm-springs-california-05-15-2027/event/0A00656BD28E0EC3) |
 | Sat 5/22 | 2 | Pacific Festival Ballet presents The Secret Garden | Fred Kavli Theatre- B of A Perform | festival | [link](https://www.ticketmaster.com/pacific-festival-ballet-presents-the-secret-thousand-oaks-california-05-22-2027/event/0B00651CE97684EB) |
+
+## February 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Fri 2/12 | 1 | United We Dance: The Ultimate Rave Experience (18+) | Riverside Municipal Auditorium | festival | [link](https://www.ticketmaster.com/united-we-dance-the-ultimate-rave-riverside-california-02-12-2027/event/0B00657DA8D321E0) |
 
 ## March 2027
 
@@ -182,6 +188,8 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 3/20 | 3 | Grupo Cañaveral & Los Hermanos Flores | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/grupo-canaveral-los-hermanos-flores-inglewood-california-03-20-2027/event/0A006532A1D27C43) |
 | Fri 3/26 | 3 | Keith Sweat (21 and Over) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 3/26 | 3 | Ramon Ayala " Historia De Un Final" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/ramon-ayala-historia-de-un-final-ontario-california-03-26-2027/event/0900647FAF9A9CF5) |
+| Fri 3/26 | 3 | Ella Langley - The Dandelion Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41) |
+| Sat 3/27 | 3 | Ella Langley - The Dandelion Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-27-2027/event/09006582B08B8E53) |
 
 ## April 2027
 
@@ -276,6 +284,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Thu 4/22 | 2 | Carly Rae Jepsen: Day and Night Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-inglewood-california-04-22-2027/event/0900653DD37AFC77) |
 | Sat 4/24 | 2 | Jo Koy: Koy Meets World Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/jo-koy-koy-meets-world-tour-inglewood-california-04-24-2027/event/09006528EC0BDF60) |
 | Sun 4/25 | 2 | Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Inc | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-inglewood-california-04-25-2027/event/0A006555020897D7) |
+| Sun 4/25 | 2 | CAZZU: ADIÓS LATINAJE  | Kia Forum | big-venue | [link](https://www.ticketmaster.com/cazzu-adios-latinaje-inglewood-california-04-25-2027/event/0900658178352CE8) |
 | Wed 4/28 | 2 | Cleo Sol - Gentlewoman Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/cleo-sol-gentlewoman-tour-inglewood-california-04-28-2027/event/0900653A07B378C4) |
 | Thu 4/29 | 2 | FEID - FERXXO - THE GREEN STAR Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-inglewood-california-04-29-2027/event/09006563CCD6DA6F) |
 | Fri 4/30 | 2 | NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/nurse-john-against-medical-advice-readmitted-inglewood-california-04-30-2027/event/0A006564B76585AF) |
@@ -322,6 +331,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 5/1 | 1 | Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Ex | Honda Center | big-venue | [link](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-anaheim-california-05-01-2027/event/0900656CC740F0BE) |
+| Sat 5/1 | 1 | CAZZU: ADIÓS LATINAJE  | Acrisure Arena at Greater Palm Spr | big-venue | [link](https://www.ticketmaster.com/cazzu-adios-latinaje-palm-desert-california-05-01-2027/event/0A00657E93A946F7) |
 | Thu 5/20 | 1 | Calvin Harris - North America Tour | Honda Center (Anaheim) | big-venue | [link](https://www.ticketmaster.com/event/09006555CCBD0EA8) |
 | Tue 5/25 | 1 | Gabriel Iglesias - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAA-aF) |
 | Thu 5/27 | 1 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-27-2027/event/09006548BAD7CE5D) |

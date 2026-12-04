@@ -52881,11 +52881,11 @@
     "68d63848bddc": {
       "tier": "solid",
       "adjust": 0,
-      "why": "Smorgasburg is a decent Sunday daytime wander at ROW DTLA. This is the one night of the series to use, and the market is low-stakes.",
+      "why": "Sunday open-air food market at ROW with heavy editorial buzz; a decent daytime stop. First of three Sundays, so it's one recurring thing, not three picks.",
       "confidence": "med",
-      "judged_at": "2026-11-15T13:17:51",
+      "judged_at": "2026-12-04T13:20:39",
       "input_version": 2,
-      "score_at_judge": 4
+      "score_at_judge": 7
     },
     "25e0b3e5275c": {
       "tier": "solid",
@@ -55154,11 +55154,11 @@
     "2c1594f123c1": {
       "tier": "great",
       "adjust": 1,
-      "why": "Angine de Poitrine are a buzzy Quebec microtonal math-rock duo. Wiltern-scale experimental rock is a rare, odd night out. Go Friday; Saturday is the same show.",
+      "why": "Masked microtonal math-rock duo, a viral breakout, at the Wiltern. It suits the experimental indie side of your taste. Night 1 of 2, and the Friday date is the one to pick.",
       "confidence": "med",
-      "judged_at": "2026-12-02T13:21:18",
+      "judged_at": "2026-12-04T13:20:39",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 8
     },
     "3cbcbb49aec1": {
       "tier": "solid",
@@ -55197,13 +55197,13 @@
       "score_at_judge": 6
     },
     "269c7166a416": {
-      "tier": "solid",
+      "tier": "great",
       "adjust": 0,
-      "why": "Second Wiltern night for Angine de Poitrine. Same show as Friday, so go Friday instead.",
+      "why": "Viral Quebec microtonal math-rock duo in polka-dot masks; it fits the experimental indie lane even at hall scale. Two nights, so go Saturday and treat Friday as the same show.",
       "confidence": "med",
-      "judged_at": "2026-12-02T13:21:18",
+      "judged_at": "2026-12-04T13:20:39",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 8
     },
     "6d4e159f4256": {
       "tier": "solid",
@@ -55388,6 +55388,218 @@
       "judged_at": "2026-12-03T13:21:16",
       "input_version": 2,
       "score_at_judge": 10
+    },
+    "f082289f5574": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Tiki art retrospective opening at La Luz de Jesus; a fun Los Feliz gallery stop, but not a night to build around.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "e9439aa4821e": {
+      "tier": "skip",
+      "adjust": -1,
+      "why": "Morning home-goods sip-and-shop pop-up; the Friday-night bump is misleading at 9am.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "3626486c8cd2": {
+      "tier": "skip",
+      "adjust": -2,
+      "why": "Celebrity-brand retail pop-up in WeHo; the 'sunset' tag is incidental, nothing here for your lane.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "396c759b645c": {
+      "tier": "skip",
+      "lane": "club:mainstream",
+      "adjust": -2,
+      "why": "Reggaeton bill, not house or techno; the electronic tag and TBA vibe inflated the score.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "677ff32163cb": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Free-RSVP house night at a Jesse St DTLA room. The lineup isn't listed, so it's a low-risk late stop rather than a plan.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "a554b2bbb69e": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Disco night at Pacific Electric in Chinatown, an easy early-evening groove close to home. Few details are listed.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "83b28cdbeea0": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Free community holiday party at CAAM; pleasant, but no draw for you.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "ab34c37b209b": {
+      "tier": "skip",
+      "lane": "club:mainstream",
+      "adjust": -3,
+      "why": "Free 18+ college night with no DJ billing; the score only saw 'party' and Silver Lake proximity.",
+      "confidence": "high",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "b5b941007503": {
+      "tier": "skip",
+      "adjust": -1,
+      "why": "Burlesque/lucha cabaret out in Pomona; cabaret is a penalty and the trip is far.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "5f7f89b98da4": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "Free winemaker tastings at a neighborhood wine shop's 10th birthday, a short walk from home; a fine daytime stop, not a plan.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "5417583004f9": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Free noon bar and brewery crawl along the river in Frogtown; an easy eastside afternoon.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "d22067685992": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Temple Tuesday toydrive at Bar Franca: an all-LA vinyl-leaning bill of Certified Groovers and Sunday Sessions regulars, with Xica Soul (core) and three strong names. A deep-house listening-bar night on a weeknight.",
+      "confidence": "high",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 9
+    },
+    "1903372e284e": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Free techno/house night at Akbar, walkable from home. No lineup listed, so it's a low-risk late drop-in rather than a destination.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "c0720ddbfd32": {
+      "tier": "solid",
+      "lane": "club:underground",
+      "adjust": 0,
+      "why": "Free-with-RSVP house/disco Friday at KKBB with unnamed guest DJs. A regular club night starting at 10pm, so it isn't really afters.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "7f639f45cccb": {
+      "tier": "skip",
+      "lane": "club:mainstream",
+      "adjust": -2,
+      "why": "Models-and-bottles holiday party at a WeHo hotel; no DJ billed, house tag is just filler.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "d1d7dc3bae4b": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "RA-pick TBA-location night, but it's Fade to Mind-style deconstructed club, bass and dembow rather than house or techno. Good for adventurous nights, off the spine.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "05c984eb4aea": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Marques Wyatt is a founder of LA house, and he's in your Spotify rotation. Deep-house pedigree on a TBA-location night, though the 8-11pm slot reads like an early show.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "d6187fbc78d1": {
+      "tier": "solid",
+      "lane": "club:underground",
+      "adjust": 0,
+      "why": "Disco party at El Cid, a short walk or drive in Silver Lake and cheap. No lineup is named, so it's a fine local fallback.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "5c603992497b": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Free techno and tech-house at a DTLA bar. The openers are thin on footprint (San Diego-based headliner), so it's a low-risk local drop-in and not a night to plan around.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "2700ef9cf8d4": {
+      "tier": "great",
+      "adjust": 3,
+      "why": "Marques Wyatt with Big Cee, his longtime DEEP opener, plus KCRW's Jeremy Sole digging vinyl, at Moroccan Lounge. It's a deep-house reunion with a holiday toy-drive crowd and a short hop from home.",
+      "confidence": "high",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "bd82327c2d00": {
+      "tier": "solid",
+      "adjust": -2,
+      "why": "Last night of the Silverlake Flea run. It's a vintage and vinyl flea on New Year's Day morning, so hours may be off after the move. Fine hangover wander.",
+      "confidence": "low",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "d1f90cf65cc7": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Sidepiece (Party Favor + Nitti Gritti) are in your streams, with peak-time tech house and soul edits. NYE-adjacent at Sound is a fun big-room night. Eli & Fur is the more European pick.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 11
+    },
+    "28e5607644e2": {
+      "tier": "great",
+      "adjust": 1,
+      "why": "Eli & Fur are London melodic-house, the European lean you like, in a hall-size room that's close to home. A solid New Year's Day option.",
+      "confidence": "med",
+      "judged_at": "2026-12-04T13:20:39",
+      "input_version": 2,
+      "score_at_judge": 8
     }
   }
 }
