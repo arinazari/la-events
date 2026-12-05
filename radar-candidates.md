@@ -1,9 +1,15 @@
 # Radar candidates — on the radar
 
-_Generated 12/4/2026 deterministically (no API). 178 candidates. Signals: big-venue 153, festival 23, tracked 3._
+_Generated 12/5/2026 deterministically (no API). 178 candidates. Signals: big-venue 152, festival 23, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
+
+## February 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 2/27 | 8 | Skyline Festival 2027 | Ace * Mission Studios | festival, tracked:Chris Lorenzo,DJ Minx | [link](https://on.fgtix.com/trk/nlBW) |
 
 ## January 2027
 
@@ -22,6 +28,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
+| Sat 1/16 | 7 | Vintage Culture (All Night Long) | Reframe Studios Indoors | tracked:Vintage Culture | [link](https://link.dice.fm/T5bd0a025336) |
 | Sat 1/16 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-16-2027/event/09006548DA01110F) |
 | Sat 1/23 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-23-2027/event/09006541B491DF63) |
 
@@ -30,7 +37,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 2/27 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-27-2027/event/0900653031A6AE16) |
-| Sat 2/27 | 4 | Skyline Festival 2027 | Ace * Mission Studios | festival | [link](https://on.fgtix.com/trk/nlBW) |
 
 ## April 2027
 
@@ -96,17 +102,17 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sun 3/7 | 0 | Happy Daps Fest - 2 Day Pass | The Observatory | festival | [link](https://www.ticketmaster.com/happy-daps-fest-day-2-santa-ana-california-03-07-2027/event/09006564DFBF10C7) |
 
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Fri 1/22 | 5 | Riordan - Remapped w/ Idemi & Boss Priester | Shrine Expo Hall (Los Angeles) | big-venue | [link](https://www.axs.com/events/1642398) |
-
 ## May 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 5/8 | 5 | An Evening with Wilco - Wilcoworld Tour 2027 | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-los-angeles-california-05-08-2027/event/090065743A3C8B3D) |
+
+## January 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Fri 1/22 | 4 | Riordan - Remapped w/ Idemi & Boss Priester | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1642398/riordan-presents-remapped-tickets) |
 
 ## February 2027
 
@@ -147,7 +153,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 1/16 | 3 | D.O.D. - Ages 18+ | Shrine Auditorium-CA | big-venue | [link](http://www.shrineauditorium.com/) |
 | Sat 1/16 | 3 |  iHeartRadio ALTer EGO Presented by Capital One | Kia Forum | big-venue | [link](https://www.ticketmaster.com/iheartradio-alter-ego-presented-by-capital-inglewood-california-01-16-2027/event/09006548A834A495) |
 | Sat 1/16 | 3 | Jodeci - 35th Anniversary Tour of Forever My Lady | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-ontario-california-01-16-2027/event/090064F8C7A6AA1D) |
-| Fri 1/22 | 3 | Riordan Presents "Remapped" | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1642398/riordan-presents-remapped-tickets) |
 | Fri 1/22 | 3 | Pancho Barraza | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC) |
 | Sat 1/23 | 3 | Joyce Manor | Kia Forum | big-venue | [link](https://www.ticketmaster.com/joyce-manor-inglewood-california-01-23-2027/event/090064F8E444D2E7) |
 | Sat 1/23 | 3 | Swimming Paul | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1645234/swimming-paul-tickets) |
