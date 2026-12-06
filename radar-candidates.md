@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/5/2026 deterministically (no API). 178 candidates. Signals: big-venue 152, festival 23, tracked 5._
+_Generated 12/6/2026 deterministically (no API). 178 candidates. Signals: big-venue 152, festival 23, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -16,6 +16,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 1/30 | 5 | MAU P PRESENTS: GENERATION REBRAND (18 and Over) | BMO Stadium | tracked:Mau P, big-venue | [link](https://www.ticketmaster.com/mau-p-presents-generation-rebrand-los-angeles-california-01-30-2027/event/0A006550EE2DDD30) |
+| Sat 1/16 | 8 | Vintage Culture (All Night Long) | Reframe Studios Indoors | tracked:Vintage Culture | [link](https://link.dice.fm/T5bd0a025336) |
 
 ## February 2027
 
@@ -28,7 +29,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 1/16 | 7 | Vintage Culture (All Night Long) | Reframe Studios Indoors | tracked:Vintage Culture | [link](https://link.dice.fm/T5bd0a025336) |
 | Sat 1/16 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-16-2027/event/09006548DA01110F) |
 | Sat 1/23 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-23-2027/event/09006541B491DF63) |
 
@@ -113,6 +113,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Fri 1/22 | 4 | Riordan - Remapped w/ Idemi & Boss Priester | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1642398/riordan-presents-remapped-tickets) |
+| Fri 1/29 | 4 | Ayybo | Shrine Auditorium & Expo Hall (Los | big-venue | [link](https://www.facebook.com/events/1673275484463088/) |
 
 ## February 2027
 
@@ -146,7 +147,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 1/9 | 3 | Jodeci - 35th Anniversary Tour of Forever My Lady | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-inglewood-california-01-09-2027/event/0A0064F7D00DB5D5) |
 | Fri 1/15 | 3 | New Edition - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sat 1/16 | 3 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-16-2027/event/0900649DE84C64CD) |
 | Sat 1/16 | 3 | D.O.D Twin Diplomacy, Nate Band, Teeb | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1592102/d-o-d-tickets) |
