@@ -743,10 +743,17 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/elf-the-musical-touring-los-angeles-california-12-06-2026/event/0B006521A8B8413C"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/elf-the-musical",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "webfetch",
+      "Hollywood Pantages"
     ],
     "organizers": null,
     "detail": "Disabled seating is reserved for the exclusive use of the disabled patron and their companion. The purchase or use of disabled seating locations by non-disabled individuals is strictly prohibited and may result in ejection and/or for feiture of the ticket price.",
@@ -827,7 +834,7 @@
     "url": "https://www.mccabes.com/product/gill-landry-opener-kiki-cavazos/",
     "detail": "Folk/acoustic/Americana show at McCabe's Guitar Shop listening room.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -2419,7 +2426,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -2445,7 +2452,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "links": [
       {
@@ -2470,7 +2477,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -3017,7 +3024,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/beatles-brunch-w-the-beat-5-216037",
     "detail": "Tagged: brunch, mimosas, bottomless mimosas.",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -4757,7 +4764,12 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Nate Varrone",
+      "Aparna Nancherla",
+      "Jamel Johnson",
+      "Dan Licata"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -4776,7 +4788,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -4977,7 +4989,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -5005,7 +5028,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -5033,7 +5067,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -5061,7 +5106,20 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Whitechapel - 20th Anniversary Tour",
@@ -5948,7 +6006,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "links": [
       {
@@ -5973,7 +6031,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -6754,7 +6812,10 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Judd Apatow",
+      "Fred Armisen"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -6773,7 +6834,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -6823,6 +6884,46 @@
       "scale": null,
       "vibe": [],
       "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "\"Tuesday Happenings\": Hosted by Kevin Kanner",
+    "date": "2026-12-08",
+    "start": "19:30",
+    "venue": "Sam First",
+    "neighborhood": "Westchester",
+    "lineup": [
+      "Kevin Kanner"
+    ],
+    "category": "live-music",
+    "price": null,
+    "image": null,
+    "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-kevin-kanner-6",
+    "detail": "House band set 7:30pm, jam session 9:30-11pm; series curated by Gerald Clayton",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-kevin-kanner-6",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
       "near_home": false
     }
   },
@@ -7858,7 +7959,7 @@
     "detail": "College Night is a program aimed at giving young musicians valuable performance experience, a chance to network with future colleagues on other campuses, and exposure to the wider Sam First family of artists and audiences.",
     "price": "$16.8",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -8284,7 +8385,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/chad-jt-go-deep-216019",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -8755,7 +8856,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Susanna Hoffs"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -8769,12 +8872,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -8960,7 +9063,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -10639,7 +10742,7 @@
     "detail": "Afterparty with a Frost Children DJ set; Syzy also listed.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "club",
       "genre": [
@@ -10683,7 +10786,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -10749,7 +10852,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "7 A DREAMSCAPE"
+      "7 A Dreamscape"
     ],
     "links": [
       {
@@ -10774,7 +10877,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -11025,6 +11128,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -11487,7 +11591,7 @@
     "detail": "Pianist Paul Cornish performs a program of Geri Allen's music (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -11810,7 +11914,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Stephen Lynch"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -11824,12 +11930,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -12318,7 +12424,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "club",
       "genre": [
@@ -12424,7 +12530,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -14382,7 +14488,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -14425,7 +14533,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -14968,10 +15078,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Friday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -15024,7 +15134,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -15594,7 +15704,7 @@
     "price": null,
     "detail": "2010s EDM tribute party.",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -15896,7 +16006,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "WESTERN REVENGE"
+      "Western Revenge"
     ],
     "category": "live_music",
     "price": null,
@@ -15904,7 +16014,7 @@
     "url": "https://santamonica.harvelles.com/events/147827",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -16805,6 +16915,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -18323,7 +18434,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Tig Notaro"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -18337,12 +18450,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -18684,26 +18797,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "title": "Daft Disko: Portland, OR",
-    "date": "2026-12-11",
-    "start": "2026-12-11T21:00:00-08:00",
-    "end": "2026-12-12",
-    "venue": "The Get Down",
-    "neighborhood": "Portland",
-    "address": "680 SE 6th Ave., Portland, OR 97214",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "19.25",
-    "detail": "Daft Disko returns to Portland!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187593506%2F290918113901%2F1%2Foriginal.20260624-203547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.987&fp-y=0.632&s=8c3bb42709776a2fa90a84666ac1d40a",
-    "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
-  },
-  {
     "source": "editorial",
     "title": "Ivy Station Holiday Market",
     "date": "2026-12-11",
@@ -18729,7 +18822,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -19207,7 +19311,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -21218,6 +21322,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": null,
@@ -22563,10 +22668,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Saturday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -22612,7 +22717,7 @@
     "detail": "Late show (10:30pm).",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -22774,7 +22879,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -22796,7 +22901,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "7 A DREAMSCAPE"
+      "7 A Dreamscape"
     ],
     "links": [
       {
@@ -22821,7 +22926,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -22847,7 +22952,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "category": "live_music",
     "price": null,
@@ -22855,7 +22960,7 @@
     "url": "https://santamonica.harvelles.com/events/147369",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -22913,7 +23018,7 @@
     "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2",
     "detail": "Eric Scott Reed's quartet with tenor saxophonist Ralph Moore revisits Chick Corea's compositions (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -23240,7 +23345,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -25433,7 +25540,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -26580,7 +26687,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Milk Carton Kids"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -26599,7 +26708,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -26923,7 +27032,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -26951,7 +27071,19 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sunset",
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
   },
   {
     "source": "editorial",
@@ -26979,7 +27111,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -27007,7 +27150,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "DragonForce: Inhuman Rampage 20th Anniversary",
@@ -27473,12 +27627,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -27510,7 +27664,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "changed_fields": [
       "start"
     ],
@@ -27951,7 +28105,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-206466",
     "detail": "Live music.",
     "first_seen": "2026-09-19",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -28860,10 +29014,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Sunday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28931,7 +29085,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "links": [
       {
@@ -28956,7 +29110,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -29214,7 +29368,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -29760,7 +29914,7 @@
     "url": "https://avalonhollywood.com/event/depeche-mode-convention-los-angeles-2026-december-13/",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -29868,7 +30022,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "day-party",
+        "afterhours",
         "tba-location"
       ],
       "region": "eastside",
@@ -30227,7 +30381,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Patton Oswalt"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -30241,12 +30397,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -31267,7 +31423,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Improvised Shakespeare Company"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -31281,12 +31439,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -31898,7 +32056,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -31960,7 +32118,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "links": [
       {
@@ -31985,7 +32143,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -32019,7 +32177,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79",
     "detail": "Doors 6:00 PM; sets around 7:30 PM and 9:30 PM. Weekly series curated by pianist Gerald Clayton: house band set at 7:30 PM, jam session 9:30-11 PM.",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -32412,7 +32570,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -32565,7 +32723,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Chris Fleming"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -32579,12 +32739,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -32649,7 +32809,20 @@
     "url": "https://juniorhighlosangeles.com/calendar/juniorhigh-bookclub-oct2026-cjzzj",
     "detail": "COMMUNITY | FREE | ALL AGES |  We're throwing it back to bring us forward. The ancestors gave us invaluable tools for us current organizers, but it's up to us to make sure they're adapted to these times. Similarly, it's our obligation to ensure the seeds we plant come to fruition for future generati",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "all-ages"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
@@ -33235,7 +33408,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -33519,7 +33694,7 @@
     "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Havana-born drummer Jimmy Branly leads a trio.",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33836,7 +34011,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -33991,7 +34166,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Mixed Nuts Jazz Ensemble"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -34010,7 +34187,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -34654,18 +34831,24 @@
       {
         "source": "webfetch",
         "url": "https://www.ticketmaster.com/disney-presents-the-lion-king-touring-tickets/artist/820969?venueId=90160"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/the-lion-king",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "Hollywood Pantages"
     ],
     "organizers": null,
-    "detail": "Engagement runs Dec 17, 2026-Feb 13, 2027.",
+    "detail": "Runs December 17, 2026 - February 13, 2027 at the Pantages Theatre",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-23",
-    "last_seen": "2026-08-23",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "stage",
       "genre": [],
@@ -35679,7 +35862,7 @@
     "price": null,
     "detail": "Set time is the venue's general schedule (doors 6pm, music ~7:30 & 9:30pm). Release show for Shai Golan's album \"Homecoming.\"",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -36271,7 +36454,7 @@
     "detail": "At The Bardot (Avalon's upstairs room).",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -36390,7 +36573,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Watkins Family Hour"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -36404,12 +36589,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -36528,7 +36713,18 @@
       "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "NUTCRACKER! Magical Christmas Ballet",
@@ -37144,7 +37340,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 18)",
     "date": "2026-12-18",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -37599,7 +37795,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -38441,7 +38639,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -39246,7 +39446,7 @@
       "sam-first"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39905,6 +40105,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -40724,7 +40925,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Lucius"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -40738,12 +40941,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -41574,7 +41777,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -41621,7 +41824,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 19)",
     "date": "2026-12-19",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -43028,7 +43231,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -44266,7 +44471,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -44333,7 +44538,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "SMOKESTACK LIGHTNING"
+      "Smokestack Lightning"
     ],
     "category": "live_music",
     "price": null,
@@ -44341,7 +44546,7 @@
     "url": "https://santamonica.harvelles.com/events/147829",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -45054,7 +45259,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -45198,7 +45403,9 @@
         "listening-bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -45420,7 +45627,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Lucius"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -45434,12 +45643,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -46116,26 +46325,6 @@
       "region": "westside",
       "near_home": false
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
   },
   {
     "title": "The Hot Sardines",
@@ -47043,7 +47232,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "links": [
       {
@@ -47068,7 +47257,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47709,7 +47898,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Lucius"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -47723,12 +47914,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -48366,7 +48557,7 @@
     "detail": "Doors 6:00 PM; music around 7:30 PM and 9:30 PM. Quartet led by pianist/singer-songwriter Alec Schulman.",
     "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -49260,7 +49451,7 @@
       "Avalon Hollywood",
       "avalon"
     ],
-    "detail": null,
+    "detail": "With ELUDE, BRANDOUT, YAMMY",
     "price": "$23",
     "first_seen": "2026-11-13",
     "last_seen": "2026-12-06",
@@ -49321,6 +49512,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -49841,7 +50033,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -49935,7 +50127,9 @@
     "neighborhood": "Santa Monica",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Hemmens Band"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -49954,7 +50148,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50495,7 +50689,7 @@
     "detail": "Allman Brothers revival.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -50521,7 +50715,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "links": [
       {
@@ -50546,7 +50740,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50791,7 +50985,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-devin-daniels-23",
     "detail": "Weekly series: house band set 7:30pm, jam session 9:30-11pm (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51536,7 +51730,7 @@
     "url": "https://www.samfirstbar.com/events/joshua-wellington-wong-free-play-album-release-with-devin-daniels-matt-stubbs-jermaine-paul-angelo-velasquez",
     "detail": "Debut album release for LA pianist/composer Joshua Wellington Wong (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -53036,7 +53230,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -53739,7 +53935,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "links": [
       {
@@ -53764,7 +53960,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -55305,26 +55501,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "19.25",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
-  },
-  {
     "title": "The Book of Mormon (Touring)",
     "date": "2027-01-01",
     "start": "19:30",
@@ -55933,7 +56109,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56018,7 +56196,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56111,7 +56291,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56349,7 +56531,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "LEFT ON RAD"
+      "Left On Rad"
     ],
     "links": [
       {
@@ -56371,7 +56553,7 @@
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "price": null,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -56602,7 +56784,21 @@
     "url": "https://www.thesmell.org/events/friday-january-1-2027",
     "detail": "Llévame De Gira presents…      Paleshifter   Unisin  The Queen Bats     8:00 pm    $10    Advance tickets available    here   .",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "punk",
+        "experimental"
+      ],
+      "setting": [
+        "diy"
+      ],
+      "scale": "room",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -56713,7 +56909,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-198443",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -57546,7 +57742,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -59071,7 +59269,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "category": "live_music",
     "price": null,
@@ -59079,7 +59277,7 @@
     "url": "https://santamonica.harvelles.com/events/147831",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -59678,7 +59876,7 @@
     "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
     "detail": "Doors 6:00 PM; music around 7:30 PM and 9:30 PM. Violinist Jenny Scheinman's album release; second set broadcast live on KJAZZ 88.1 FM.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -59830,7 +60028,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Pete Holmes"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -59844,12 +60044,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -60256,7 +60456,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -60464,7 +60664,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -60591,12 +60791,12 @@
       "Sam First"
     ],
     "organizers": null,
-    "detail": "Doors 6:00 PM; music starts around 7:30 PM and 9:30 PM",
+    "detail": "Site note: doors 6:00 PM, music around 7:30 PM & 9:30 PM",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -60619,7 +60819,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Mo Welch"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -60638,7 +60840,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -61595,7 +61797,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
     "detail": "Late show (10:30pm).",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -62001,6 +62203,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -62160,7 +62363,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Gary Gulman"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -62174,12 +62379,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Doors 6:30 PM, Show 7:00 PM",
+    "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
     "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -62297,6 +62502,49 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
+    "date": "2027-01-09",
+    "start": "19:30",
+    "venue": "Sam First",
+    "neighborhood": "Westchester",
+    "lineup": [
+      "Gilad Hekselman",
+      "Mark Turner",
+      "Luca Alemanno",
+      "Justin Brown"
+    ],
+    "category": "live-music",
+    "price": null,
+    "image": null,
+    "url": "https://www.samfirstbar.com/events/gilad-hekselman-quartet-with-mark-turner-luca-alemanno-justin-brown-3",
+    "detail": "Site note: doors 6:00 PM, music around 7:30 PM & 9:30 PM",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/gilad-hekselman-quartet-with-mark-turner-luca-alemanno-justin-brown-3",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
     }
   },
   {
@@ -62551,7 +62799,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -62619,7 +62867,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "category": "live_music",
     "price": null,
@@ -62627,7 +62875,7 @@
     "url": "https://santamonica.harvelles.com/events/147832",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -62740,7 +62988,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Gary Gulman"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -62754,12 +63004,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Doors 6:30 PM, Show 7:00 PM",
+    "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
     "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -63980,6 +64230,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -64051,10 +64302,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Saturday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64764,7 +65015,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Paul Scheer"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -64778,12 +65031,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -65283,7 +65536,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "links": [
       {
@@ -65308,7 +65561,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -65342,7 +65595,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -65849,7 +66102,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66186,7 +66439,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "category": "live_music",
     "price": null,
@@ -66194,7 +66447,7 @@
     "url": "https://santamonica.harvelles.com/events/147842",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66700,7 +66953,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Linda Perry"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -66714,12 +66969,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Rescheduled from 12/1 to 1/13",
     "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -67184,7 +67439,7 @@
     "detail": "Ticket link coming soon.",
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -67877,10 +68132,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Friday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69029,10 +69284,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": "Sunday show; listed as sold out.",
+    "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69235,7 +69490,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "category": "live_music",
     "price": null,
@@ -69243,7 +69498,7 @@
     "url": "https://santamonica.harvelles.com/events/147833",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69850,7 +70105,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Sarah Silverman"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -69864,12 +70121,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -70526,7 +70783,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -70734,12 +70991,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -72308,7 +72565,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "How Did This Get Made?"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -72322,12 +72581,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -74085,7 +74344,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74166,7 +74425,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74482,7 +74741,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "How Did This Get Made?"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -74496,12 +74757,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -74592,26 +74853,6 @@
       "region": "hollywood",
       "near_home": false
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -74877,7 +75118,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "category": "live_music",
     "price": null,
@@ -74885,7 +75126,7 @@
     "url": "https://santamonica.harvelles.com/events/147834",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -75134,7 +75375,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "How Did This Get Made?"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -75148,12 +75391,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -75349,7 +75592,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Patton Oswalt"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -75363,12 +75608,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -75908,7 +76153,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Zoltan"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -75922,12 +76169,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -76057,7 +76304,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -76720,7 +76967,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -76747,7 +76994,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Improvised Shakespeare Company"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -76761,12 +77010,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -78076,7 +78325,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Kate Berlant"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -78090,12 +78341,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -79380,7 +79631,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -80166,7 +80419,11 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Megan Mullally",
+      "Nancy And Beth",
+      "Nick Offerman"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -80185,7 +80442,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -80342,7 +80599,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Chris Fleming"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -80356,12 +80615,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -80792,7 +81051,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -80819,7 +81078,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE TOLEDO SHOW"
+      "The Toledo Show"
     ],
     "category": "live_music",
     "price": null,
@@ -80827,7 +81086,7 @@
     "url": "https://santamonica.harvelles.com/events/147835",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -80882,7 +81141,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-femmes-presents-pink-pony-brunch-216717",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -81000,7 +81259,20 @@
     "url": "https://juniorhighlosangeles.com/calendar/craftitup-1-31-27",
     "detail": "WORKSHOP | $15 PRE // $18 DOS  | 18+ | Craft it Up! Is a free flow journaling experience where beginning and seasoned creative and junk journalers alike can come together for 3.5 hours to participate in free flow/no rules creative journaling space. Join @‌skookeys in this creative space with a share",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "18+"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "Madds Buckley",
@@ -81657,7 +81929,7 @@
     "category": "live_music",
     "genre": "Blues/Soul",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "links": [
       {
@@ -81682,7 +81954,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -81882,7 +82154,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -82021,7 +82293,7 @@
     "detail": "Weekly series: house band set 7:30pm, jam session 9:30-11pm (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -82111,7 +82383,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -84228,7 +84500,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-26",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -84769,7 +85041,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -85141,7 +85413,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Gus Heagerty"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -85155,12 +85429,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -85800,7 +86074,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "category": "live_music",
     "price": null,
@@ -85808,7 +86082,7 @@
     "url": "https://santamonica.harvelles.com/events/147841",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -86549,7 +86823,7 @@
     "price": "$32.00",
     "detail": "Listing says 'Sat Jan 8 2027' but the event page header says Fri, Jan 8th, 8:00 pm (Jan 8 is a Friday).",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -86697,6 +86971,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -86753,6 +87028,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -86969,12 +87245,12 @@
       "Sam First"
     ],
     "organizers": null,
-    "detail": "Doors 6:00 PM; music starts around 7:30 PM and 9:30 PM",
+    "detail": "Site note: doors 6:00 PM, music around 7:30 PM & 9:30 PM",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -87282,7 +87558,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "category": "live_music",
     "price": null,
@@ -87290,7 +87566,7 @@
     "url": "https://santamonica.harvelles.com/events/147843",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -87372,7 +87648,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Janeane Garofalo"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -87386,12 +87664,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -87706,7 +87984,7 @@
     "venue": "Harvelle's",
     "neighborhood": "Santa Monica",
     "lineup": [
-      "THE NO CHASERS"
+      "The No Chasers"
     ],
     "category": "live_music",
     "price": null,
@@ -87714,7 +87992,7 @@
     "url": "https://santamonica.harvelles.com/events/147844",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -87886,7 +88164,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Adam Pally"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -87900,12 +88180,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -88478,7 +88758,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Watkins Family Hour"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -88492,12 +88774,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -88831,7 +89113,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -89372,7 +89654,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Martha Wainwright"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -89386,12 +89670,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -89586,7 +89870,10 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Jackie Evans",
+      "Marie Dresselhuis"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -89600,12 +89887,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -90147,7 +90434,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Simon Amstell"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -90161,12 +90450,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Show 7:30 PM",
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -90938,7 +91227,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -90982,7 +91271,7 @@
     "detail": "Doors tribute.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -92485,7 +92774,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -92930,7 +93219,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Improvised Shakespeare Company"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -92944,12 +93235,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -93463,10 +93754,17 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/jersey-boys-touring-los-angeles-california-02-16-2027/event/0B006562B84E4506"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/jersey-boys",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "webfetch",
+      "Hollywood Pantages"
     ],
     "organizers": null,
     "genre": "Theatre",
@@ -93635,6 +93933,44 @@
         "theater"
       ],
       "scale": "hall",
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "Aaron Chen",
+    "date": "2027-02-16",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Aaron Chen"
+    ],
+    "category": "comedy",
+    "price": "$40",
+    "image": null,
+    "url": "https://wl.seetickets.us/event/aaron-chen/713624",
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/aaron-chen/713624",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
       "vibe": [],
       "region": "hollywood",
       "near_home": false
@@ -94216,11 +94552,17 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/the-bodyguard-touring-los-angeles-california-03-02-2027/event/0B00657ECD1036AF"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/the-bodyguard",
+        "label": "tickets"
       }
     ],
     "sources": [
       "webfetch",
-      "ticketmaster"
+      "ticketmaster",
+      "Hollywood Pantages"
     ],
     "organizers": null,
     "detail": "Disabled seating is reserved for the exclusive use of the disabled patron and their companion. The purchase or use of disabled seating locations by non-disabled individuals is strictly prohibited and may result in ejection and/or for feiture of the ticket price.",
@@ -94590,7 +94932,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Des Bishop"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -94604,12 +94948,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -94653,10 +94997,17 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/buena-vista-social-club-touring-los-angeles-california-03-09-2027/event/0B00656CD06C59C4"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/buena-vista-social-club",
+        "label": "tickets"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "webfetch",
+      "Hollywood Pantages"
     ],
     "organizers": null,
     "genre": "Theatre",
@@ -94746,7 +95097,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -95910,7 +96261,7 @@
     "price": null,
     "detail": null,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -96009,7 +96360,7 @@
     "detail": "Flyer text reads \"Mutate: Fatima Hajji\".",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -96033,7 +96384,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Marc Maron"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -96047,12 +96400,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -96875,7 +97228,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -97097,7 +97450,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/heated-rivalry-night-215169",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -97793,7 +98146,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -97869,7 +98222,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Steve Nieve"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -97883,12 +98238,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -99503,7 +99858,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -99631,7 +99986,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -99747,7 +100104,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Kate Berlant"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -99761,12 +100120,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -101425,7 +101784,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -101638,7 +101997,7 @@
     "detail": "DOWN HERE WITH THE PEOPLE: 2027 Solo Tour",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -102447,7 +102806,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Lucas Zelnick"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -102461,12 +102822,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -103358,7 +103719,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Des Bishop"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -103372,12 +103735,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -103758,7 +104121,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -104864,7 +105227,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -106888,7 +107251,7 @@
     "url": "https://avalonhollywood.com/event/vikkstar-los-angeles-2027-march-12/",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "other",
       "genre": [],
@@ -107893,7 +108256,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Watkins Family Hour"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -107907,12 +108272,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -109268,7 +109633,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Nish Kumar"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -109282,12 +109649,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Show 7:30 PM",
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -110938,7 +111305,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -111099,7 +111468,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -111202,7 +111573,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Maria Bamford"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -111216,12 +111589,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -111325,7 +111698,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Patton Oswalt"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -111339,12 +111714,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -113162,7 +113537,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Lisa Gilroy"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -113181,7 +113558,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -114390,7 +114767,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -115376,7 +115753,9 @@
     "neighborhood": "Venice",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "The Braymores"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -115395,7 +115774,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -115601,6 +115980,46 @@
       "type": "stage",
       "genre": [
         "theater"
+      ],
+      "setting": [
+        "theater"
+      ],
+      "scale": "hall",
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "Operation Mincemeat: A New Musical",
+    "date": "2027-03-30",
+    "start": null,
+    "venue": "Hollywood Pantages",
+    "neighborhood": "Hollywood",
+    "lineup": [],
+    "category": "theater",
+    "price": null,
+    "image": null,
+    "url": "https://www.broadwayinhollywood.com/events/detail/operation-mincemeat",
+    "detail": "Runs March 30 - April 18, 2027 at the Pantages Theatre",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.broadwayinhollywood.com/events/detail/operation-mincemeat",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Hollywood Pantages"
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "stage",
+      "genre": [
+        "musical"
       ],
       "setting": [
         "theater"
@@ -121457,7 +121876,9 @@
     "neighborhood": "Venice",
     "category": "Music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Diggin' Dirt"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -121476,7 +121897,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -121497,7 +121918,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Pete Holmes"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -121511,12 +121934,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -127076,6 +127499,44 @@
     }
   },
   {
+    "source": "webfetch",
+    "title": "Sarah Silverman and Friends",
+    "date": "2026-12-21",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Sarah Silverman"
+    ],
+    "category": "comedy",
+    "price": "$40",
+    "image": null,
+    "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
     "title": "DIIV",
     "date": "2027-02-15",
     "start": "19:00",
@@ -131040,7 +131501,9 @@
     "neighborhood": "Beverly Grove",
     "category": "Comedy",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Patton Oswalt"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -131054,12 +131517,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "tags": {
       "type": "comedy",
       "genre": [],
