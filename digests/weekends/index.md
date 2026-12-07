@@ -2,9 +2,8 @@
 
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
-| [2026-12-04](2026-12-04.md) | 5 | Sunday Sessions La (Vinyl Only) Open Air: Luke, Miro, Adam Rose |
 | [2026-12-11](2026-12-11.md) | 18 | JOHN SUMMIT - CTRL ESCAPE TOUR |
-| [2026-12-18](2026-12-18.md) | 20 | Marques Wyatt, Jeremy Sole, Big Cee - Annual Toy Drive & Holiday Party |
+| [2026-12-18](2026-12-18.md) | 18 | Marques Wyatt, Jeremy Sole, Big Cee - Annual Toy Drive & Holiday Party |
 | [2026-12-25](2026-12-25.md) | 19 | Surface DIY Xmas with Kana Hishiya, Hot Take + more |
 | [2027-01-01](2027-01-01.md) | 19 | Dixon / Maceo Plex / Mano Le Tough |
 | [2027-01-08](2027-01-08.md) | 20 | MUZIQUE Fridays / Kiss Kiss Bang Bang w/ SPECIAL GUEST DJS |
@@ -18,3 +17,4 @@
 | [2027-03-05](2027-03-05.md) | 18 | Boogie T |
 | [2027-03-12](2027-03-12.md) | 14 | Daft Punk Night: Discovery 26 Year Anniversary | Club Decades |
 | [2027-03-19](2027-03-19.md) | 18 | WORK Harder presents: Clara Cuvé, Casska, & EMILIANA |
+| [2027-03-26](2027-03-26.md) | 18 | Twofaced |
