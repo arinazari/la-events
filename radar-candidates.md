@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/7/2026 deterministically (no API). 178 candidates. Signals: big-venue 152, festival 23, tracked 5._
+_Generated 12/8/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -24,6 +24,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
+| Sat 2/20 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-sullivan-king-hollywood-california-02-20-2027/event/09006583D202EBD4) |
 
 ## January 2027
 
@@ -50,7 +51,9 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
 | Sat 2/6 | 3 | Classics : Painting in Notes | Terrace Theater - Long Beach Conve | festival | [link](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922) |
+| Fri 2/19 | 3 | Palm Springs Int'l Jazz Festival Presents Kenny Barron Tri | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-19-2027/event/0A00657DD9816BA1) |
 | Sat 2/20 | 3 | Hellfest West 2027 | The Fox Theater - Pomona | festival | [link](https://www.ticketweb.com/event/hellfest-west-2027-the-fox-theater-tickets/15054963?REFERRAL_ID=tmfeed) |
+| Sat 2/20 | 3 | Palm Springs Int'l Jazz Festival Presents Rufus Wainwright | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-20-2027/event/0A0065839F745E47) |
 | Tue 2/23 | 3 | The Flaming Lips - 2 Day Pass | The Bellwether | festival | [link](https://www.ticketmaster.com/the-flaming-lips-223-los-angeles-california-02-23-2027/event/09006557B75417C7) |
 
 ## March 2027
@@ -65,6 +68,11 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 2/6 | 2 | CCCA CNYP 2027 presents 2027 Spring Festival Gala | Fred Kavli Theatre- B of A Perform | festival | [link](https://www.ticketmaster.com/ccca-cnyp-2027-presents-2027-spring-thousand-oaks-california-02-06-2027/event/0B00656CDFCE62BA) |
+| Fri 2/12 | 2 | Kathleen Dunbar | Pechanga Resort Casino | festival | [link](https://www.ticketmaster.com/kathleen-dunbar-temecula-california-02-12-2027/event/0A006581C61B6AE0) |
+| Sat 2/13 | 2 | Kathleen Dunbar | Pechanga Resort Casino | festival | [link](https://www.ticketmaster.com/kathleen-dunbar-temecula-california-02-13-2027/event/0A006581C6216AE5) |
+| Thu 2/18 | 2 | Ps Jazz Festival - Emmet Cohen Trio W/ Special Guest Veron | Plaza Theatre | festival | [link](https://www.ticketmaster.com/ps-jazz-festival-emmet-cohen-trio-palm-springs-california-02-18-2027/event/0A00657DD352676E) |
+| Sun 2/21 | 2 | Palm Springs Int'l Jazz Festival Presents Ladysmith Black  | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-21-2027/event/0A00657DF6207B79) |
+| Sun 2/21 | 2 | Palm Springs Intl Jazz Festival Presents Lila Downs "cambi | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-21-2027/event/0A006583A85C674B) |
 
 ## May 2027
 
@@ -80,6 +88,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
+| Thu 2/11 | 1 | Kathleen Dunbar | Pechanga Resort Casino | festival | [link](https://www.ticketmaster.com/kathleen-dunbar-temecula-california-02-11-2027/event/0A006581C6176ADE) |
 | Fri 2/12 | 1 | United We Dance: The Ultimate Rave Experience (18+) | Riverside Municipal Auditorium | festival | [link](https://www.ticketmaster.com/united-we-dance-the-ultimate-rave-riverside-california-02-12-2027/event/0B00657DA8D321E0) |
 
 ## March 2027
@@ -142,6 +151,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/22 | 4 | Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Ex | Crypto.com Arena | big-venue | [link](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-los-angeles-california-05-22-2027/event/2C006570ECFD1353) |
 | Tue 5/25 | 4 | Damien Rice o 25th Anniversary Tour | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/damien-rice-o-25th-anniversary-tour-los-angeles-california-05-25-2027/event/09006549AAA9A6FF) |
 | Fri 5/28 | 4 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/event/09006550C743EB0E) |
+
+## June 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Tue 6/1 | 4 | CROWDED HOUSE - The Far Beyond Tour 2027 | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/crowded-house-the-far-beyond-tour-los-angeles-california-06-01-2027/event/0900658399927EC6) |
 
 ## January 2027
 
@@ -222,6 +237,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 5/14 | 3 | KCRW Presents Panchiko  | Kia Forum | big-venue | [link](https://www.ticketmaster.com/kcrw-presents-panchiko-inglewood-california-05-14-2027/event/090065579B59B57F) |
 | Fri 5/14 | 3 | Interpol - North America Tour 2027 | BMO Stadium | big-venue | [link](https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6) |
 | Sat 5/15 | 3 | TINASHE | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1664424/tinashe-tickets) |
+| Sat 5/15 | 3 | Snoh Aalegra - With Love, Two Evenings with Snoh Aalegra | Kia Forum | big-venue | [link](https://www.ticketmaster.com/snoh-aalegra-with-love-two-evenings-inglewood-california-05-15-2027/event/09006584128BF42A) |
 | Tue 5/18 | 3 | Deftones - North American Tour 2027 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9) |
 | Wed 5/19 | 3 | Deftones - North American Tour 2027 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26) |
 | Sat 5/22 | 3 | Niall Horan: Dinner Party Live On Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/niall-horan-dinner-party-live-on-inglewood-california-05-22-2027/event/090064A700F6CCC2) |
@@ -229,11 +245,18 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/29 | 3 | Stray Kids World Tour [RUN IT LOS ANGELES] | SoFi Stadium | big-venue | [link](https://www.ticketmaster.com/stray-kids-world-tour-run-it-inglewood-california-05-29-2027/event/0A00655CEBC68D2B) |
 | Sat 5/29 | 3 | Calvin Harris - North America Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-29-2027/event/09006550C750EB26) |
 
+## June 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 6/5 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96) |
+
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Tue 1/12 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2) |
+| Tue 1/12 | 2 | WHEN I’M HOME: MUSIC OF THE ODYSSEY LIVE | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1726750/when-im-home-music-of-the-odyssey-live-tickets) |
 | Wed 1/13 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418) |
 | Sat 1/16 | 2 | Iliza Shlesinger (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 1/17 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-17-2027/event/0900649DE899654B) |
@@ -254,6 +277,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Tue 2/2 | 2 | Christine D'Clario - La Novia Tour  | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/christine-dclario-la-novia-tour-inglewood-california-02-02-2027/event/0A006179983A3029) |
 | Thu 2/4 | 2 | WayV | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1695099/wayv-tickets) |
+| Sun 2/7 | 2 | WWE/AAA Presents: AAA LIVE TOUR | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1724277/wwe-aaa-presents-aaa-live-tour-tickets) |
 | Thu 2/11 | 2 | La Arrolladora Banda El Limon (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/11 | 2 | Eslabon Armado | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/eslabon-armado-ontario-california-02-11-2027/event/0900654EB49CA10C) |
 | Thu 2/11 | 2 | YG: THE GENTLEMEN'S CLUB TOUR | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F) |

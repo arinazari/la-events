@@ -52491,12 +52491,12 @@
     },
     "116c427531c7": {
       "tier": "great",
-      "adjust": 0,
-      "why": "Foo Fighters, Weezer (core rotation) and Interpol at the Forum is a legit stacked bill, but it's arena rock and off his electronic spine.",
-      "confidence": "med",
-      "judged_at": "2026-11-14T13:23:36",
+      "adjust": 1,
+      "why": "Foo Fighters, Weezer, Interpol and Joyce Manor on one Forum bill is a rare stacked KROQ night, and Weezer is core rotation. It's an arena show far from the dance lane, so it stays below the top tier.",
+      "confidence": "high",
+      "judged_at": "2026-12-08T13:22:51",
       "input_version": 2,
-      "score_at_judge": 10
+      "score_at_judge": 12
     },
     "a35645a885f8": {
       "tier": "must-see",
@@ -55283,11 +55283,11 @@
     "4c68fba46610": {
       "tier": "great",
       "adjust": 1,
-      "why": "Jeremy Sole and Captain Planet are two real crate-diggers playing house, Afro-Latin and disco at the Airliner for $17. Vinyl groove and a short drive.",
+      "why": "Jeremy Sole and Captain Planet are crate-digging vinyl selectors across disco, funk and house at a cheap eastside bar. It's close to home and groove-forward, though not a techno night.",
       "confidence": "med",
-      "judged_at": "2026-12-02T13:21:18",
+      "judged_at": "2026-12-08T13:22:51",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 8
     },
     "b2df936d6f0d": {
       "tier": "great",
@@ -55887,11 +55887,11 @@
     "e82fa3b7be64": {
       "tier": "great",
       "adjust": 2,
-      "why": "Bedouin is a real draw in melodic/progressive house, here with Framework behind the night. It's a Saturday-night club show in the Afterlife-adjacent lane you like.",
+      "why": "Bedouin is a real melodic/progressive house draw, and the late Saturday warehouse-style room at Reframe fits the afterhours lane. $68 is steep but fair for the booking.",
       "confidence": "med",
-      "judged_at": "2026-12-06T13:21:50",
+      "judged_at": "2026-12-08T13:22:51",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 9
     },
     "190a4177651b": {
       "tier": "great",
@@ -56040,11 +56040,11 @@
     "1eaa23a0d868": {
       "tier": "great",
       "adjust": 3,
-      "why": "Tedd Patterson is a Body & Soul-lineage NYC house legend, paired with Jack Faulkner's soulful deep-house AXIS series. This is the groove, European-leaning pick of the batch.",
-      "confidence": "med",
-      "judged_at": "2026-12-06T13:21:50",
+      "why": "Tedd Patterson, a Body & Soul-lineage NYC house veteran, with Jack Faulkner's AXIS crew at an 11pm-6am TBA warehouse; soulful, deep and open-to-close is the best fit of the night.",
+      "confidence": "high",
+      "judged_at": "2026-12-08T13:22:51",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 8
     },
     "40fa6eeca992": {
       "tier": "solid",
@@ -56200,6 +56200,88 @@
       "judged_at": "2026-12-07T13:23:25",
       "input_version": 2,
       "score_at_judge": 7
+    },
+    "2aa1c0676bf1": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Afterlife afterparty branding, but Frost Children is hyperpop/hardstyle-leaning chaos, not the melodic Afterlife sound; Avalon hall night, worth it only if you like the duo.",
+      "confidence": "med",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "693824b414c0": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "Fashion District holiday market with solid editorial pickup, but the source dates conflict (12/12-13 vs 12/13-14). Verify before going.",
+      "confidence": "med",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "7d6927d54115": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Krampus night at the PRS in Los Feliz is a quirky, close-to-home seasonal oddity. It's a small-draw community event with no music or film hook.",
+      "confidence": "low",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "f8da85bbe48c": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Kings of the Rollers is a real DnB draw, but it's drum and bass, not the house/techno spine; fine if you want a left turn.",
+      "confidence": "med",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "667683fb1623": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "Free secret-location hard techno in DTLA with no lineup posted; techno is in heavy rotation for you but hard-techno cage parties are a gamble.",
+      "confidence": "low",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "aa51c2aece1d": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Well-covered indie artisan fair, but a Burbank street market is a trek; the last day of a 2-day run.",
+      "confidence": "med",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "3f555adf9890": {
+      "tier": "skip",
+      "lane": "club:mainstream",
+      "adjust": -2,
+      "why": "Gentlemen's Club party with no DJ billing; the S Club affinity hit is spurious. Generic open-format night.",
+      "confidence": "med",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "ef0c1654e967": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "Ten EDM DJs in the Red Room at Los Globos for $15; walkable from Silver Lake, but it's a no-names bill that leans EDM over selection.",
+      "confidence": "low",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "0c1437f93f23": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Free DTLA afters with no lineup or venue name; fine as a late-night fallback, nothing to plan around.",
+      "confidence": "low",
+      "judged_at": "2026-12-08T13:22:51",
+      "input_version": 2,
+      "score_at_judge": 6
     }
   }
 }
