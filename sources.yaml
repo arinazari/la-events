@@ -229,8 +229,8 @@ sources:
     method: scrape
     url: https://www.6amgroup.com/
     priority: 1
-    status: active
-    notes: Techno/underground editorial + their own events. Also has newsletter → Gmail.
+    status: flaky
+    notes: "Techno/underground editorial + their own events. Also has newsletter → Gmail. 2026-12-08 + 2026-12-09: site reachable but no current LA picks either run (only stale 2025/Jan-2026 listings) — marked flaky."
 
   - name: Dirty Epic — weekly picks
     category: electronic

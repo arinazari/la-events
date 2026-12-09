@@ -52517,13 +52517,14 @@
       "score_at_judge": 12
     },
     "be275cb76eaf": {
-      "tier": "solid",
-      "adjust": -2,
-      "why": "A Club Called Rhonda is LA's queer disco institution, and queer-oriented nights are penalized for this profile. The Arlo Parks billing is a draw, but it's a stacked pop-leaning dance party rather than a DJ-first night.",
+      "tier": "great",
+      "lane": "club:mainstream",
+      "adjust": 0,
+      "why": "Rhonda's stacked bill (Arlo Parks, Drama, Gabriels) is a real draw and close to home at Los Globos. It's a queer-rooted disco night, which cuts against your brief, and it opens at 9:30pm, so it isn't an afters. It reads more as a big-bill party than a digger's night.",
       "confidence": "med",
-      "judged_at": "2026-11-14T13:23:36",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 13
+      "score_at_judge": 15
     },
     "325486f8268c": {
       "tier": "solid",
@@ -53238,12 +53239,12 @@
     },
     "f04b51b49da3": {
       "tier": "great",
-      "adjust": 0,
-      "why": "All-night b2b at a TBA downtown location is the format you like, but Loidis and Lis Dalton are unknown to me, so the draw is unverified.",
-      "confidence": "low",
-      "judged_at": "2026-11-19T13:21:11",
+      "adjust": 1,
+      "why": "All-night b2b at a TBA downtown warehouse with an RA pick; the open-to-close format is the draw. Neither name is a known quantity, so the call rests on format and venue.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 7
+      "score_at_judge": 9
     },
     "671f2f0ec847": {
       "tier": "great",
@@ -54151,11 +54152,11 @@
     "f39af1b05599": {
       "tier": "must-see",
       "adjust": 2,
-      "why": "Massimiliano Pagliara is a Berghain/Ostgut Ton resident playing Chicago house and Italo-disco at a TBA LA warehouse. That's the European club lane, and the rarest booking in the batch.",
-      "confidence": "med",
-      "judged_at": "2026-11-27T13:20:42",
+      "why": "Berghain/Ostgut Ton resident Massimiliano Pagliara at a TBA warehouse, with Chicago house and electro-disco and an RA pick. This is the weekend's strongest European-club booking for you.",
+      "confidence": "high",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 9
+      "score_at_judge": 11
     },
     "b4ac799461c1": {
       "tier": "solid",
@@ -54843,12 +54844,12 @@
     },
     "8d728dce4a22": {
       "tier": "solid",
-      "adjust": 0,
-      "why": "DTLA TBA late-night with a live Peachlyfe set and John Bryars (acid/electro/EBM selector) as warm-up; good local underground, no big draw.",
+      "adjust": 1,
+      "why": "TBA downtown warehouse, 11pm-6am, RA pick, with a techno/electro warm-up from John Bryars. Peachlyfe's live set is an unknown draw, so it's a fine gamble but not a headliner.",
       "confidence": "low",
-      "judged_at": "2026-11-29T13:21:47",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 6
+      "score_at_judge": 8
     },
     "3326b046c4f2": {
       "tier": "solid",
@@ -55364,12 +55365,12 @@
     "f03660cbcfd0": {
       "tier": "must-see",
       "lane": "club:underground",
-      "adjust": 3,
-      "why": "Decadence NYE at the Belasco with Masha Mar b2b Heidi Lawden (both core), Juliet Mendoza and Chris Cruse. The best house/disco NYE bill in DTLA, close to home.",
+      "adjust": 2,
+      "why": "NYE bill built from LA's real house/disco selectors: Heidi Lawden b2b Masha Mar (your core rotation), Chris Cruse, Juliet Mendoza and Stacy Christine. It's a DJ-first night, not a bottle-service countdown.",
       "confidence": "high",
-      "judged_at": "2026-12-03T13:21:16",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 15
+      "score_at_judge": 17
     },
     "5955f9fe8e2c": {
       "tier": "great",
@@ -56085,13 +56086,13 @@
       "score_at_judge": 8
     },
     "c330689934ef": {
-      "tier": "great",
+      "tier": "solid",
       "adjust": 1,
-      "why": "Commonthread at the Airliner has a real house/electro bill (Santiago Salazar, Yessi) and is a short drive from home.",
+      "why": "Santiago Salazar is a long-time LA house/techno fixture, and the Airliner is a small eastside room with a RA pick. It's a decent local night with no marquee name.",
       "confidence": "med",
-      "judged_at": "2026-12-06T13:21:50",
+      "judged_at": "2026-12-09T13:22:10",
       "input_version": 2,
-      "score_at_judge": 7
+      "score_at_judge": 9
     },
     "89ecfddce863": {
       "tier": "solid",
@@ -56282,6 +56283,96 @@
       "judged_at": "2026-12-08T13:22:51",
       "input_version": 2,
       "score_at_judge": 6
+    },
+    "d1da98bf6878": {
+      "tier": "skip",
+      "adjust": -2,
+      "why": "Regional theater Christmas Carol in Pasadena; a family holiday staple, nothing here for this taste.",
+      "confidence": "high",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "db3a38b788c1": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "Goldie and Photek are real jungle and DnB legends, but it's a drum and bass night, outside the house/techno spine. Worth a look if you want a one-off.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "e8d59c3995ac": {
+      "tier": "skip",
+      "adjust": -2,
+      "why": "Free Lynwood religious and community celebration; far from home and off-taste.",
+      "confidence": "high",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "e65d0a83c455": {
+      "tier": "great",
+      "adjust": 1,
+      "why": "Travis Holcombe, the ex-KCRW FREAKS ONLY curator, playing post-punk, disco and house at Tee Gee. A close-to-home night with a genuine selector's ear.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "87c86f37b857": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Free birthday all-night-long party at a TBA venue with no lineup listed. The format fits, but there's nothing to judge it on.",
+      "confidence": "low",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "1893e5abf648": {
+      "tier": "skip",
+      "adjust": -2,
+      "why": "Kings game with an Elf theme night; sports is not what you're after.",
+      "confidence": "high",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "732aa226b9ea": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Midnight Lovers 9pm-7am with Eddie C, a tracked name and a natural open-to-close disco selector. Michelle Leshem and Club Tularosa add depth. The venue is still TBA, which is the only risk. It's the alternative to Category on NYE.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "1bd2b64e79ce": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Sunset at EDITION with Zen Freeman, who has real Defected releases but plays a polished, crowd-pleasing set. Things You Say is a low-profile local. The scene is pleasant but more lounge than dancefloor.",
+      "confidence": "low",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 9
+    },
+    "b0d13e609d45": {
+      "tier": "solid",
+      "adjust": 0,
+      "why": "The Jayhawks' 40th-anniversary show is a respected alt-country act, close to home. It's off your electronic spine and leans toward country, so it's fine to include but not a pick.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "d01e8feb9a3f": {
+      "tier": "solid",
+      "adjust": -2,
+      "why": "Holiday A Noise Within production, and this is the last night of a 3-night run. Theater is only a medium interest, and a Pasadena Christmas Carol is far from your lane.",
+      "confidence": "med",
+      "judged_at": "2026-12-09T13:22:10",
+      "input_version": 2,
+      "score_at_judge": 4
     }
   }
 }

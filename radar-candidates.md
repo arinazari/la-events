@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/8/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
+_Generated 12/9/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -250,13 +250,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 6/5 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96) |
+| Sun 6/6 | 3 | A Perfect Circle with special guest The Cult | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/a-perfect-circle-with-special-guest-hollywood-california-06-06-2027/event/0B00653707C3852B) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Tue 1/12 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2) |
-| Tue 1/12 | 2 | WHEN I’M HOME: MUSIC OF THE ODYSSEY LIVE | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1726750/when-im-home-music-of-the-odyssey-live-tickets) |
 | Wed 1/13 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418) |
 | Sat 1/16 | 2 | Iliza Shlesinger (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 1/17 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-17-2027/event/0900649DE899654B) |
@@ -330,6 +329,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Tue 5/18 | 2 | TINASHE - 3rd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets) |
 | Wed 5/19 | 2 | Megadeth: Vaccination Of The Nations Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-inglewood-california-05-19-2027/event/09006567044C4559) |
 | Sun 5/30 | 2 | Calvin Harris - North America Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-30-2027/event/09006550C75DEB4A) |
+
+## June 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sun 6/6 | 2 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338) |
 
 ## February 2027
 
