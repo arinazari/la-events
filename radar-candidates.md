@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/9/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
+_Generated 12/10/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -24,31 +24,20 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
-| Sat 2/20 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-sullivan-king-hollywood-california-02-20-2027/event/09006583D202EBD4) |
+| Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 1/16 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-16-2027/event/09006548DA01110F) |
-| Sat 1/23 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-23-2027/event/09006541B491DF63) |
+| Fri 1/15 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-15-2027/event/09006548DA01110F) |
+| Fri 1/22 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/alleycvt-hollywood-california-01-22-2027/event/09006541B472DF1C) |
 
 ## February 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sat 2/27 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-27-2027/event/0900653031A6AE16) |
-
-## April 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Sat 4/10 | 4 | 2 DAY PASS - Lil Texas (4/9 & 4/10) | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A) |
-
-## February 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
+| Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |
 | Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
 | Sat 2/6 | 3 | Classics : Painting in Notes | Terrace Theater - Long Beach Conve | festival | [link](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922) |
 | Fri 2/19 | 3 | Palm Springs Int'l Jazz Festival Presents Kenny Barron Tri | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-19-2027/event/0A00657DD9816BA1) |
@@ -62,6 +51,12 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sat 3/6 | 3 | Boots in the Park | SilverLakes Festival Grounds | festival | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAx-_) |
 | Fri 3/19 | 3 | 2 Day Pass: The Growlers - City Club 10 Year Anniversary T | The Wiltern | festival | [link](https://www.ticketmaster.com/2-day-pass-the-growlers-city-los-angeles-california-03-19-2027/event/0900654CF004D2A7) |
+
+## April 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Wed 4/7 | 3 | 2 DAY PASS - Lil Texas (4/9 & 4/10) | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/2-day-pass-lil-texas-49-hollywood-california-04-07-2027/event/09006571EDD9DC53) |
 
 ## February 2027
 
@@ -225,6 +220,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 4/23 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4) |
 | Fri 4/23 | 3 | Yuri & Lucero - ENTRE AMIGAS TOUR | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E) |
 | Sat 4/24 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-24-2027/event/0B006528E9AB6118) |
+| Sat 4/24 | 3 | TAEMIN | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1726761/taemin-tickets) |
 | Fri 4/30 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-30-2027/event/0B00652EB5754AEC) |
 | Fri 4/30 | 3 | FEID - FERXXO - THE GREEN STAR Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-inglewood-california-04-30-2027/event/090065699E2B75BE) |
 
@@ -256,7 +252,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Wed 1/13 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418) |
 | Sat 1/16 | 2 | Iliza Shlesinger (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 1/17 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-17-2027/event/0900649DE899654B) |
 | Sun 1/17 | 2 | The History of R&B - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AA74Qe) |

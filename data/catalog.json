@@ -97,7 +97,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1761,7 +1761,7 @@
     "detail": "Afterparty with a Frost Children DJ set; Syzy also listed.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "club",
       "genre": [
@@ -1805,7 +1805,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1891,12 +1891,12 @@
       "harvelles"
     ],
     "organizers": null,
-    "detail": "21+, 2-drink minimum; doors 8pm; listing says 9:00pm, description says 9:30pm",
+    "detail": "Workshop-to-performance series led by Amy Hessler; doors 8:00 PM; 2-drink minimum (event page also shows 9:30 PM show time)",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1907,9 +1907,7 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [
-        "21+"
-      ],
+      "vibe": [],
       "region": "westside",
       "near_home": false
     }
@@ -2159,6 +2157,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -2214,7 +2213,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -2600,7 +2601,7 @@
     }
   },
   {
-    "title": "\"Feed The Fire\" Presents: Paul Cornish Plays Geri Allen",
+    "title": "\"Feed The Fire\" Presents: Paul Cornish Plays Geri Allen with Steve Lehman, Emma Dayhuff & Mailo Rakotonanahary",
     "date": "2026-12-10",
     "start": "19:30",
     "venue": "Sam First (Westchester)",
@@ -2608,7 +2609,10 @@
     "category": "music",
     "genre": "jazz",
     "lineup": [
-      "Paul Cornish"
+      "Paul Cornish",
+      "Steve Lehman",
+      "Emma Dayhuff",
+      "Mailo Rakotonanahary"
     ],
     "links": [
       {
@@ -2625,7 +2629,7 @@
     "detail": "Pianist Paul Cornish strives to inspire freedom and collaboration in his music and community thought his performances.",
     "price": "$16.80-$39.20",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -2981,11 +2985,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -3349,7 +3353,7 @@
       "Ania Magliano"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/ania-magliano-peach-fuzz-10-dec",
     "links": [
       {
@@ -3363,7 +3367,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -3372,7 +3376,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -3562,6 +3570,34 @@
       "scale": null,
       "vibe": [],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Salvation Army Gift Wrapping",
+    "date": "2026-12-10",
+    "start": "12:00",
+    "venue": "The Original Farmers Market",
+    "neighborhood": "Fairfax",
+    "lineup": [],
+    "category": "community",
+    "price": "Suggested donation",
+    "image": null,
+    "url": "https://farmersmarketla.com/events/salvation-army-gift-wrapping",
+    "detail": "Holiday gift wrapping by the Salvation Army, Tue-Sat noon-6pm through Dec 23 at 3rd & Fairfax.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -4004,7 +4040,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "club",
       "genre": [
@@ -4110,7 +4146,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -6099,7 +6135,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -6142,7 +6180,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -6697,7 +6737,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -6750,7 +6790,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -7343,7 +7383,7 @@
     "price": null,
     "detail": "2010s EDM tribute party.",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "other",
       "genre": [],
@@ -7657,7 +7697,7 @@
     "url": "https://santamonica.harvelles.com/events/147827",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -8570,6 +8610,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -10163,11 +10204,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -10823,7 +10864,7 @@
     "url": "https://santamonica.harvelles.com/events/148842",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -11181,7 +11222,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:30 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-ultimate-improv-show-11-dec",
     "links": [
       {
@@ -11195,7 +11236,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -11206,7 +11247,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -11218,7 +11263,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 10:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/drunk-theatre-11-dec",
     "links": [
       {
@@ -11232,7 +11277,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -11241,7 +11286,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -11549,24 +11598,34 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "title": "Daft Disko: Portland, OR",
+    "source": "editorial",
+    "title": "Tim Ho Wan Free Baked BBQ Pork Buns",
     "date": "2026-12-11",
-    "start": "2026-12-11T21:00:00-08:00",
-    "end": "2026-12-12",
-    "venue": "The Get Down",
-    "neighborhood": "Portland",
-    "address": "680 SE 6th Ave., Portland, OR 97214",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "19.25",
-    "detail": "Daft Disko returns to Portland!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187593506%2F290918113901%2F1%2Foriginal.20260624-203547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.987&fp-y=0.632&s=8c3bb42709776a2fa90a84666ac1d40a",
-    "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
+    "start": null,
+    "venue": "Tim Ho Wan, Diamond Jamboree Shopping Center",
+    "neighborhood": "Irvine",
+    "lineup": [],
+    "category": "food-drink",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.timhowan.com/stores/usa",
+    "detail": "Free baked BBQ pork bun giveaway Fri-Sat Dec 11-12 at Tim Ho Wan, 2700 Alton Pkwy, Irvine.",
+    "editorial_mentions": [
+      "LAist"
+    ],
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -12055,7 +12114,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -14090,6 +14149,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": null,
@@ -15435,7 +15495,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -15481,7 +15541,7 @@
     "detail": "Late show (10:30pm).",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -15648,7 +15708,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "other",
       "genre": [],
@@ -15695,7 +15755,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "film",
       "genre": [],
@@ -15727,7 +15787,7 @@
     "url": "https://santamonica.harvelles.com/events/147369",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -15785,7 +15845,7 @@
     "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2",
     "detail": "\"Chick’s Tunes\" is a heartfelt tribute to Chick Corea, emphasizing swing and the blues. Featuring tenor saxophonist Ralph Moore, Eric Scott Reed’s quartet revisits Corea’s compositions with reverence and passion, honoring his legacy while highlighting a new generation’s voices.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -16116,7 +16176,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -18392,7 +18454,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -19570,12 +19632,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Lost Cause Lover Fool – Holiday Tour",
-    "price": "$40",
+    "detail": "Doors 7:00 PM; Lost Cause Lover Fool - Holiday Tour",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -20750,7 +20812,7 @@
   },
   {
     "source": "webfetch",
-    "title": "Handsome Holibobs Extravaganza",
+    "title": "Handsome Holibobs Extravaganza (In-Person Tickets)",
     "date": "2026-12-12",
     "start": "16:30",
     "venue": "Dynasty Typewriter",
@@ -20772,7 +20834,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -20781,7 +20843,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -20795,7 +20861,7 @@
       "Broadway Barbara"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 7:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/broadway-barbara-live-12-dec",
     "links": [
       {
@@ -20809,7 +20875,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -20818,7 +20884,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -21469,7 +21539,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199499698%2F1725773004983%2F1%2Foriginal.20261209-184803?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.156&fp-y=0.603&s=fc9b6173a8422eb7059f9a2c93870777",
     "url": "https://www.eventbrite.com/e/samelmo-x-heliyom-in-washington-dc-tickets-2004972446560",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "source": "eventbrite",
@@ -21479,7 +21560,7 @@
     "start": "2026-12-12T22:00:00-08:00",
     "end": "2026-12-13T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -21489,7 +21570,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198791172%2F473461263511%2F1%2Foriginal.20261127-160444?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66e15f0b690bef6ba347432fe322cbac",
     "url": "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2006348258651",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "DragonForce: Inhuman Rampage 20th Anniversary",
@@ -21958,12 +22050,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -21995,7 +22087,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-10",
     "changed_fields": [
       "start"
     ],
@@ -22451,7 +22543,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-206466",
     "detail": "Live music.",
     "first_seen": "2026-09-19",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -23373,7 +23465,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -23471,7 +23563,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -23734,7 +23826,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -24288,7 +24380,7 @@
     "url": "https://avalonhollywood.com/event/depeche-mode-convention-los-angeles-2026-december-13/",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "other",
       "genre": [],
@@ -24409,7 +24501,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "day-party",
+        "afterhours",
         "tba-location",
         "free"
       ],
@@ -24791,11 +24883,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -25550,7 +25642,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 2:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-gatz-benny-holiday-special-13-dec",
     "links": [
       {
@@ -25564,7 +25656,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -25573,7 +25665,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -25585,7 +25681,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/a-very-snaggle-christmas-13-dec",
     "links": [
       {
@@ -25599,7 +25695,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -25608,7 +25704,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -26329,7 +26429,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26712,11 +26812,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -26893,7 +26993,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/doug-loves-movies-14-dec",
     "links": [
       {
@@ -26907,7 +27007,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -26916,7 +27016,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -27516,7 +27620,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -27603,7 +27707,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -27637,7 +27741,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79",
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -27861,6 +27965,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -28040,7 +28145,7 @@
     "detail": "K-pop show",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28212,11 +28317,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -28485,7 +28590,7 @@
       "Chris Wylde"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/comics-reading-comics-15-dec",
     "links": [
       {
@@ -28499,7 +28604,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -28508,7 +28613,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -29216,7 +29325,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -29424,7 +29535,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -29504,7 +29615,7 @@
     "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
     "detail": "Havana-born Jimmy Branly is a first-call powerhouse drummer, performing and recording with legends ranging from Chucho Valdez to Lyle Mays.",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -29821,7 +29932,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -29992,12 +30103,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Benefit for St. Jude Children's Research Hospital; just announced",
-    "price": "$40",
+    "detail": "Doors 7:00 PM; Benefit for St. Jude Children's Research Hospital; Just Announced",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -30375,7 +30486,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/20th-television-presents-a-night-of-stand-up-comedy-16-dec",
     "links": [
       {
@@ -30389,7 +30500,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -30400,7 +30511,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Popular Kids Club Comedy Show",
@@ -31805,7 +31920,7 @@
     "url": "https://santamonica.harvelles.com/shows/396373",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -31856,7 +31971,7 @@
     "price": "$16.80-$39.20",
     "detail": "Please join us in celebrating the release of Shai Golan’s new album, Homecoming. Featuring new original music and an exciting new quartet!",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -32470,7 +32585,7 @@
     "detail": "At The Bardot (Avalon's upstairs room).",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -32606,11 +32721,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -32930,7 +33045,7 @@
     "url": "https://tixr.com/e/217417",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33046,7 +33161,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/hollywood-crime-scene-17-dec",
     "links": [
       {
@@ -33060,7 +33175,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -33069,7 +33184,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Loading Heaven Feat. Amanda Darling + Adrenaline",
@@ -33807,7 +33926,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 18)",
     "date": "2026-12-18",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -34265,7 +34384,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -35110,7 +35231,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -35930,7 +36053,7 @@
       "sam-first"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -36589,6 +36712,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -37442,11 +37566,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45",
+    "price": "$45.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -38337,7 +38461,7 @@
       "Jane Weidlin"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/christmas-with-a-z-18-dec-2264c",
     "links": [
       {
@@ -38351,7 +38475,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -38360,7 +38484,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -38376,7 +38504,7 @@
       "Karl Herlinger"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 9:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/christmas-with-a-z-18-dec",
     "links": [
       {
@@ -38390,7 +38518,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -38399,7 +38527,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Victoria Monét: Frequency Of Love Tour",
@@ -39210,7 +39342,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39257,7 +39389,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 19)",
     "date": "2026-12-19",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -40674,7 +40806,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -41937,7 +42071,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -42024,7 +42158,7 @@
     "url": "https://santamonica.harvelles.com/events/147829",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -42767,7 +42901,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -42917,6 +43051,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -43164,11 +43299,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45",
+    "price": "$45.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -44567,7 +44702,7 @@
       "Rachel Bloom"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 2:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/rachel-bloom-the-g-rated-remix-19-dec",
     "links": [
       {
@@ -44581,7 +44716,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -44590,7 +44725,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -44602,7 +44741,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 7:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/white-elephant-19-dec",
     "links": [
       {
@@ -44616,7 +44755,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -44625,7 +44764,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "CLOSER x TYF x Family Reunions present MOONDANCE Winter Formal",
@@ -44875,7 +45018,7 @@
     "start": "2026-12-19T22:00:00-08:00",
     "end": "2026-12-20T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -44885,27 +45028,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198791172%2F473461263511%2F1%2Foriginal.20261127-160444?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66e15f0b690bef6ba347432fe322cbac",
     "url": "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2006348297768",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "The Hot Sardines",
@@ -45849,7 +45983,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -46511,11 +46645,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45",
+    "price": "$45.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -47035,7 +47169,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 1:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/muppet-christmas-carol-screening-20-dec",
     "links": [
       {
@@ -47049,7 +47183,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "film",
       "genre": [],
@@ -47061,7 +47195,11 @@
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -47073,7 +47211,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/reality-check-20-dec",
     "links": [
       {
@@ -47087,7 +47225,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -47096,7 +47234,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Dystra Events - The Underground Code",
@@ -47765,7 +47907,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47884,7 +48026,7 @@
     "detail": "Los Angeles pianist, composer, and singer songwriter Alec Schulman brings a distinctive voice to jazz, blending lyrical improvisation with deeply personal storytelling.",
     "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -48262,7 +48404,7 @@
       "Sarah Silverman"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/sarah-silverman-23-dec",
     "links": [
       {
@@ -48276,7 +48418,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -48285,7 +48427,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Club Kid",
@@ -48449,6 +48595,37 @@
       ],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "Mayer Hawthorne (DJ Set)",
+    "date": "2026-12-23",
+    "start": "20:00",
+    "venue": "The Venice West",
+    "neighborhood": "Venice",
+    "lineup": [
+      "Mayer Hawthorne"
+    ],
+    "category": "live_music",
+    "price": null,
+    "image": null,
+    "url": "https://www.tixr.com/groups/thevenicewest/events/mayer-hawthorne-dj-set--217017",
+    "detail": null,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
     }
   },
   {
@@ -49136,6 +49313,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -49673,7 +49851,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -49793,7 +49971,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -49860,7 +50038,7 @@
       "Dina Martina"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-26-dec",
     "links": [
       {
@@ -49874,7 +50052,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -49883,7 +50061,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "eventbrite",
@@ -49893,7 +50075,7 @@
     "start": "2026-12-26T22:00:00-08:00",
     "end": "2026-12-27T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -49903,7 +50085,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198791172%2F473461263511%2F1%2Foriginal.20261127-160444?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66e15f0b690bef6ba347432fe322cbac",
     "url": "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2006348308801",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "World Ballet Company: The Nutcracker with a Live Orchestra ",
@@ -49981,7 +50174,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50222,7 +50415,7 @@
       "Dina Martina"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-28-dec",
     "links": [
       {
@@ -50236,7 +50429,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -50245,7 +50438,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -50442,7 +50639,7 @@
     "detail": "Allman Brothers revival.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -50493,7 +50690,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50580,6 +50777,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -50744,7 +50942,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-devin-daniels-23",
     "detail": "Devin Daniels, one of the most unique and exciting voices from LA’s thriving creative music scene, leads tonight's \"Happenings\". House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50903,7 +51101,7 @@
       "Dina Martina"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-29-dec",
     "links": [
       {
@@ -50917,7 +51115,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -50926,7 +51124,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
@@ -51405,7 +51607,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51564,7 +51766,7 @@
     "url": "https://www.samfirstbar.com/events/joshua-wellington-wong-free-play-album-release-with-devin-daniels-matt-stubbs-jermaine-paul-angelo-velasquez",
     "detail": "Debut album release for LA pianist/composer Joshua Wellington Wong (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51846,7 +52048,7 @@
       "Dina Martina"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-30-dec",
     "links": [
       {
@@ -51860,7 +52062,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -51869,7 +52071,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "2026 Premium Season Tickets",
@@ -53140,7 +53346,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -53885,7 +54093,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -54510,6 +54718,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -55553,7 +55762,7 @@
     "url": "https://tixr.com/e/217418",
     "detail": "No Doubt tribute, New Year's Eve",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -55764,7 +55973,7 @@
       "Luke Mones"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 8:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec",
     "links": [
       {
@@ -55778,7 +55987,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -55787,7 +55996,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Gothicumbia",
@@ -55913,26 +56126,6 @@
       "region": null,
       "near_home": false
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -56543,7 +56736,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56628,7 +56823,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56721,7 +56918,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -57479,7 +57678,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-198443",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58312,7 +58511,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -60639,7 +60840,7 @@
     "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
     "detail": "Named Violinist of the Year in the 2025 DownBeat Critics Poll, she has released twelve albums of original music. Her latest project, One Hundred Years Today, explores her family's history through moving compositions inspired by love, resilience, and the power of music across generations.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -60808,11 +61009,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -60841,7 +61042,7 @@
     "url": "https://tixr.com/e/217740",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -61292,7 +61493,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -61503,7 +61704,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -61649,7 +61850,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -61688,12 +61889,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "With a special guest",
-    "price": "$40",
+    "detail": "Doors 7:00 PM; Special Guest (unnamed)",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -62652,7 +62853,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
     "detail": "Late show (10:30pm).",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -63070,6 +63271,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -63250,11 +63452,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
-    "price": "$50",
+    "price": "$50.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -63404,7 +63606,7 @@
       "Sam First"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "other",
       "genre": [],
@@ -63552,7 +63754,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:30 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/happy-wife-happy-life-live-09-jan",
     "links": [
       {
@@ -63566,7 +63768,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -63575,7 +63777,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Tchotchke",
@@ -63870,7 +64076,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64076,11 +64282,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
-    "price": "$50",
+    "price": "$50.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -64356,7 +64562,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/2-cats-on-a-date-10-jan",
     "links": [
       {
@@ -64370,7 +64576,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -64379,7 +64585,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Seth David (18 and Over)",
@@ -65519,6 +65729,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -65593,7 +65804,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66331,11 +66542,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -66654,7 +66865,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/13-year-old-michael-ausiello-presents-beverly-hills-a-pretend-soap-opera-performed-by-real-actors-16-jan",
     "links": [
       {
@@ -66668,7 +66879,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -66677,7 +66888,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "2-Day Ticket: Dogs In A Pile",
@@ -67368,7 +67583,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -68621,7 +68836,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -68655,7 +68870,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69186,7 +69401,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69358,7 +69573,7 @@
       "Dina Martina"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 2:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-27-dec-98d0e",
     "links": [
       {
@@ -69377,7 +69592,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -69828,7 +70043,7 @@
       "Will Abeles"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/will-abeles-his-super-cool-pals-12-jan",
     "links": [
       {
@@ -69842,7 +70057,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -69851,7 +70066,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -70183,7 +70402,7 @@
     "detail": "NYC-based bassist blending Scandinavian influences with contemporary New York sounds.",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -70266,12 +70485,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Rescheduled from 12/1 to 1/13",
-    "price": "$50",
+    "detail": "Doors 7:00 PM; Rescheduled from 12/1 to 1/13",
+    "price": "$50.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -70681,10 +70900,10 @@
       "Lex Korten"
     ],
     "price_min": null,
-    "detail": "New York pianist Lex Korten, known for an improvisatory approach.",
+    "detail": "Doors 6:00 PM; music starts around 7:30 PM and 9:30 PM (venue general info)",
     "url": "https://www.samfirstbar.com/events/lex-korten-trio",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -70845,7 +71064,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/great-moments-in-comedy-made-worse-14-jan",
     "links": [
       {
@@ -70859,7 +71078,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -70868,7 +71087,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -71285,7 +71508,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -71657,7 +71880,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 2:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/13-year-old-michael-ausiello-presents-beverly-hills-a-pretend-soap-opera-performed-by-real-actors-17-jan",
     "links": [
       {
@@ -71671,7 +71894,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -71680,7 +71903,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -72201,11 +72428,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -72226,7 +72453,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/slay-the-house-down-20-jan",
     "links": [
       {
@@ -72240,7 +72467,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -72249,7 +72476,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -72897,7 +73128,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -73115,11 +73346,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -73144,7 +73375,7 @@
       "Elle Cordova"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/elle-cordova-21-jan",
     "links": [
       {
@@ -73158,7 +73389,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -73167,7 +73398,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "ISSUED NIGHTS: YEAR ONE (ANNIVERSARY)",
@@ -74825,11 +75060,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -76529,7 +76764,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -76610,7 +76845,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -76948,11 +77183,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -77155,7 +77390,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/mystery-star-wars-live-read-23-jan",
     "links": [
       {
@@ -77169,7 +77404,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -77178,27 +77413,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -77738,11 +77957,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -78033,11 +78252,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -78594,11 +78813,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -78728,7 +78947,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -79435,11 +79654,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -79506,7 +79725,7 @@
       "Alex Pearlman"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/alex-pearlman-28-jan",
     "links": [
       {
@@ -79520,7 +79739,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -79529,7 +79748,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -80867,11 +81090,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -82193,7 +82416,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -83000,12 +83225,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "With special guest Nick Offerman",
-    "price": "$40",
+    "detail": "Doors 7:00 PM; Special Guest Nick Offerman",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -83109,7 +83334,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-snammys-30-jan",
     "links": [
       {
@@ -83123,7 +83348,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -83132,7 +83357,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Jacquie",
@@ -83295,11 +83524,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -83730,7 +83959,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -83820,7 +84049,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-femmes-presents-pink-pony-brunch-216717",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -83969,7 +84198,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 3:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-bitchuation-room-podcast-presents-brave-new-congress-31-jan",
     "links": [
       {
@@ -83983,7 +84212,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -83994,7 +84223,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Madds Buckley",
@@ -84679,7 +84912,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -84803,6 +85036,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -84885,7 +85119,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -85024,7 +85258,7 @@
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "price": "$22.40-$33.60",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -85109,12 +85343,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "A tribute to our friend Glen Hansard benefiting his beloved Simon community, with Very Special Guests",
-    "price": "$50",
+    "detail": "Doors 7:00 PM; Tribute to Glen Hansard benefiting the Simon community, with Very Special Guests; Just Announced",
+    "price": "$50.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -85423,7 +85657,7 @@
       "Sarah Silverman"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/sarah-silverman-22-dec",
     "links": [
       {
@@ -85437,7 +85671,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -85446,7 +85680,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Brazil",
@@ -87757,7 +87995,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-26",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -88298,7 +88536,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -88696,11 +88934,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -89242,6 +89480,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -90311,7 +90550,7 @@
     "price": "$32",
     "detail": "Listing says 'Sat Jan 8 2027' but the event page header says Fri, Jan 8th, 8:00 pm (Jan 8 is a Friday).",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -90459,6 +90698,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -90519,6 +90759,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -90740,7 +90981,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -90932,7 +91173,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:30 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-ultimate-improv-show-08-jan",
     "links": [
       {
@@ -90946,7 +91187,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -90957,7 +91198,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Tornadic",
@@ -91322,11 +91567,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -91916,11 +92161,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -92520,11 +92765,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -92938,7 +93183,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -93534,11 +93779,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -93751,11 +93996,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -94314,11 +94559,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -95129,7 +95374,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -95173,7 +95418,7 @@
     "detail": "Doors tribute.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -96844,7 +97089,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -97318,11 +97563,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -97614,7 +97859,7 @@
       "Avalon Hollywood"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "club",
       "genre": [
@@ -97627,7 +97872,11 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -97641,7 +97890,7 @@
       "Nick Smith"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/hear-me-out-w-nick-smith-13-feb",
     "links": [
       {
@@ -97655,7 +97904,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -97664,7 +97913,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -97678,7 +97931,7 @@
       "Lane Moore"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 8:30 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/tinder-live-w-lane-moore-13-feb",
     "links": [
       {
@@ -97692,7 +97945,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -97701,7 +97954,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "La Mirada Theatre presents: To Kill a Mockingbird",
@@ -98360,7 +98617,7 @@
       "Aaron Chen"
     ],
     "category": "comedy",
-    "price": "$40",
+    "price": "$40.00",
     "image": null,
     "url": "https://wl.seetickets.us/event/aaron-chen/713624",
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
@@ -98376,7 +98633,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -99050,8 +99307,8 @@
     "lineup": [
       "Colin Hay"
     ],
-    "price": "$55",
-    "detail": null,
+    "price": "$55.00",
+    "detail": "Doors 7:00 PM; Just Announced",
     "url": "https://wl.seetickets.us/event/colin-hay/713848",
     "links": [
       {
@@ -99065,7 +99322,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -99074,7 +99331,11 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -99086,7 +99347,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/trapped-on-the-internet-live-18-feb",
     "links": [
       {
@@ -99100,7 +99361,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -99109,7 +99370,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "The Bodyguard (Touring)",
@@ -99528,11 +99793,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -99676,7 +99941,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -100840,7 +101105,7 @@
     "price": null,
     "detail": null,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -100939,7 +101204,7 @@
     "detail": "Flyer text reads \"Mutate: Fatima Hajji\".",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -100980,11 +101245,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -102043,7 +102308,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -102265,7 +102530,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/heated-rivalry-night-215169",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "other",
       "genre": [],
@@ -102808,7 +103073,7 @@
       "Apple Sisters"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/apple-sisters-20-feb",
     "links": [
       {
@@ -102822,7 +103087,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -102831,7 +103096,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Isobel",
@@ -103321,7 +103590,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -103414,11 +103683,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -103616,7 +103885,7 @@
       "Demi Adejuyigbe"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 4:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/which-wish-with-lou-wilson-featuring-demi-adejuyigbe-21-feb",
     "links": [
       {
@@ -103630,7 +103899,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -103639,7 +103908,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Puppers Presents Letterkenny Live",
@@ -105266,7 +105539,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -105394,7 +105667,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -105528,11 +105803,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -106191,6 +106466,36 @@
     "organizers": null,
     "ra_pick": false,
     "afterhours": false
+  },
+  {
+    "source": "webfetch",
+    "title": "Holidays Cocktails!!",
+    "date": "2026-12-25",
+    "start": "20:00",
+    "venue": "Harvelle's",
+    "neighborhood": "Santa Monica",
+    "lineup": [],
+    "category": "live_music",
+    "price": null,
+    "image": null,
+    "url": "https://santamonica.harvelles.com/events/147836",
+    "detail": null,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Sylvan Esso",
@@ -107309,7 +107614,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -107522,7 +107827,7 @@
     "detail": "DOWN HERE WITH THE PEOPLE: 2027 Solo Tour",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -108434,11 +108739,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -109390,11 +109695,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -109781,7 +110086,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -110930,7 +111235,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -111559,7 +111864,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/2-cats-on-a-date-07-mar",
     "links": [
       {
@@ -111573,7 +111878,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -111582,7 +111887,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "ALOK: Eat Pray Leave Tour",
@@ -114248,11 +114557,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -114299,6 +114608,33 @@
       "vibe": [],
       "region": "valley",
       "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "title": "Mike Rice",
+    "date": "2027-03-05",
+    "start": "19:00",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "lineup": [
+      "Mike Rice"
+    ],
+    "category": "Comedy",
+    "price": null,
+    "image": null,
+    "url": "https://calendar.dynastytypewriter.com/shows/mike-rice-05-mar",
+    "detail": "Doors 6:00 pm",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -115750,11 +116086,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
-    "price": "$45",
+    "price": "$45.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -117541,7 +117877,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -117707,7 +118045,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -117827,11 +118167,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -117854,7 +118194,7 @@
       "Jake Lambert"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/jake-lambert-the-sunshine-kid-20-mar",
     "links": [
       {
@@ -117868,7 +118208,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -117877,7 +118217,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Bad Suns - Disappear Here: A Ten Year Celebration",
@@ -117989,11 +118333,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -118320,7 +118664,7 @@
       "Luke Kidgell"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/luke-kidgell-live-in-the-usa-08-nov",
     "links": [
       {
@@ -118334,7 +118678,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -118343,7 +118687,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Chuyin: Rehabilitado Tour",
@@ -120229,7 +120577,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -121363,7 +121711,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -128511,7 +128859,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -128549,11 +128897,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -134633,7 +134981,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -134786,7 +135134,7 @@
       "Sarah Silverman"
     ],
     "category": "comedy",
-    "price": "$40",
+    "price": "$50.00",
     "image": null,
     "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
@@ -134802,7 +135150,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -135027,7 +135375,7 @@
     "category": "Comedy",
     "lineup": [],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
     "links": [
       {
@@ -135041,7 +135389,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -135050,7 +135398,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "DIIV",
@@ -139445,11 +139797,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40",
+    "price": "$40.00",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -141789,7 +142141,7 @@
       "Bryan Fuller"
     ],
     "price": null,
-    "detail": null,
+    "detail": "Doors 6:00 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/benson-movie-interruption-your-choice-ft-paul-rust-and-bryan-fuller-01-dec",
     "links": [
       {
@@ -141803,7 +142155,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -141812,7 +142164,11 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "The Great Gatsby (Touring)",
