@@ -1,15 +1,213 @@
 {
-  "version": "60e1f8b8a1db",
-  "content_version": "17aaeae21dc8",
-  "count": 3281,
-  "fetched_at": "2026-12-09T13:20:33+00:00",
-  "added": 0,
-  "updated": 1,
+  "version": "2bece3f317c5",
+  "content_version": "8bb42f864a6c",
+  "count": 3302,
+  "fetched_at": "2026-12-10T13:11:55+00:00",
+  "added": 99,
+  "updated": 91,
   "changes": [
     {
-      "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
-      "date": "2026-12-13",
-      "venue": "Rose Bowl Stadium",
+      "title": "Drag Show: \u201cTHIRSTY THURSDAYS\u201d @ Hamburger Mary's Long Beach",
+      "date": "2026-12-10",
+      "venue": "Hamburger Mary's - Long Beach",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Roll Call @ Hamburger Mary's West Hollywood Location",
+      "date": "2026-12-10",
+      "venue": "Hamburger Mary's - West Hollywood",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "More! Wrestling",
+      "date": "2026-12-10",
+      "venue": "Sid The Cat Auditorium",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "AFTERIMAGE",
+      "date": "2026-12-10",
+      "venue": "Banana Bay Restaurant",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Recollect Underground: Shredy, Salgado, Staley, Stephen Red",
+      "date": "2026-12-10",
+      "venue": "TBD",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Sync LA Live :  Artist Show + Jam Session",
+      "date": "2026-12-10",
+      "venue": "Matrix Productions Studios",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "SAIM: Foundations of AI Management (LA)",
+      "date": "2026-12-10",
+      "venue": "SCAN QR FOR JOIN LINK",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "BigBabyGucci & Lil CandyPaint - Before The Paint Dries Tour (Los Angeles, CA)",
+      "date": "2026-12-10",
+      "venue": "The Cat\u2019s Crawl",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Drumcode: Adam Beyer, Dreya V, Marco Faraone",
+      "date": "2026-12-11",
+      "venue": "Reframe Studios Indoors (Los Angeles)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Oliver Koletzki",
+      "date": "2026-12-11",
+      "venue": "613 Imperial St",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Blade Runner 2026 | Club Decades",
+      "date": "2026-12-11",
+      "venue": "Boardner's by La Belle",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Orange County: SAMPLIFIRE w/ WARLORD @ The Circle OC [18+]",
+      "date": "2026-12-11",
+      "venue": "The Circle OC (Huntington Beach)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Episode The Party @Jungle Hollywood",
+      "date": "2026-12-11",
+      "venue": "Jungle Hollywood",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "MUZIQUE Fridays / Kiss Kiss Bang Bang w/ SPECIAL GUEST DJS",
+      "date": "2026-12-11",
+      "venue": "Kiss Kiss Bang Bang",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Eargasm God, Theta, Duro Duro, Denkai, Morrill",
+      "date": "2026-12-11",
+      "venue": "SECRET LOCATION",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "SAIM: Foundations of AI Management (LA)",
+      "date": "2026-12-11",
+      "venue": "SCAN QR FOR JOIN LINK",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "ELECTRIC AVE. 9 EDM DJS IN LOS ANGELES!",
+      "date": "2026-12-11",
+      "venue": "3040 Sunset Blvd",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "TeckMEout -Fridays",
+      "date": "2026-12-11",
+      "venue": "TBA / DTLA",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Sam Quealy - North America Tour with orseno",
+      "date": "2026-12-12",
+      "venue": "The Echo",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "For The Children: SOS Booking Toy Drive (Weekend Passes)",
+      "date": "2026-12-12",
+      "venue": "The Belasco",
+      "fields": [
+        "start",
+        "lineup"
+      ]
+    },
+    {
+      "title": "WA$TED x TRINITY: ROOLER @ Globe Theatre [18+]",
+      "date": "2026-12-12",
+      "venue": "The Globe Theatre (Los Angeles)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Bloodrave Wonderland",
+      "date": "2026-12-12",
+      "venue": "1720 (Los Angeles)",
+      "fields": [
+        "start",
+        "lineup"
+      ]
+    },
+    {
+      "title": "Johnnie Guilbert with Slackr & mid june ",
+      "date": "2026-12-12",
+      "venue": "Echoplex",
+      "fields": [
+        "lineup"
+      ]
+    },
+    {
+      "title": "Epic: Winter Wonderland w/Chant, Levtation, Tree Haus, Meirlin",
+      "date": "2026-12-12",
+      "venue": "The Circle OC (Huntington Beach)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Sabo + Apache",
+      "date": "2026-12-12",
+      "venue": "613 Imperial St",
       "fields": [
         "start"
       ]
