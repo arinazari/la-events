@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/10/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
+_Generated 12/11/2026 deterministically (no API). 194 candidates. Signals: big-venue 158, festival 32, tracked 6._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -24,6 +24,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
+| Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 
 ## January 2027
@@ -278,6 +279,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 2/14 | 2 | Diana Ross - Ages 21+ | Yaamava Resort & Casino at San Man | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Wed 2/17 | 2 | Yuridia - 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/18 | 2 | PABLO ALBORAN - GLOBAL TOUR KM0 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8) |
+| Sat 2/20 | 2 | Marcello Hernández | Kia Forum | big-venue | [link](https://www.ticketmaster.com/marcello-hernandez-inglewood-california-02-20-2027/event/09006588D238B522) |
 | Sun 2/21 | 2 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-21-2027/event/0A006524AD56A71F) |
 | Tue 2/23 | 2 | Santana - 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/25 | 2 | Ricardo Arjona - Lo Que El Seco No Dijo Parte II | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD) |
