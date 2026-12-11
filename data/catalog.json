@@ -438,7 +438,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "club",
       "genre": [
@@ -544,7 +544,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -2535,7 +2535,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -2578,7 +2580,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -2766,7 +2770,7 @@
       "near_home": false
     },
     "editorial_mentions": [
-      "DiscoverLA",
+      "Discover LA",
       "Discover LA",
       "Time Out LA"
     ]
@@ -3133,7 +3137,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -3186,7 +3190,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -3783,7 +3787,7 @@
     "price": null,
     "detail": "2010s EDM tribute party.",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "other",
       "genre": [],
@@ -4097,7 +4101,7 @@
     "url": "https://santamonica.harvelles.com/events/147827",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -5010,6 +5014,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -7086,15 +7091,22 @@
     ],
     "links": [
       {
+        "source": "webfetch",
+        "url": "https://thecomedystore.com/calendar/show/4570/2026-12-01t200000-0800-adam-rays-holiday-bonanza",
+        "label": "tickets"
+      },
+      {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUOt"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "webfetch",
+      "Comedy Store"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Main Room; sold out.",
     "image": "https://s1.ticketm.net/dam/a/8d6/a01d8edf-195c-4361-b3ce-7836d62f08d6_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -7107,6 +7119,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "sold-out",
         "21+"
       ],
       "region": "hollywood",
@@ -7277,7 +7290,7 @@
     "url": "https://santamonica.harvelles.com/events/148842",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -7727,7 +7740,7 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "DiscoverLA"
+      "Discover LA"
     ],
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
@@ -8125,24 +8138,1389 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
-    "title": "Daft Disko: Portland, OR",
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Headliners of the OR Late Night",
     "date": "2026-12-11",
-    "start": "2026-12-11T21:00:00-08:00",
-    "end": "2026-12-12",
-    "venue": "The Get Down",
-    "neighborhood": "Portland",
-    "address": "680 SE 6th Ave., Portland, OR 97214",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "19.25",
-    "detail": "Daft Disko returns to Portland!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187593506%2F290918113901%2F1%2Foriginal.20260624-203547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.987&fp-y=0.632&s=8c3bb42709776a2fa90a84666ac1d40a",
-    "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
+    "start": "21:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Blair Socci",
+      "Ron G",
+      "Orny Adams",
+      "Marc Maron",
+      "Jackie Fabulous"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/7pm-headliners-2026-december11th",
+    "detail": "Original Room; low ticket warning.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/7pm-headliners-2026-december11th",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://thecomedystore.com/calendar/show/3595/2026-12-11t213000-0800-headliners-of-the-or-late-night",
+        "label": "tickets"
+      }
+    ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Nate Meeker",
+    "date": "2026-12-11",
+    "start": "19:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Nate Meeker"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/nate-meeker-2026",
+    "detail": "Belly Room.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/nate-meeker-2026",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Sets from the Belly",
+    "date": "2026-12-11",
+    "start": "21:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Chris Estrada",
+      "Dave Helem",
+      "Josh Nasar",
+      "Shapel Lacey",
+      "Argus Hamilton"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/sets-from-the-belly-2026-december",
+    "detail": "Belly Room.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/sets-from-the-belly-2026-december",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Enchanted Forest of Light",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Descanso Gardens",
+    "neighborhood": "La Cañada",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Nighttime garden light experience with a laser show and koi lanterns, running until Jan 9, 2027.",
+    "url": "https://www.descansogardens.org/enchanted/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.descansogardens.org/enchanted/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA",
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Yuletide Cinemaland",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Heritage Square",
+    "neighborhood": "Montecito Heights",
+    "category": "film",
+    "lineup": [],
+    "price": null,
+    "detail": "Outdoor holiday film screenings, often double features, with home tours and sing-alongs, until Dec 23.",
+    "url": "https://www.streetfoodcinema.com/schedule/yuletide-cinemaland-2026",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.streetfoodcinema.com/schedule/yuletide-cinemaland-2026"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Performance Art Museum (PAM)",
+    "neighborhood": "Chinatown",
+    "category": "art",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$200 for the collectible sweets",
+    "detail": "Performance-art installation turning a warehouse into a working chocolate factory, until Dec 26.",
+    "url": "https://www.tickettailor.com/events/performanceartmuseum/2523313",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.tickettailor.com/events/performanceartmuseum/2523313"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA",
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "warehouse",
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "L.A. Zoo Lights",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "L.A. Zoo",
+    "neighborhood": "Griffith Park",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "'Animals Aglow' lantern trail open after dark most nights until Jan 10, 2027.",
+    "url": "https://lazoo.org/plan-your-visit/special-experiences/zoolights/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://lazoo.org/plan-your-visit/special-experiences/zoolights/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA",
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "NightTales",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Natural History Museum",
+    "neighborhood": "Exposition Park",
+    "category": "art",
+    "lineup": [
+      "Maggie West"
+    ],
+    "price": null,
+    "detail": "Illuminated late-night museum experience with projections and installations, until Jan 10, 2027.",
+    "url": "https://nhm.org/calendar/nighttales-museum-experience",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://nhm.org/calendar/nighttales-museum-experience"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Enchant LA",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Santa Anita Park",
+    "neighborhood": "Arcadia",
+    "category": "other",
+    "lineup": [],
+    "price": "Entrance fee not listed; Ferris wheel $10, ice skating $15",
+    "detail": "Christmas-lights maze with paid add-ons, until Dec 27.",
+    "url": "https://tickets.enchantchristmas.com/los-angeles-ca-santa-anita-park/calendar",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://tickets.enchantchristmas.com/los-angeles-ca-santa-anita-park/calendar"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Holiday Ice Rink Pershing Square",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Pershing Square",
+    "neighborhood": "DTLA",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Outdoor rink among Downtown skyscrapers, until Jan 3, 2027.",
+    "url": "https://holidayicerinkdowntownla.com/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://holidayicerinkdowntownla.com/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Frost on 5th",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Fifth Street and Arizona Avenue",
+    "neighborhood": "Santa Monica",
+    "category": "other",
+    "lineup": [],
+    "price": "$24 per hourlong slot incl. skate rental",
+    "detail": "8,000-square-foot outdoor rink running daily until Jan 18, 2027.",
+    "url": "https://frostonfifth.com/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://frostonfifth.com/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "L.A. Kings Holiday Ice",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "L.A. Live",
+    "neighborhood": "South Park",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Outdoor rink around a large Christmas tree with four nightly sessions, until Jan 3, 2027.",
+    "url": "https://bucketlisters.com/experience/la-kings-holiday-ice-festival-at-la-live",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://bucketlisters.com/experience/la-kings-holiday-ice-festival-at-la-live"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Festival of Lights at the Mission Inn",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Mission Inn",
+    "neighborhood": "Riverside",
+    "category": "other",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Holiday light display with 400+ animated figures, until Jan 3, 2027.",
+    "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Sparkle DTLA",
+    "date": "2026-12-11",
+    "start": "17:00",
+    "venue": "The Bloc",
+    "neighborhood": "DTLA",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Light installation with a walk-in tree and music-synced displays on the hour 5-9pm, until Dec 31.",
+    "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Tinker Bell's Neverland: An Illuminated Adventure",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "South Coast Botanic Garden",
+    "neighborhood": "Rolling Hills Estates",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Walk-through light experience recreating Peter Pan landmarks, until Jan 2, 2027.",
+    "url": "https://feverup.com/m/767098",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://feverup.com/m/767098"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA",
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Santa Monica Pier Swiss Winter Village",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Santa Monica Pier",
+    "neighborhood": "Santa Monica",
+    "category": "market",
+    "lineup": [],
+    "price": null,
+    "detail": "European-style winter market with about 30 food chalets and an ice rink, until Jan 3, 2027.",
+    "url": "https://feverup.com/m/713749",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://feverup.com/m/713749"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Dune: The Experience",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "330 S Alameda St.",
+    "neighborhood": "Arts District",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Exhibit of 200+ costumes, props and weapons from the Dune trilogy, until Jan 25, 2027.",
+    "url": "https://feverup.com/m/786604",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://feverup.com/m/786604"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Hospital of Emotions: After Dark",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Former St. Vincent Medical Center",
+    "neighborhood": "Westlake",
+    "category": "art",
+    "lineup": [],
+    "price": null,
+    "detail": "Art pop-up by 70 artists across 80 hospital rooms with a late-night edition, until Jan 2, 2027.",
+    "url": "https://tickets.hospitalofemotions.com/events/hospitalofemotions/2129019",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://tickets.hospitalofemotions.com/events/hospitalofemotions/2129019"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Rooftop Movies at the Montalbán",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "The Montalbán",
+    "neighborhood": "Hollywood",
+    "category": "film",
+    "lineup": [],
+    "price": null,
+    "detail": "Rooftop series of Christmas movies with wireless headphones, until Dec 23.",
+    "url": "https://www.themontalban.com/rooftopevents",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.themontalban.com/rooftopevents"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [
+        "rooftop"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Every Minute Is History: Five Views of Los Angeles",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Getty Center",
+    "neighborhood": "Westside",
+    "category": "art",
+    "lineup": [
+      "Laura Aguilar",
+      "Reynaldo Rivera",
+      "George Rodriguez",
+      "Patssi Valdez",
+      "Ricardo Valverde"
+    ],
+    "price": null,
+    "detail": "Photography exhibition by five Chicano and Chicana artists, until Jan 3, 2027.",
+    "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "The Brady Experience",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "The Brady Bunch house",
+    "neighborhood": "Studio City",
+    "category": "other",
+    "lineup": [],
+    "price": "$189",
+    "detail": "Self-guided small-group tours of the renovated Brady house benefiting Wags and Walks, until Dec 30.",
+    "url": "https://bucketlisters.com/experience/the-brady-experience",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://bucketlisters.com/experience/the-brady-experience"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "This Land Is…",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "The Huntington",
+    "neighborhood": "San Marino",
+    "category": "art",
+    "lineup": [],
+    "price": null,
+    "detail": "Exhibition of American historical objects tied to land, including Woody Guthrie's lyric sheet, until Jan 11, 2027.",
+    "url": "https://tickets.huntington.org/events",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://tickets.huntington.org/events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Adrian: Designing Hollywood, Dressing America",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "ASU FIDM Museum",
+    "neighborhood": "South Park",
+    "category": "art",
+    "lineup": [],
+    "price": "Free",
+    "detail": "50+ costume designs by Gilbert Adrian, closing Dec 12.",
+    "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Jeopardy! Live Fan Experience",
+    "date": "2026-12-11",
+    "start": "10:00",
+    "venue": "Union Station",
+    "neighborhood": null,
+    "category": "other",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Mini contestant tests, games, photo booth and free merch, 10 a.m.-1 p.m. Fri and Sat.",
+    "url": "https://unionstationla.com/happenings/jeopardy-live-fan-experience-at-los-angeles-union-station/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://unionstationla.com/happenings/jeopardy-live-fan-experience-at-los-angeles-union-station/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Screen Free Friday",
+    "date": "2026-12-11",
+    "start": "12:00",
+    "venue": "ROW DTLA",
+    "neighborhood": "Arts District",
+    "category": "community",
+    "lineup": [
+      "Lenita by Grita",
+      "Books & Cookies",
+      "Steve Stringer"
+    ],
+    "price": null,
+    "detail": "Holiday workshops: wreath-making noon-2, storytime 4-5, ornament tattooing 6:30-8:30 p.m.",
+    "url": "https://www.rowdtla.com/events?archive=upcoming",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.rowdtla.com/events?archive=upcoming"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "$55 Prix Fixe Dinner at Wife and the Somm",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Wife and the Somm",
+    "neighborhood": null,
+    "category": "food-drink",
+    "lineup": [
+      "Frank Ryan Saporito",
+      "Chris Lucchese"
+    ],
+    "price": "$55 per person; wine flight $25, pairing $45",
+    "detail": "Three-course seasonal prix fixe offered Dec 9-13.",
+    "url": "https://www.instagram.com/p/DgihATzkv29",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/DgihATzkv29"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Winter Fest OC",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "OC Fair & Event Center",
+    "neighborhood": "Costa Mesa",
+    "category": "other",
+    "lineup": [],
+    "price": "From $28.99",
+    "detail": "12th-season winter festival with snow play, ice tubing, skating, light trail and rides, continuing all week.",
+    "url": "https://winterfestoc.com/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://winterfestoc.com/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Salvation Army Gift Wrapping",
+    "date": "2026-12-11",
+    "start": "12:00",
+    "venue": "The Original Farmers Market",
+    "neighborhood": "Fairfax",
+    "category": "community",
+    "lineup": [],
+    "price": "Suggested donation",
+    "detail": "Gift wrapping on the Market Plaza Tue-Sat noon-6 p.m. through Dec 23.",
+    "url": "https://farmersmarketla.com/events/salvation-army-gift-wrapping",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://farmersmarketla.com/events/salvation-army-gift-wrapping"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "$3 Handrolls for Mutsu's Anniversary",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Mutsu",
+    "neighborhood": "West Hollywood",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$3 hand rolls for walk-ins",
+    "detail": "One-year anniversary hand roll offer running Dec 7-13, open daily 11 a.m.-11 p.m.",
+    "url": "https://www.instagram.com/p/DgY24Woo0bI",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/DgY24Woo0bI"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Mo's Crib Sip & Shop",
+    "date": "2026-12-11",
+    "start": "09:00",
+    "venue": "2028 Bay St.",
+    "neighborhood": "Arts District",
+    "category": "market",
+    "lineup": [],
+    "price": null,
+    "detail": "10-day pop-up of handmade South African home pieces, 9 a.m.-5 p.m. through Sun 12/13.",
+    "url": "https://www.instagram.com/p/De9hxl1tr7J/?hl=en",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/De9hxl1tr7J/?hl=en"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Cider x Harry Potter: In-Store Experience",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Cider at Original Farmers Market, 6333 W 3rd St.",
+    "neighborhood": "Fairfax",
+    "category": "other",
+    "lineup": [],
+    "price": null,
+    "detail": "Hogwarts-themed store setup with photobooth and limited collection, through Fri 12/18.",
+    "url": "https://www.instagram.com/p/DggJuDEkseI/?img_index=1",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/DggJuDEkseI/?img_index=1"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Randy's Donuts x Disney's The Lion King",
+    "date": "2026-12-11",
+    "start": null,
+    "venue": "Randy's Donuts (all L.A. corporate locations)",
+    "neighborhood": null,
+    "category": "food-drink",
+    "lineup": [],
+    "price": null,
+    "detail": "Limited-edition themed donut with a ticket giveaway, through Fri Jan 15, 2027.",
+    "url": "https://www.instagram.com/p/Dga3pBxEsej/?img_index=1",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/Dga3pBxEsej/?img_index=1"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Jeans, Tees + Trucks: An American Workshop (Chevrolet x Levi's)",
+    "date": "2026-12-11",
+    "start": "11:00",
+    "venue": "1306 Abbot Kinney Blvd.",
+    "neighborhood": "Venice",
+    "category": "other",
+    "lineup": [
+      "Kai Brown",
+      "Javier \"Spawk\" Cordova",
+      "Jeff Ho"
+    ],
+    "price": null,
+    "detail": "Holiday pop-up with vintage Levi's, daily denim customization and pinstriping, daily 11 a.m.-7 p.m. Dec 4-24.",
+    "url": "https://www.instagram.com/chevrolet/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/chevrolet/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "workshop",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Tim Ho Wan One-Year Anniversary Free Bun Giveaway",
+    "date": "2026-12-11",
+    "start": "15:00",
+    "venue": "Tim Ho Wan, Diamond Jamboree Shopping Center",
+    "neighborhood": "Irvine",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "Free",
+    "detail": "First 250 guests in line each day (Dec 11-12, from 3 p.m.) get a free baked BBQ pork bun.",
+    "url": "https://www.evntally.com/events/tim-ho-wan-free-bun-day-irvine-ab8814",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.evntally.com/events/tim-ho-wan-free-bun-day-irvine-ab8814"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "The Shala Holiday Bazaar by Tim Clarke Design",
+    "date": "2026-12-11",
+    "start": "10:00",
+    "venue": "2630 Pico Blvd.",
+    "neighborhood": "Santa Monica",
+    "category": "market",
+    "lineup": [],
+    "price": null,
+    "detail": "Curated bazaar of jewelry, ceramics, vintage and home goods, daily 10 a.m.-4 p.m. through Sun 12/13.",
+    "url": "https://timclarkesupply.com/products/holiday-bazaar",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://timclarkesupply.com/products/holiday-bazaar"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "KHY I <3 L.A. Pop-Up",
+    "date": "2026-12-11",
+    "start": "11:00",
+    "venue": "8580 Sunset Blvd., Suite 100",
+    "neighborhood": "West Hollywood",
+    "category": "other",
+    "lineup": [
+      "Kylie Jenner"
+    ],
+    "price": null,
+    "detail": "KHY's first physical shop with its first bags, returning sold-out styles and Meta Glasses, 11 a.m.-7 p.m. through Sun 12/13.",
+    "url": "https://www.khy.com/pages/pop-up-sign-up",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.khy.com/pages/pop-up-sign-up"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sunset",
+        "pop-up"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -8631,7 +10009,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-07-07",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -9100,7 +10478,8 @@
     },
     "editorial_mentions": [
       "LAist",
-      "Discover LA"
+      "Discover LA",
+      "We Like LA"
     ]
   },
   {
@@ -10665,6 +12044,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": null,
@@ -12011,7 +13391,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -12057,7 +13437,7 @@
     "detail": "Late show (10:30pm).",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -12271,7 +13651,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [],
@@ -12303,7 +13683,7 @@
     "url": "https://santamonica.harvelles.com/events/147369",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -12361,7 +13741,7 @@
     "url": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli-2",
     "detail": "\"Chick’s Tunes\" is a heartfelt tribute to Chick Corea, emphasizing swing and the blues. Featuring tenor saxophonist Ralph Moore, Eric Scott Reed’s quartet revisits Corea’s compositions with reverence and passion, honoring his legacy while highlighting a new generation’s voices.",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -12692,7 +14072,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -14968,7 +16350,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -15726,7 +17108,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -15735,7 +17117,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Mostly Vinyl LA with Kana Hishiya, Louiv & Cena",
@@ -16146,6 +17531,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/the-milk-carton-kids/711448",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/the-milk-carton-kids/711448?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -16155,11 +17545,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Lost Cause Lover Fool - Holiday Tour",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -16184,6 +17574,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/gremlins/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472144/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -16197,7 +17592,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -16229,6 +17624,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/dogtooth-2009/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472141/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -16242,7 +17642,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -16273,6 +17673,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/paris-is-burning/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472217/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -16286,7 +17691,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -16936,7 +18341,8 @@
     "detail": "GMCLA holiday concert at the Saban Theatre, Dec 12-13.",
     "editorial_mentions": [
       "Time Out LA",
-      "LAist"
+      "LAist",
+      "We Like LA"
     ],
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -17474,7 +18880,7 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "DiscoverLA"
+      "Discover LA"
     ],
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
@@ -18245,6 +19651,493 @@
     }
   },
   {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Best of the Store",
+    "date": "2026-12-12",
+    "start": "19:00",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Al Madrigal",
+      "Amir K",
+      "Chris Spencer",
+      "Sarah Tiana",
+      "Argus Hamilton"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/bots-2026-december12th",
+    "detail": "Main Room.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/bots-2026-december12th",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Comedy Confidential with Stephen Furey (Steve Furey & Cronies)",
+    "date": "2026-12-12",
+    "start": "19:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Stephen Furey"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/confidential-2026-december",
+    "detail": "Belly Room.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/confidential-2026-december",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Headliners of the OR Late Night",
+    "date": "2026-12-12",
+    "start": "22:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Moshe Kasher",
+      "Kelly Ryan",
+      "Brent Morin",
+      "Kirk Fox",
+      "Nate Craig"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/8pm-headliners-2026-december12th",
+    "detail": "Original Room; low ticket warning.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/8pm-headliners-2026-december12th",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/930-headliners-2026-december12th",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "The Late Show (Late Night in the Main Room)",
+    "date": "2026-12-12",
+    "start": "22:00",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Chad Kroeger",
+      "Leslie Liao",
+      "Kat Bird",
+      "Jackie Fabulous",
+      "Francisco Ramos"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/late-night-2026-december12th",
+    "detail": "Main Room; listing shows 10:00 PM but the page URL slug says 10:30 PM.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/late-night-2026-december12th",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Ornament-making with Erin and Sam Falls",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "venue": "Parker Gallery",
+    "neighborhood": "West Hollywood",
+    "category": "art",
+    "lineup": [
+      "Erin Falls",
+      "Sam Falls"
+    ],
+    "price": "Free",
+    "detail": "All-ages drop-in (12-4 p.m.) making plant-impression clay ornaments, tied to Sam Falls' exhibition Picture of Health.",
+    "url": "https://parkergallery.com/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://parkergallery.com/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Pickwick Vintage Show",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "venue": "ROW DTLA",
+    "neighborhood": "Arts District",
+    "category": "market",
+    "lineup": [],
+    "price": "$10",
+    "detail": "Outdoor vintage clothing and accessories market with 40+ vendors, 10 a.m.-4 p.m.",
+    "url": "https://www.eventbrite.com/e/pickwick-vintage-show-at-row-dtla-i-december-2026-tickets-2004507361478",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.eventbrite.com/e/pickwick-vintage-show-at-row-dtla-i-december-2026-tickets-2004507361478"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Yuletide Cinemaland: Mickey's Once Upon a Christmas + The Muppet Christmas Carol",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Heritage Square Museum",
+    "neighborhood": null,
+    "category": "film",
+    "lineup": [],
+    "price": "$48.90 adults; $33.01 kids 4-12",
+    "detail": "Holiday double feature with live piano sing-along, a Yuletide Market and Victorian home tours.",
+    "url": "https://streetfoodcinema.com/schedule",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://streetfoodcinema.com/schedule"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Video Repair Fair",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "venue": "Octavia Lab, Los Angeles Central Library",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [
+      "TAPE Los Angeles",
+      "DIY Memory Lab"
+    ],
+    "price": "Free",
+    "detail": "Volunteers inspect and repair home videotapes by limited RSVP appointment, 10 a.m.-1 p.m.",
+    "url": "https://www.instagram.com/p/DgvanAjv8Eu/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/DgvanAjv8Eu/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Downtown Burbank Winter Arts Festival",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "venue": "San Fernando Blvd, Magnolia to Angeleno",
+    "neighborhood": "Burbank",
+    "category": "market",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Jackalope-curated artisan market with 170+ vendors, 11 a.m.-5 p.m. Sat and Sun.",
+    "url": "https://www.jackalopeartfair.com/burbank",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.jackalopeartfair.com/burbank"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "festival",
+        "free"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Danny Boys Pizza x Chef Alan Sanz of Mírate",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Danny Boys Pizza",
+    "neighborhood": null,
+    "category": "food-drink",
+    "lineup": [
+      "Alan Sanz"
+    ],
+    "price": null,
+    "detail": "Limited collaboration pizza drops Sat and is available through Dec 18 or until sold out.",
+    "url": "https://www.instagram.com/p/Dgv_wY0hj_c/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/Dgv_wY0hj_c/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sold-out"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "Unique Markets Holiday Market",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Cooper Design Space",
+    "neighborhood": null,
+    "category": "market",
+    "lineup": [],
+    "price": "Tickets required",
+    "detail": "Final holiday market after nearly 20 years, Dec 12-13.",
+    "url": "https://www.uniquemarkets.com/",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.uniquemarkets.com/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "title": "DRAFTING w/ eBay: Jared Ellner Archive Sale",
+    "date": "2026-12-12",
+    "start": "12:30",
+    "venue": "House on Sunset, 9169 W Sunset Blvd.",
+    "neighborhood": "West Hollywood",
+    "category": "market",
+    "lineup": [
+      "Jared Ellner"
+    ],
+    "price": null,
+    "detail": "One-day sale (12:30-3 p.m.) of designer pieces from stylist Jared Ellner's archive.",
+    "url": "https://www.ebay.com/inf/jaredellnercloset",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.ebay.com/inf/jaredellnercloset"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sunset"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
     "title": "DragonForce: Inhuman Rampage 20th Anniversary",
     "date": "2026-12-13",
     "start": "18:30",
@@ -18711,12 +20604,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -18748,7 +20641,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "changed_fields": [
       "start"
     ],
@@ -19204,7 +21097,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/fayuca-206466",
     "detail": "Live music.",
     "first_seen": "2026-09-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -19936,7 +21829,7 @@
       "near_home": true
     },
     "editorial_mentions": [
-      "Time Out",
+      "Time Out LA",
       "Time Out LA"
     ]
   },
@@ -20126,7 +22019,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -20224,7 +22117,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -20487,7 +22380,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -21041,7 +22934,7 @@
     "url": "https://avalonhollywood.com/event/depeche-mode-convention-los-angeles-2026-december-13/",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "other",
       "genre": [],
@@ -21163,7 +23056,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "day-party",
+        "afterhours",
         "tba-location",
         "free"
       ],
@@ -21537,6 +23430,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/705199",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/705199?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -21546,11 +23444,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -21575,6 +23473,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/cool-runnings/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1486901/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -21588,7 +23491,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -21619,6 +23522,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/first-reformed/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1486902/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -21632,7 +23540,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -21663,6 +23571,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/trainspotting/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472115/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -21676,7 +23589,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -21705,6 +23618,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/lady-snowblood/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1488593/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -21718,7 +23636,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -22395,7 +24313,8 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "LAist"
+      "LAist",
+      "We Like LA"
     ],
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
@@ -22796,6 +24715,128 @@
         "tba-location"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Sunday Potluck Hosted by Bob Wheeler (Free Entry)",
+    "date": "2026-12-13",
+    "start": "18:00",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Bob Wheeler"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": "Free",
+    "url": "https://events.leapevents.com/event/sunday-potluck-2026-december13th",
+    "detail": "Original Room; free entry.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/sunday-potluck-2026-december13th",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Jack Whitehall",
+    "date": "2026-12-13",
+    "start": "19:30",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Jack Whitehall"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://thecomedystore.com/calendar/show/4654/2026-12-13t193000-0800-jack-whitehall",
+    "detail": "Belly Room; sold out.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://thecomedystore.com/calendar/show/4654/2026-12-13t193000-0800-jack-whitehall",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sold-out"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Comedy Store"
+    ],
+    "title": "Sunday Headliners",
+    "date": "2026-12-13",
+    "start": "20:00",
+    "venue": "The Comedy Store",
+    "neighborhood": "West Hollywood",
+    "lineup": [
+      "Jessie \"Jetski\" Johnson",
+      "Jeff Dye",
+      "Francisco Ramos",
+      "Quincy Weekley",
+      "Sandy Danto"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": null,
+    "url": "https://events.leapevents.com/event/headliners-2026-december13th",
+    "detail": "Original Room.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://events.leapevents.com/event/headliners-2026-december13th",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -23214,7 +25255,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -23588,6 +25629,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/711568",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/711568?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -23597,11 +25643,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -23628,6 +25674,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/the-shape-of-water/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1485804/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -23641,7 +25692,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -24418,7 +26469,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -24505,7 +26556,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -24539,7 +26590,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-gerald-clayton-79",
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -24763,6 +26814,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -24942,7 +26994,7 @@
     "detail": "K-pop show",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -25105,6 +27157,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/chris-fleming-and-friends/708504",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/chris-fleming-and-friends/708504?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -25114,11 +27171,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -26142,7 +28199,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -26350,7 +28409,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26430,7 +28489,7 @@
     "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
     "detail": "Havana-born Jimmy Branly is a first-call powerhouse drummer, performing and recording with legends ranging from Chucho Valdez to Lyle Mays.",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26747,7 +28806,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -26910,6 +28969,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/a-swingin-holiday-fruitcake-w-the-mixed-nuts-jazz-ensemble/713223",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/a-swingin-holiday-fruitcake-w-the-mixed-nuts-jazz-ensemble/713223?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -26919,11 +28983,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Benefit for St. Jude Children's Research Hospital; Just Announced",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26950,6 +29014,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/amadeus/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472151/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -26963,7 +29032,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -28823,7 +30892,7 @@
     "url": "https://santamonica.harvelles.com/shows/396373",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28874,7 +30943,7 @@
     "price": "$16.80-$39.20",
     "detail": "Please join us in celebrating the release of Shai Golan’s new album, Homecoming. Featuring new original music and an exciting new quartet!",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -29488,7 +31557,7 @@
     "detail": "At The Bardot (Avalon's upstairs room).",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -29615,6 +31684,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/watkins-family-hour-holiday-show/702451",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/watkins-family-hour-holiday-show/702451?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -29624,11 +31698,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -29653,6 +31727,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/o-v-a-night-vol-vi/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1488724/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -29661,12 +31740,12 @@
       "Brain Dead Studios"
     ],
     "organizers": null,
-    "detail": "120 min., HD Digital",
+    "detail": "Brain Dead Studios presents O.V.A. Night, a surprise screening of obscure anime rarely seen on the big screen.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -29959,7 +32038,7 @@
     "url": "https://tixr.com/e/217417",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -30932,7 +33011,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 18)",
     "date": "2026-12-18",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -31390,7 +33469,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -32235,7 +34316,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -32726,7 +34809,7 @@
       "Framework"
     ],
     "organizers": "Framework",
-    "detail": "Framework & Goldenvoice present",
+    "detail": "Framework & Goldenvoice present.",
     "image": "https://images.discovery-prod.axs.com/2026/11/nimino-tickets_12-18-26_18_6afb7a9622a0d.jpg",
     "price": null,
     "ra_pick": false,
@@ -33060,7 +35143,7 @@
       "sam-first"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33719,6 +35802,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -34181,7 +36265,7 @@
     "detail": "Last-Minute Christmas Gift Market, 4 PM - 10 PM (page title says Saturday, date line says Fri, December 18).",
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -34574,6 +36658,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706013",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706013?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -34583,11 +36672,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45.00",
+    "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -34617,6 +36706,16 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/dune-part-two/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1488516/",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1488526/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -34630,7 +36729,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -35774,7 +37873,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199582745%2F1372684577053%2F1%2Foriginal.20261210-215656?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c858ea56a5ea19978a4c9fca1b41f9bc",
     "url": "https://www.eventbrite.com/e/w3n-fridays-doomsday-1218-tickets-2006450239679",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -36389,7 +38497,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -36436,7 +38544,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 19)",
     "date": "2026-12-19",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -37853,7 +39961,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -39116,7 +41226,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39203,7 +41313,7 @@
     "url": "https://santamonica.harvelles.com/events/147829",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39946,7 +42056,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -40096,6 +42206,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -40168,7 +42279,7 @@
     "detail": "Last-Minute Christmas Gift Market, 11 AM - 5 PM.",
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -40334,6 +42445,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706014",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706014?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -40343,11 +42459,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45.00",
+    "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -40372,6 +42488,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/the-muppet-christmas-carol/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472070/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -40385,7 +42506,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -40416,6 +42537,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/home-alone/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472239/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -40429,7 +42555,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -40460,6 +42586,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/the-tingler/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472010/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -40473,7 +42604,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -40504,6 +42635,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/scott-pilgrim-vs-the-world/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472238/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -40517,7 +42653,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -42154,26 +44290,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
-  },
-  {
     "title": "The Hot Sardines",
     "date": "2026-12-20",
     "start": "14:00",
@@ -43115,7 +45231,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -43768,6 +45884,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706015",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706015?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -43777,11 +45898,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$45.00",
+    "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -43806,6 +45927,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/grave-of-the-fireflies/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472163/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -43819,7 +45945,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -43850,6 +45976,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/carol/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472167/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -43863,7 +45994,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -43892,6 +46023,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/eyes-wide-shut/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472168/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -43905,7 +46041,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -45050,7 +47186,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -45153,7 +47289,7 @@
   },
   {
     "source": "webfetch",
-    "title": "Alec Schulman Quartet with Katisse Buckingham, Jermaine Paul & Myles Martin",
+    "title": "Alec Schulman Quartet with Katisse Buckingham, Sezin Ahmet Türkmenoğlu & Clarence Penn",
     "date": "2026-12-23",
     "start": "19:30",
     "venue": "Sam First",
@@ -45162,14 +47298,14 @@
     "lineup": [
       "Alec Schulman",
       "Katisse Buckingham",
-      "Jermaine Paul",
-      "Myles Martin"
+      "Sezin Ahmet Türkmenoğlu",
+      "Clarence Penn"
     ],
     "price_min": null,
     "detail": "Los Angeles pianist, composer, and singer songwriter Alec Schulman brings a distinctive voice to jazz, blending lyrical improvisation with deeply personal storytelling.",
     "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -45188,6 +47324,11 @@
       {
         "source": "webfetch",
         "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-sezin-ahmet-turkmenoglu-clarence-penn",
         "label": "tickets"
       }
     ],
@@ -45430,6 +47571,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/elf/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472199/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -45443,7 +47589,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -45756,7 +47902,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/mayer-hawthorne-dj-set--217017",
     "detail": null,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "club",
       "genre": [
@@ -45769,7 +47915,22 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/mayer-hawthorne-dj-set--217017",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -46456,6 +48617,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -46476,7 +48638,7 @@
     "category": "electronic",
     "genre": "techno, hard techno, big room techno",
     "lineup": [
-      "SLANDER"
+      "Before Dawn"
     ],
     "links": [
       {
@@ -46993,7 +49155,7 @@
     "detail": "Grateful Dead / Jerry Garcia Band themed brunch",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -47068,7 +49230,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -47077,7 +49239,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "HEMMENS BAND",
@@ -47113,7 +49278,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47367,7 +49532,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47568,6 +49733,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/zodiac/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472260/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -47581,7 +49751,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -47832,7 +50002,7 @@
     "detail": "Allman Brothers revival.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -47883,7 +50053,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47970,6 +50140,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -48134,7 +50305,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-devin-daniels-23",
     "detail": "Devin Daniels, one of the most unique and exciting voices from LA’s thriving creative music scene, leads tonight's \"Happenings\". House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -48178,6 +50349,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/phantom-thread-2/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472261/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -48191,7 +50367,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -48799,7 +50975,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -48958,7 +51134,7 @@
     "url": "https://www.samfirstbar.com/events/joshua-wellington-wong-free-play-album-release-with-devin-daniels-matt-stubbs-jermaine-paul-angelo-velasquez",
     "detail": "Debut album release for LA pianist/composer Joshua Wellington Wong (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -49161,6 +51337,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/fight-club/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472263/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -49174,7 +51355,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -49307,6 +51488,46 @@
         "tba-location"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
+    "title": "Live Jazz LA Presents \"Wait & See\" Encore",
+    "date": "2026-12-30",
+    "start": "20:00",
+    "venue": "The Venice West",
+    "neighborhood": "Venice",
+    "lineup": [],
+    "category": "live_music",
+    "genre": null,
+    "price": null,
+    "url": "https://www.tixr.com/groups/thevenicewest/events/live-jazz-la-presents-wait-see-encore-217823",
+    "detail": null,
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/live-jazz-la-presents-wait-see-encore-217823",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
       "near_home": false
     }
   },
@@ -50579,7 +52800,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -51324,7 +53547,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51949,6 +54172,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -52992,7 +55216,7 @@
     "url": "https://tixr.com/e/217418",
     "detail": "No Doubt tribute, New Year's Eve",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -53476,26 +55700,6 @@
       "region": null,
       "near_home": false
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -54106,7 +56310,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -54191,7 +56397,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -54284,7 +56492,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -54557,7 +56767,7 @@
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "price": null,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -55042,7 +57252,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-198443",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -55875,7 +58085,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -56141,7 +58353,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -56150,7 +58362,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "A Tribute to David Berman",
@@ -57608,7 +59823,7 @@
     "url": "https://santamonica.harvelles.com/events/147831",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58196,7 +60411,7 @@
     "url": "https://santamonica.harvelles.com/events/147845",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58237,7 +60452,7 @@
   },
   {
     "source": "webfetch",
-    "title": "Jenny Scheinman's All Species Parade Album Release Concert - 2nd set Live Radio Broadcast on KJAZZ 88.1 FM!",
+    "title": "Jenny Scheinman's All Species Parade Album Release Concert - 2nd set, Live Radio Broadcast on KJAZZ 88.1 FM!",
     "date": "2027-01-06",
     "start": "19:30",
     "venue": "Sam First",
@@ -58251,7 +60466,7 @@
     "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
     "detail": "Named Violinist of the Year in the 2025 DownBeat Critics Poll, she has released twelve albums of original music. Her latest project, One Hundred Years Today, explores her family's history through moving compositions inspired by love, resilience, and the power of music across generations.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58411,6 +60626,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712571",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712571?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -58420,11 +60640,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -58453,7 +60673,7 @@
     "url": "https://tixr.com/e/217740",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -58904,7 +61124,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58952,7 +61172,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -59115,7 +61335,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -59261,7 +61481,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -59292,6 +61512,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/mo-welch-jokes-and-drawings/709657",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/mo-welch-jokes-and-drawings/709657?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -59301,11 +61526,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Special Guest (unnamed)",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -60303,7 +62528,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
     "detail": "Late show (10:30pm).",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -60726,6 +62951,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -60870,7 +63096,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -60879,7 +63105,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Gary Gulman's 7th Hour",
@@ -60897,6 +63126,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708057",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708486?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -60906,11 +63140,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
-    "price": "$50.00",
+    "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -61060,7 +63294,7 @@
       "Sam First"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "other",
       "genre": [],
@@ -61073,7 +63307,7 @@
       "near_home": false
     },
     "organizers": null,
-    "genre": null,
+    "genre": "jazz",
     "ra_pick": false,
     "afterhours": false
   },
@@ -61573,7 +63807,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -61649,7 +63883,7 @@
     "url": "https://santamonica.harvelles.com/events/147832",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -61770,6 +64004,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708486",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708486?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -61779,11 +64018,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 6:30 PM, show 7:00 PM",
-    "price": "$50.00",
+    "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -63226,6 +65465,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -63300,7 +65540,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -63697,7 +65937,7 @@
       "Katisse Buckingham",
       "Larry Koonse",
       "Edwin Livingston",
-      "M. Bucater"
+      "M.Bucater"
     ],
     "links": [
       {
@@ -63710,10 +65950,10 @@
       "webfetch",
       "Sam First"
     ],
-    "detail": "Performs Brazilian repertoire from the group's latest album.",
+    "detail": "The group performs Brazilian repertoire from their latest album.",
     "price": null,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -63964,7 +66204,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -63973,7 +66213,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Days in Between & Speakeasy",
@@ -64029,6 +66272,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/dinosaur-improv-w-paul-scheer/711526",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/dinosaur-improv-w-paul-scheer/711526?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -64038,11 +66286,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -65084,7 +67332,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66009,6 +68257,51 @@
     }
   },
   {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Sam First"
+    ],
+    "title": "Carol Robbins Quartet with Larry Koonse, Darek Oles & Christian Euman",
+    "date": "2027-01-15",
+    "start": "19:30",
+    "venue": "Sam First",
+    "neighborhood": "Westchester",
+    "lineup": [
+      "Carol Robbins",
+      "Larry Koonse",
+      "Darek Oles",
+      "Christian Euman"
+    ],
+    "category": "live_music",
+    "genre": "jazz",
+    "price": null,
+    "url": "https://www.samfirstbar.com/events/carol-robbins-quartet-with-larry-koonse-darek-oles-christian-euman",
+    "detail": "Carol Robbins presents her original compositions.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/carol-robbins-quartet-with-larry-koonse-darek-oles-christian-euman",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
     "date": "2026-12-27",
     "start": "16:00",
@@ -66386,7 +68679,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66420,7 +68713,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/zeppelin-in-jazz-presented-by-whole-lotta-swing-214256",
     "detail": null,
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66951,7 +69244,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -66995,6 +69288,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/the-grand-budapest-hotel/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472245/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -67008,7 +69306,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -67039,6 +69337,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/the-social-network/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472246/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -67052,7 +69355,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -67083,6 +69386,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/chungking-express/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472250/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -67096,7 +69404,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -67346,7 +69654,7 @@
     "url": "https://santamonica.harvelles.com/events/147842",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -67808,7 +70116,7 @@
     "url": "https://santamonica.harvelles.com/events/147846",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -67952,7 +70260,7 @@
     "detail": "NYC-based bassist blending Scandinavian influences with contemporary New York sounds.",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -68027,6 +70335,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/linda-perry-rescheduled-from-121-to-113/708947",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -68036,11 +70349,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Rescheduled from 12/1 to 1/13",
-    "price": "$50.00",
+    "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -68552,7 +70865,7 @@
     "detail": "Listing 9:30pm; description says showtime 10pm sharp; VIP seats reserved, GA first come",
     "price": "$30/$40/$45/$50 advance",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69058,7 +71371,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69269,7 +71582,7 @@
     "url": "https://santamonica.harvelles.com/events/147833",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69834,7 +72147,7 @@
     "url": "https://santamonica.harvelles.com/events/147847",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69969,6 +72282,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/712906",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/712906?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -69978,11 +72296,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -70678,7 +72996,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -70892,6 +73210,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/silly-gilly-an-improvised-seance/712907",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/silly-gilly-an-improvised-seance/712907?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -70901,11 +73224,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -71304,7 +73627,7 @@
     "category": "music",
     "genre": "big room techno, tech house",
     "lineup": [
-      "Layton Giordani Presents MADMINDS"
+      "Layton Giordani"
     ],
     "links": [
       {
@@ -71520,8 +73843,8 @@
     "category": "music",
     "genre": "tech house",
     "lineup": [
-      "Riordan Presents \"Remapped\"",
-      "IDEMI & Boss Priester"
+      "Riordan",
+      "IDEMI"
     ],
     "links": [
       {
@@ -71542,7 +73865,7 @@
       "19hz"
     ],
     "organizers": "Goldenvoice & Framework",
-    "detail": "Goldenvoice & Framework present",
+    "detail": "Goldenvoice & Framework present, at Shrine Expo Hall, 700 West 32nd Street.",
     "image": "https://images.discovery-prod.axs.com/2026/10/riordan-presents-remapped-tickets_01-22-27_86_6acffa93d1465.jpg",
     "price": "$54",
     "ra_pick": false,
@@ -72606,6 +74929,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711504",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711504?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -72615,11 +74943,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -74319,7 +76647,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74400,7 +76728,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74709,7 +77037,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -74718,7 +77046,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "How Did This Get Made? Live!",
@@ -74736,6 +77067,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711505",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711505?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -74745,11 +77081,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -74980,26 +77316,6 @@
     "genre": null,
     "ra_pick": false,
     "afterhours": false
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -75273,7 +77589,7 @@
     "url": "https://santamonica.harvelles.com/events/147834",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -75530,6 +77846,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711506",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/how-did-this-get-made-live/711506?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -75539,11 +77860,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -75770,7 +78091,7 @@
     "url": "https://santamonica.harvelles.com/events/147840",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -75825,6 +78146,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706346",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706346?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -75834,11 +78160,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -76251,7 +78577,7 @@
     "url": "https://santamonica.harvelles.com/events/147848",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -76386,6 +78712,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/zoltan-and-friends/706508",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/zoltan-and-friends/706508?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -76395,11 +78726,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -76501,7 +78832,7 @@
     }
   },
   {
-    "title": "Satsang",
+    "title": "Satsang w/ Brian Ernst",
     "date": "2027-01-28",
     "start": "20:00",
     "venue": "The Venice West",
@@ -76509,12 +78840,18 @@
     "category": "Music",
     "genre": "Live Music",
     "lineup": [
-      "Satsang"
+      "Satsang",
+      "Brian Ernst"
     ],
     "links": [
       {
         "source": "webfetch",
         "url": "https://www.tixr.com/groups/thevenicewest/events/satsang-201401",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/satsang-w-brian-ernst-201401",
         "label": "tickets"
       }
     ],
@@ -76529,7 +78866,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -77192,7 +79529,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -77227,6 +79564,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/711569",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/711569?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -77236,11 +79578,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -77836,7 +80178,7 @@
       "Framework"
     ],
     "organizers": "Framework",
-    "detail": "Goldenvoice & Framework present",
+    "detail": "Goldenvoice & Framework present, at Shrine Expo Hall, 700 West 32nd Street.",
     "image": "https://images.discovery-prod.axs.com/2026/09/ayybo-tickets_01-29-27_86_6abafc7150afc.jpg",
     "price": null,
     "ra_pick": false,
@@ -78663,6 +81005,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/kate-berlant-and-friends/712908",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/kate-berlant-and-friends/712908?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -78672,11 +81019,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -79998,7 +82345,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -80735,7 +83084,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "market",
       "genre": [],
@@ -80744,7 +83093,10 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "squarespace",
@@ -80802,6 +83154,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/megan-mullally-and-her-band-nancy-and-beth/707599",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/megan-mullally-and-her-band-nancy-and-beth/707599?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -80811,11 +83168,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Special Guest Nick Offerman",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -81052,7 +83409,7 @@
     "url": "https://santamonica.harvelles.com/events/147838",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -81107,6 +83464,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/chris-fleming-and-friends/711567",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/chris-fleming-and-friends/711567?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -81116,11 +83478,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -81556,7 +83918,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -81591,7 +83953,7 @@
     "url": "https://santamonica.harvelles.com/events/147835",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -81646,7 +84008,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-femmes-presents-pink-pony-brunch-216717",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -81825,6 +84187,44 @@
     "genre": null,
     "ra_pick": false,
     "afterhours": false
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "title": "Tig Has Friends (Moved from 12/11)",
+    "date": "2027-01-31",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "Beverly Grove",
+    "lineup": [
+      "Tig Notaro"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": "$40",
+    "url": "https://wl.seetickets.us/event/tig-has-friends-moved-from-1211/696628?afflky=LargoAtTheCoronet",
+    "detail": "Moved from 12/11.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/tig-has-friends-moved-from-1211/696628?afflky=LargoAtTheCoronet",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "Madds Buckley",
@@ -82509,7 +84909,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -82633,6 +85033,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -82715,7 +85116,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -82854,7 +85255,7 @@
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "price": "$22.40-$33.60",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -82918,7 +85319,7 @@
     }
   },
   {
-    "title": "\"For the love of Glen\"",
+    "title": "\"For the love of Glen\" with Very Special Guests",
     "date": "2026-12-22",
     "start": "20:00",
     "venue": "Largo at the Coronet",
@@ -82931,6 +85332,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/for-the-love-of-glen/713502",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/for-the-love-of-glen/713502?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -82940,11 +85346,11 @@
     ],
     "organizers": null,
     "detail": "Doors 7:00 PM; Tribute to Glen Hansard benefiting the Simon community, with Very Special Guests; Just Announced",
-    "price": "$50.00",
+    "price": "$50",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -82971,6 +85377,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/tangerine/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472198/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -82984,7 +85395,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -83948,6 +86359,44 @@
       "vibe": [
         "tribute"
       ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "title": "Edi Patterson: PLAYGIRL",
+    "date": "2027-02-03",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "Beverly Grove",
+    "lineup": [
+      "Edi Patterson"
+    ],
+    "category": "comedy",
+    "genre": null,
+    "price": "$40",
+    "url": "https://wl.seetickets.us/event/edi-patterson-playgirl/714608?afflky=LargoAtTheCoronet",
+    "detail": null,
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/edi-patterson-playgirl/714608?afflky=LargoAtTheCoronet",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
       "region": "hollywood",
       "near_home": false
     }
@@ -85683,7 +88132,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-26",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -85750,7 +88199,8 @@
     "category": "electronic",
     "genre": "house",
     "lineup": [
-      "WhoMadeWho"
+      "WhoMadeWho",
+      "Kaz James"
     ],
     "links": [
       {
@@ -86224,7 +88674,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -86613,6 +89063,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/gus-heagerty-live/712909",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/gus-heagerty-live/712909?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -86622,11 +89077,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -87168,6 +89623,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -87641,7 +90097,7 @@
     "url": "https://santamonica.harvelles.com/events/147841",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -88595,6 +91051,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -88655,6 +91112,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -88876,7 +91334,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -89407,7 +91865,7 @@
     "url": "https://santamonica.harvelles.com/events/147843",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -89497,6 +91955,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/janeane-garofalo/705686",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/janeane-garofalo/705686?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -89506,11 +91969,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -89911,7 +92374,7 @@
     "url": "https://santamonica.harvelles.com/events/147844",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -90091,6 +92554,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/adam-pally-and-friends/711570",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/adam-pally-and-friends/711570?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -90100,11 +92568,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -90695,6 +93163,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/watkins-family-hour/713126",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/watkins-family-hour/713126?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -90704,11 +93177,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -91122,7 +93595,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -91709,6 +94182,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/martha-wainwright/712700",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/martha-wainwright/712700?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -91718,11 +94196,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -91926,6 +94404,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/an-evening-with-jackie-evans-and-marie-dresselhuis/710713",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/an-evening-with-jackie-evans-and-marie-dresselhuis/710713?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -91935,11 +94418,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -92532,6 +95015,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/simon-amstell-i-love-it-here/709266",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/simon-amstell-i-love-it-here/709266?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -92541,11 +95029,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -93394,7 +95882,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -93438,7 +95926,7 @@
     "detail": "Doors tribute.",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -95109,7 +97597,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -95574,6 +98062,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/712910",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/the-improvised-shakespeare-company/712910?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -95583,11 +98076,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -95879,7 +98372,7 @@
       "Avalon Hollywood"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "club",
       "genre": [
@@ -96647,7 +99140,7 @@
       "Aaron Chen"
     ],
     "category": "comedy",
-    "price": "$40.00",
+    "price": "$40",
     "image": null,
     "url": "https://wl.seetickets.us/event/aaron-chen/713624",
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
@@ -96656,6 +99149,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/aaron-chen/713624",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/aaron-chen/713624?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -96663,7 +99161,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -97337,13 +99835,18 @@
     "lineup": [
       "Colin Hay"
     ],
-    "price": "$55.00",
+    "price": "$55",
     "detail": "Doors 7:00 PM; Just Announced",
     "url": "https://wl.seetickets.us/event/colin-hay/713848",
     "links": [
       {
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/colin-hay/713848",
+        "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/colin-hay/713848?afflky=LargoAtTheCoronet",
         "label": "tickets"
       }
     ],
@@ -97352,7 +99855,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -97814,6 +100317,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/des-bishop-grey-area-tour/710934",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/des-bishop-grey-area-tour/710934?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -97823,11 +100331,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -97971,7 +100479,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -99135,7 +101643,7 @@
     "price": null,
     "detail": null,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -99234,7 +101742,7 @@
     "detail": "Flyer text reads \"Mutate: Fatima Hajji\".",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -99266,6 +101774,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/marc-maron-stand-up-show/712911",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/marc-maron-stand-up-show/712911?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -99275,11 +101788,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -99995,7 +102508,7 @@
       "Framework"
     ],
     "organizers": "Framework, Long Feng",
-    "detail": "Framework & Long Feng present",
+    "detail": "Framework & Long Feng present.",
     "price": "$74+",
     "ra_pick": false,
     "afterhours": true,
@@ -100424,7 +102937,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -101340,6 +103853,44 @@
     }
   },
   {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
+    "title": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
+    "date": "2027-02-20",
+    "start": "23:00",
+    "venue": "The Venice West",
+    "neighborhood": "Venice",
+    "lineup": [],
+    "category": "live_music",
+    "genre": null,
+    "price": null,
+    "url": "https://www.tixr.com/groups/thevenicewest/events/heated-dance-party-the-ultimate-rivalry-night-215169",
+    "detail": null,
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/heated-dance-party-the-ultimate-rivalry-night-215169",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
     "title": "EDC Mexico",
     "date": "2027-02-21",
     "start": "12:00",
@@ -101786,7 +104337,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -101870,6 +104421,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/steve-nieves-birthday-celebration-about-love/712702",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/steve-nieves-birthday-celebration-about-love/712702?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -101879,11 +104435,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -103739,7 +106295,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -103867,7 +106423,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -103992,6 +106550,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/kate-berlant-and-friends/712914",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/kate-berlant-and-friends/712914?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -104001,11 +106564,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -104722,7 +107285,7 @@
     "url": "https://santamonica.harvelles.com/events/147836",
     "detail": null,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -104736,7 +107299,22 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://santamonica.harvelles.com/events/147836",
+        "label": "tickets"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Harvelle's"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Sylvan Esso",
@@ -105856,7 +108434,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -106069,7 +108647,7 @@
     "detail": "DOWN HERE WITH THE PEOPLE: 2027 Solo Tour",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -106206,6 +108784,48 @@
         "tba-location"
       ],
       "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Framework"
+    ],
+    "title": "Jamie Jones",
+    "date": "2027-02-27",
+    "start": null,
+    "venue": "Reframe Studios",
+    "neighborhood": "Atwater Village",
+    "lineup": [
+      "Jamie Jones",
+      "Gaskin",
+      "Lightleak"
+    ],
+    "category": "electronic",
+    "genre": null,
+    "price": null,
+    "url": "https://www.itsframework.com/p/jamiejones227-reframe",
+    "detail": "Pre-sale sign-up; tickets not yet on sale.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.itsframework.com/p/jamiejones227-reframe",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "eastside",
       "near_home": true
     }
   },
@@ -107014,6 +109634,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/lucas-zelnick/712904",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/lucas-zelnick/712904?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -107023,11 +109648,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -107976,6 +110601,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/des-bishop-grey-area-tour/708955",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/des-bishop-grey-area-tour/708955?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -107985,11 +110615,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -108376,7 +111006,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -109525,7 +112155,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -112879,6 +115509,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/watkins-family-hour/713127",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/watkins-family-hour/713127?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -112888,11 +115523,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -114413,6 +117048,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/nish-kumar-angry-humour-from-a-really-nice-guy/712783",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/nish-kumar-angry-humour-from-a-really-nice-guy/712783?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -114422,11 +117062,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 7:30 PM",
-    "price": "$45.00",
+    "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -116256,7 +118896,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -116422,7 +119064,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -116533,6 +119177,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/maria-bamford-and-friends/706317",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/maria-bamford-and-friends/706317?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -116542,11 +119191,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -116699,6 +119348,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706347",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706347?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -116708,11 +119362,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -118995,7 +121649,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -120132,7 +122786,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -126617,7 +129271,7 @@
       "The Venice West"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -126984,7 +129638,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198875755%2F1280158214793%2F1%2Foriginal.20261129-212354?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=849a4506797200ea4cd007dd97753d1d",
     "url": "https://www.eventbrite.com/e/steam-washington-dc-towel-party-at-district-eagle-tickets-2005601509103",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "source": "eventbrite",
@@ -127004,7 +129667,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194473860%2F513073179431%2F1%2Foriginal.20260927-211532?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.42&fp-y=0.339&s=7bd284a102be1c391045938c9b7e4db0",
     "url": "https://www.eventbrite.com/e/kali-malone-burning-song-tickets-2002396532933",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "Buena Vista Social Club (Touring)",
@@ -127514,7 +130186,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -127543,6 +130215,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712572",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712572?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -127552,11 +130229,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -133679,7 +136356,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -133791,6 +136468,11 @@
         "source": "webfetch",
         "url": "https://studios.wearebraindead.com/movies/my-neighbor-totoro/",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/purchase/1472178/",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -133804,7 +136486,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "film",
       "genre": [
@@ -133832,7 +136514,7 @@
       "Sarah Silverman"
     ],
     "category": "comedy",
-    "price": "$50.00",
+    "price": "$40",
     "image": null,
     "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
@@ -133841,6 +136523,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -133848,7 +136535,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -138524,6 +141211,11 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706348",
         "label": "tickets"
+      },
+      {
+        "source": "webfetch",
+        "url": "https://wl.seetickets.us/event/patton-oswalt-and-friends/706348?afflky=LargoAtTheCoronet",
+        "label": "tickets"
       }
     ],
     "sources": [
@@ -138533,11 +141225,11 @@
     ],
     "organizers": null,
     "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
-    "price": "$40.00",
+    "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -139989,7 +142681,7 @@
     "url": "https://santamonica.harvelles.com/events/147839",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -140861,7 +143553,7 @@
     "url": "https://santamonica.harvelles.com/events/147837",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -140943,6 +143635,48 @@
     "genre": null,
     "ra_pick": false,
     "afterhours": false
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Brain Dead Studios"
+    ],
+    "title": "Will Duncan Strikes Out Special Screening",
+    "date": "2027-01-04",
+    "start": "19:00",
+    "venue": "Brain Dead Studios",
+    "neighborhood": "Fairfax",
+    "lineup": [
+      "Will Duncan"
+    ],
+    "category": "film",
+    "genre": "comedy",
+    "price": null,
+    "url": "https://studios.wearebraindead.com/special_events/will-duncan-strikes-out-special-screening/",
+    "detail": "A debut comedy special filmed on live bowling lanes.",
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://studios.wearebraindead.com/special_events/will-duncan-strikes-out-special-screening/",
+        "label": "tickets"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "The Great Gatsby (Touring)",
