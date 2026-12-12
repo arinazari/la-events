@@ -5742,7 +5742,8 @@
     "detail": "Festive market at the WeHo Winter Ice Rink, Sat 4-9pm (market Dec 11-13; rink runs to Jan 3, 2027).",
     "editorial_mentions": [
       "Time Out LA",
-      "We Like LA"
+      "We Like LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -8834,7 +8835,8 @@
     "editorial_mentions": [
       "Time Out LA",
       "LAist",
-      "We Like LA"
+      "We Like LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -8920,7 +8922,8 @@
     "url": "https://www.lacardshow.com/",
     "detail": "Card show with 750+ vendors at SoFi Stadium, Dec 12-13.",
     "editorial_mentions": [
-      "Discover LA"
+      "Discover LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -9484,7 +9487,8 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ],
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
@@ -10392,7 +10396,8 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "We Like LA"
+      "We Like LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
@@ -10430,7 +10435,9 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "We Like LA"
+      "We Like LA",
+      "Time Out LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
@@ -10832,6 +10839,380 @@
       "region": null,
       "near_home": false
     }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Día de la Virgen de Guadalupe Celebration",
+    "date": "2026-12-12",
+    "start": "08:00",
+    "venue": "Plaza México",
+    "neighborhood": "Lynwood",
+    "category": "community",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Second day (Sat 8am-1pm) of a two-day celebration (Dec 11-12) with a reenactment, mariachi-led Mass, live music, procession, pan dulce and coffee; 3100 E. Imperial Hwy.",
+    "editorial_mentions": [
+      "LAist",
+      "We Like LA",
+      "UncoverLA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.plazamexico.com/events-1/celebration-of-dia-de-la-virgen-de-guadalupe-2026-12-11-17-00"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Jeopardy! Live Fan Experience",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "venue": "Union Station Waiting Room",
+    "neighborhood": "Downtown LA",
+    "category": "community",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Free fan experience in the Union Station Waiting Room, 10am-1pm (Dec 11-12).",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://unionstationla.com/happenings/jeopardy-live-fan-experience-at-los-angeles-union-station/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Ghosts of Christmas Past at The Queen Mary's Dark Harbor",
+    "date": "2026-12-12",
+    "start": "19:00",
+    "venue": "The Queen Mary",
+    "neighborhood": "Long Beach",
+    "category": "community",
+    "lineup": [],
+    "price": null,
+    "detail": "Two-night (Dec 11-12) haunted holiday attraction: three reimagined mazes, ghostly encounters, speakeasies and a dance party; 1126 Queens Highway.",
+    "editorial_mentions": [
+      "UncoverLA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://darkharborhalloween.com/christmas/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Mindy Seu: A Recital of Citations",
+    "date": "2026-12-12",
+    "start": "20:00",
+    "venue": "REDCAT",
+    "neighborhood": "Downtown LA",
+    "category": "theater",
+    "lineup": [
+      "Mindy Seu"
+    ],
+    "price": null,
+    "detail": "Artist Mindy Seu's two-part performance (Dec 11-12): an augmented-reality reading plus a participatory lecture on online activism and net art.",
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.redcat.org/events/recital-citations"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Melie Bianco Warehouse Sale",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "venue": "1900 New York Dr.",
+    "neighborhood": "Altadena",
+    "category": "market",
+    "lineup": [],
+    "price": null,
+    "detail": "One-day sale of discounted vegan leather handbags priced $5-$50, 10am-1pm.",
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.eventbrite.com/e/melie-bianco-warehouse-sale-tickets-2006225272797"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Cider x Harry Potter: In-Store Experience",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Cider at Original Farmers Market",
+    "neighborhood": "Fairfax",
+    "category": "community",
+    "lineup": [],
+    "price": null,
+    "detail": "Hogwarts-themed shop pop-up with a photobooth, interactive challenges and a limited-edition collection; runs through Tue Dec 22 at 6333 W. 3rd St.",
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.instagram.com/p/DggJuDEkseI/?img_index=1"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "The Troubies: Elfton",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Colony Theatre",
+    "neighborhood": "Burbank",
+    "category": "theater",
+    "lineup": [
+      "The Troubies"
+    ],
+    "price": "$65.99",
+    "detail": "Troubadour Theater Company's holiday parody musical; run continues through Sun Dec 20 (check schedule for performance dates/times); 555 Third St.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.colonytheatre.org/elfton"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Wife and the Somm Supper Series",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Wife and the Somm",
+    "neighborhood": "",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$55",
+    "detail": "$55 three-course 'Supper Series' menu, running Dec 9-13.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.wifeandthesomm.com/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Krampus' Cove Cocktail Experience",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Night on Earth",
+    "neighborhood": "Los Angeles",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$30",
+    "detail": "21+ holiday cocktail pop-up, 1.5-hour sessions, tickets from $30; runs Nov 28-Dec 27 (sister location at Midnight Oil, Long Beach).",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.eventbrite.com/e/krampus-cove-cocktail-experience-los-angeles-tickets-2003949949243"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Sippin' Santa at The CanTiki",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "The CanTiki",
+    "neighborhood": "North Hollywood",
+    "category": "food-drink",
+    "lineup": [],
+    "price": null,
+    "detail": "Sippin' Santa holiday tiki bar pop-up, running through Dec 30.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.thecantiki.com/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Miracle at The Ordinarie",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "The Ordinarie",
+    "neighborhood": "Long Beach",
+    "category": "food-drink",
+    "lineup": [],
+    "price": null,
+    "detail": "Miracle Christmas cocktail bar pop-up, open through Jan 3, 2027.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.theordinarie.com/miracle-1"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Santa Monica Pier Swiss Winter Village",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Santa Monica Pier",
+    "neighborhood": "Santa Monica",
+    "category": "market",
+    "lineup": [],
+    "price": null,
+    "detail": "European-style winter market with about 30 food chalets and an ice rink; runs until Jan 3, 2027.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://feverup.com/m/713749"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Hospital of Emotions: After Dark",
+    "date": "2026-12-12",
+    "start": null,
+    "venue": "Former St. Vincent Medical Center",
+    "neighborhood": "Westlake",
+    "category": "community",
+    "lineup": [],
+    "price": null,
+    "detail": "Late-night edition of the art pop-up staged in former patient rooms (Time Out 5 stars); runs until Jan 2, 2027.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://tickets.hospitalofemotions.com/events/hospitalofemotions/2129019"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "venue": "The Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "category": "community",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$5",
+    "detail": "Performance-art installation turning a warehouse into a chocolate factory; Wed-Sat 2-7pm through Dec 26, $5 suggested donation (chocolate sculptures $200 each).",
+    "editorial_mentions": [
+      "Time Out LA",
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   {
     "title": "DragonForce: Inhuman Rampage 20th Anniversary",
@@ -12526,7 +12907,8 @@
     },
     "editorial_mentions": [
       "Time Out LA",
-      "Time Out LA"
+      "Time Out LA",
+      "We Like LA"
     ]
   },
   {
@@ -13265,7 +13647,8 @@
     "detail": "Festive market at the WeHo Winter Ice Rink, Sun noon-5pm (market Dec 11-13; rink runs to Jan 3, 2027).",
     "editorial_mentions": [
       "Time Out LA",
-      "We Like LA"
+      "We Like LA",
+      "UncoverLA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -15122,7 +15505,8 @@
       "editorial"
     ],
     "editorial_mentions": [
-      "DiscoverLA"
+      "DiscoverLA",
+      "Discover LA"
     ],
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
@@ -15553,6 +15937,58 @@
     "detail": "We're excited to partner with Virgil Art House & Safe Parking LA for the SoundflowLA Holiday Market in Silver Lake!",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199349094%2F711518728033%2F1%2Foriginal.20261207-175246?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.134&fp-y=0.487&s=003a4fc492d9a06bddf80ee092121c38",
     "url": "https://www.eventbrite.com/e/soundflow-la-holiday-market-charity-event-tickets-2005818470039",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Santa After Dark: Singing Santa",
+    "date": "2026-12-13",
+    "start": "17:00",
+    "venue": "The Georgian",
+    "neighborhood": "Santa Monica",
+    "category": "food-drink",
+    "lineup": [],
+    "price": null,
+    "detail": "Adults-only holiday evening with live music, seasonal favorites and festive cocktails, 5-9pm; 1415 Ocean Ave.",
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.thegeorgian.com/events/singing-santas/"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Amiga Amore Sunday Supper",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "Amiga Amore",
+    "neighborhood": "Highland Park",
+    "category": "food-drink",
+    "lineup": [],
+    "price": "$50",
+    "detail": "Four-course Sunday Supper, $50 per person.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.amigaamorela.com/"
+      }
+    ],
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12"
   },
@@ -20279,6 +20715,32 @@
       "region": "dtla",
       "near_home": true
     }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Zero Hour Comedy",
+    "date": "2026-12-16",
+    "start": null,
+    "venue": "Zero Lounge",
+    "neighborhood": "Hollywood",
+    "category": "comedy",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Free weekly Wednesday stand-up with rotating hosts, coinciding with the 7-10pm happy hour; runs Wednesdays until Dec 30.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.eventbrite.com/e/zero-hour-comedy-tickets-1999124123067"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   {
     "title": "Drag Show: “THIRSTY THURSDAYS” @ Hamburger Mary's Long Beach",
@@ -35672,6 +36134,32 @@
     "last_seen": "2026-12-12"
   },
   {
+    "source": "editorial",
+    "sources": [
+      "editorial"
+    ],
+    "title": "Bob Baker Marionette Theater: A Holiday Wonderland Special (sensory-friendly show)",
+    "date": "2026-12-19",
+    "start": "10:30",
+    "venue": "Bob Baker Marionette Theater",
+    "neighborhood": "Highland Park",
+    "category": "theater",
+    "lineup": [],
+    "price": null,
+    "detail": "About-an-hour puppet holiday special; run continues until Jan 17, 2027, with a sensory-friendly performance Dec 19 at 10:30am.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://ci.ovationtix.com/35787/production/1293061"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
     "title": "The Hot Sardines",
     "date": "2026-12-20",
     "start": "14:00",
@@ -36738,7 +37226,8 @@
       "near_home": true
     },
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "We Like LA"
     ]
   },
   {
@@ -44590,6 +45079,9 @@
     "changed_fields": [
       "price",
       "start"
+    ],
+    "editorial_mentions": [
+      "We Like LA"
     ]
   },
   {
