@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/11/2026 deterministically (no API). 194 candidates. Signals: big-venue 158, festival 32, tracked 6._
+_Generated 12/12/2026 deterministically (no API). 198 candidates. Signals: big-venue 162, festival 32, tracked 6._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -25,13 +25,23 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
 | Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
+
+## January 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 1/23 | 5 | Valhalla Fest - Sara Kawai, Aaron Hibell | TBA - LA | festival | [link](https://ra.co/events/2601124) |
+
+## February 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 1/15 | 4 | 2-Day Ticket: Dogs In A Pile | Pacific Electric | festival | [link](https://www.ticketmaster.com/2day-ticket-dogs-in-a-pile-los-angeles-california-01-15-2027/event/09006548DA01110F) |
 | Fri 1/22 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/alleycvt-hollywood-california-01-22-2027/event/09006541B472DF1C) |
 
 ## February 2027
@@ -132,6 +142,8 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Fri 4/2 | 4 | Dancing with the Stars: Live! - 2027 Tour | Crypto.com Arena | big-venue | [link](https://www.ticketmaster.com/dancing-with-the-stars-live-2027-los-angeles-california-04-02-2027/event/2C00654197E40B25) |
+| Fri 4/2 | 4 | Star Wars Live In Concert: The Skywalker Saga | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/star-wars-live-in-concert-the-hollywood-california-04-02-2027/event/0B006582F66B45E8) |
+| Sat 4/3 | 4 | Star Wars Live In Concert: The Skywalker Saga | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/star-wars-live-in-concert-the-hollywood-california-04-03-2027/event/0B006587D98930EF) |
 | Sat 4/10 | 4 | Los Tigres del Norte | Crypto.com Arena | big-venue | [link](https://www.cryptoarena.com/) |
 | Thu 4/29 | 4 | Bebe & Cece Winans: The Encore | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/bebe-cece-winans-the-encore-los-angeles-california-04-29-2027/event/0900656C6B812D90) |
 
@@ -158,7 +170,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 1/15 | 3 | New Edition - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sat 1/16 | 3 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-16-2027/event/0900649DE84C64CD) |
 | Sat 1/16 | 3 | D.O.D Twin Diplomacy, Nate Band, Teeb | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1592102/d-o-d-tickets) |
 | Sat 1/16 | 3 | D.O.D. - Ages 18+ | Shrine Auditorium-CA | big-venue | [link](http://www.shrineauditorium.com/) |
@@ -248,6 +259,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sat 6/5 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96) |
 | Sun 6/6 | 3 | A Perfect Circle with special guest The Cult | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/a-perfect-circle-with-special-guest-hollywood-california-06-06-2027/event/0B00653707C3852B) |
+| Wed 6/9 | 3 | Matchbox Twenty - 30 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C) |
 
 ## January 2027
 
@@ -325,6 +337,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 5/16 | 2 | TINASHE - 2nd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets) |
 | Tue 5/18 | 2 | TINASHE - 3rd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets) |
 | Wed 5/19 | 2 | Megadeth: Vaccination Of The Nations Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-inglewood-california-05-19-2027/event/09006567044C4559) |
+| Fri 5/28 | 2 | Gabriel "Fluffy" Iglesias Live - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZ-A) |
 | Sun 5/30 | 2 | Calvin Harris - North America Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-30-2027/event/09006550C75DEB4A) |
 
 ## June 2027
@@ -365,6 +378,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/1 | 1 | CAZZU: ADIÓS LATINAJE  | Acrisure Arena at Greater Palm Spr | big-venue | [link](https://www.ticketmaster.com/cazzu-adios-latinaje-palm-desert-california-05-01-2027/event/0A00657E93A946F7) |
 | Thu 5/20 | 1 | Calvin Harris - North America Tour | Honda Center (Anaheim) | big-venue | [link](https://www.ticketmaster.com/event/09006555CCBD0EA8) |
 | Tue 5/25 | 1 | Gabriel Iglesias - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAA-aF) |
+| Wed 5/26 | 1 | Gabriel "Fluffy" Iglesias Live - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZ-7) |
 | Thu 5/27 | 1 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-27-2027/event/09006548BAD7CE5D) |
 
 ## February 2027
