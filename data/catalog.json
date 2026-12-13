@@ -466,12 +466,12 @@
   {
     "title": "Rose Bowl Flea Market Sunday, December 13, 2026",
     "date": "2026-12-13",
-    "start": "2026-12-13T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium",
     "neighborhood": "Pasadena",
     "category": "general",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "eventbrite",
@@ -503,7 +503,7 @@
       "region": "valley",
       "near_home": false
     },
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-13",
     "changed_fields": [
       "start"
     ],
@@ -801,10 +801,7 @@
       "vibe": [],
       "region": "south-bay",
       "near_home": false
-    },
-    "editorial_mentions": [
-      "Time Out LA"
-    ]
+    }
   },
   {
     "title": "Demetri Martin: Standup Comedy for Christmas",
@@ -2247,7 +2244,7 @@
       ],
       "scale": null,
       "vibe": [
-        "day-party"
+        "afterhours"
       ],
       "region": null,
       "near_home": false
@@ -4826,6 +4823,280 @@
     }
   },
   {
+    "title": "The Troubies: Elfton",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "Colony Theatre",
+    "neighborhood": "Burbank",
+    "lineup": [
+      "The Troubies"
+    ],
+    "category": "theater",
+    "price": "$65.99",
+    "url": "https://www.colonytheatre.org/elfton",
+    "detail": "Holiday parody musical; run through Sun Dec 20 (specific performance nights not stated in roundup). 555 Third St., Burbank.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "stage",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Gay Men's Chorus of LA: A Very Dolly Holiday",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "Saban Theatre",
+    "neighborhood": "Beverly Hills",
+    "lineup": [
+      "Gay Men's Chorus of Los Angeles",
+      "Kristin Chenoweth"
+    ],
+    "category": "music",
+    "price": "From $91.75",
+    "url": "https://www.gmcla.org/dolly",
+    "detail": "Dolly Parton hits and Christmas classics; run Dec 12-13. 8440 Wilshire Blvd.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "LAist",
+      "We Like LA",
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [
+        "queer"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Downtown Burbank Winter Arts Festival (Jackalope)",
+    "date": "2026-12-13",
+    "start": "11:00",
+    "venue": "San Fernando Blvd, Magnolia to Angeleno",
+    "neighborhood": "Burbank",
+    "lineup": [],
+    "category": "market",
+    "price": "Free",
+    "url": "https://www.jackalopeartfair.com/burbank",
+    "detail": "170+ artisan and visual-art vendors curated by Jackalope; Dec 12-13, 11am-5pm.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA",
+      "Discover LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "festival",
+        "free"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "title": "3rd Annual Krampus Art Show",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "CoprOGallery, Bergamot Station",
+    "neighborhood": "Santa Monica",
+    "lineup": [],
+    "category": "art",
+    "price": "Free",
+    "url": "https://www.copronason.com/exhibitionsFuture.html",
+    "detail": "Krampus-themed group show curated by Monte Beauchamp; opened Dec 12, runs through Jan 3 (gallery hours not stated).",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Unique Markets Holiday Market",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "Cooper Design Space",
+    "neighborhood": null,
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "url": "https://www.uniquemarkets.com/",
+    "detail": "Holiday makers market Dec 12-13, billed as Unique Markets' final event after nearly 20 years; ticketed.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "LA Card Show",
+    "date": "2026-12-13",
+    "start": null,
+    "venue": "SoFi Stadium",
+    "neighborhood": "Inglewood",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "url": "https://www.lacardshow.com/",
+    "detail": "Trading card and collectibles show with 750+ vendors; Dec 12-13.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "Discover LA",
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "south-bay",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Rainbow District Winter Market",
+    "date": "2026-12-13",
+    "start": "12:00",
+    "venue": "West Hollywood Park Great Lawn",
+    "neighborhood": "West Hollywood",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "url": "https://rainbowdistrictweho.com/events/rainbow-district-winter-market",
+    "detail": "Outdoor winter market with local artisans, vintage vendors, food and live entertainment beside the WeHo ice rink; Dec 11-12 4-9pm, Dec 13 12-5pm.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [
+        "outdoor"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Mo's Crib Sip & Shop",
+    "date": "2026-12-13",
+    "start": "09:00",
+    "venue": "2028 Bay St.",
+    "neighborhood": "Arts District",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "url": "https://uncoverla.com/2026/12/09/best-los-angeles-events-december-2026/",
+    "detail": "10-day pop-up of handmade South African home goods by sisters Mo and Michelle Mokone; through Dec 13, 9am-5pm (final day).",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "The Shala Holiday Bazaar by Tim Clarke Design",
+    "date": "2026-12-13",
+    "start": "10:00",
+    "venue": "The Shala by Tim Clarke Design",
+    "neighborhood": "Santa Monica",
+    "lineup": [],
+    "category": "market",
+    "price": null,
+    "url": "https://timclarkesupply.com/products/holiday-bazaar",
+    "detail": "10-day bazaar of handmade jewelry, ceramics, vintage denim, candles and art; Dec 4-13, 10am-4pm (final day). 2630 Pico Blvd.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
     "title": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
     "date": "2026-12-14",
     "start": "20:00",
@@ -6799,6 +7070,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -7627,6 +7899,66 @@
     }
   },
   {
+    "title": "Salvation Army Gift Wrapping",
+    "date": "2026-12-15",
+    "start": "12:00",
+    "venue": "Original Farmers Market",
+    "neighborhood": "Fairfax",
+    "lineup": [],
+    "category": "community",
+    "price": "Suggested donation",
+    "url": "https://farmersmarketla.com/events/salvation-army-gift-wrapping",
+    "detail": "Holiday gift-wrapping service Tue-Sat noon-6pm through Dec 23.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Handel's Messiah with Le Concert d'Astree",
+    "date": "2026-12-15",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [
+      "Emmanuelle Haim",
+      "Le Concert d'Astree",
+      "Los Angeles Master Chorale"
+    ],
+    "category": "music",
+    "price": null,
+    "url": "https://bit.ly/4taEfQi",
+    "detail": "LA Phil presentation of Handel's Messiah (from We Like LA's sponsored LA Phil post).",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
     "date": "2026-12-16",
     "start": "19:30",
@@ -8223,7 +8555,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -9586,6 +9920,69 @@
       ],
       "region": "hollywood",
       "near_home": false
+    }
+  },
+  {
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-16",
+    "start": "14:00",
+    "venue": "The Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "lineup": [
+      "Paul McCarthy",
+      "andSons Chocolatiers"
+    ],
+    "category": "art",
+    "price": "$5 suggested donation; sculptures $200",
+    "url": "https://www.pamuseum.org/",
+    "detail": "Working chocolate production line casting limited-edition Santa sculptures; Wed-Sat 2-7pm through Dec 26.",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Chanticleer",
+    "date": "2026-12-16",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [
+      "Chanticleer"
+    ],
+    "category": "music",
+    "price": null,
+    "url": "https://bit.ly/3UKWHCp",
+    "detail": "Grammy-winning vocal ensemble holiday concert (from We Like LA's sponsored LA Phil post).",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -13530,7 +13927,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -14375,7 +14774,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -15871,6 +16272,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -18204,6 +18606,36 @@
     }
   },
   {
+    "title": "Celebrating Christmas with Handel & Vivaldi",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "lineup": [
+      "LA Phil"
+    ],
+    "category": "music",
+    "price": null,
+    "url": "https://bit.ly/4feLu3Q",
+    "detail": "LA Phil holiday program, run Dec 18-20 (from We Like LA's sponsored LA Phil post).",
+    "source": "editorial",
+    "image": null,
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
     "date": "2026-12-19",
     "start": "14:30",
@@ -20280,7 +20712,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -22167,7 +22601,8 @@
     "url": "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar",
     "detail": "Two sing-along performances (times not stated); complimentary cocoa and kids' crafts from 10am.",
     "editorial_mentions": [
-      "Time Out LA"
+      "Time Out LA",
+      "We Like LA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -22546,6 +22981,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -24997,26 +25433,6 @@
       "region": "eastside",
       "near_home": true
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
   },
   {
     "title": "The Hot Sardines",
@@ -29598,6 +30014,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -31499,6 +31916,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -34171,7 +34589,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -34986,7 +35406,9 @@
         "warehouse"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -35560,6 +35982,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -37402,46 +37825,6 @@
     "price": null
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "title": "Daft Disko: NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as Daft Disko & The Hustle collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197728665%2F290918113901%2F1%2Foriginal.20261110-232946?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b1295d23a674734d6cf24d03511c27d1",
-    "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
-  },
-  {
     "title": "The Book of Mormon (Touring)",
     "date": "2027-01-01",
     "start": "19:30",
@@ -38050,7 +38433,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -38135,7 +38520,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -38228,7 +38615,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -39949,7 +40338,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -42704,6 +43095,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "free",
         "free-rsvp"
@@ -43639,7 +44031,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199697089%2F1372215194213%2F1%2Foriginal.20261213-043117?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3ca3f164a0b983b47f1f7ce4b24d770e",
     "url": "https://www.eventbrite.com/e/residency-sound-connections-vol-54-between-breaths-yonnie-x-itai-tickets-2006235490358",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "residency"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -44974,6 +45377,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -46445,7 +46849,20 @@
     "url": "https://juniorhighlosangeles.com/calendar/danceclownforgrief-1-10-27",
     "detail": "WORKSHOP | $25 PRE/ $30 DOS | 18+ | Dance + Clown for Grief is a place to explore the intersection of the sacred and the silly. It reminds us to return to our bodies, offers us alternative ways to approach our grief, and allows our grief to process and move through our bodies while in community. We ",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "18+"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "Seth David (18 and Over)",
@@ -47585,6 +48002,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -52804,7 +53222,7 @@
     "start": "2027-01-13T21:00:00-08:00",
     "end": "2027-01-14T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -52814,7 +53232,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199589552%2F473461263511%2F1%2Foriginal.20261211-001148?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d6764e1c471bcfa3938be54c1fe69336",
     "url": "https://www.eventbrite.com/e/clinic-ft-amore-tickets-2006345812334",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "The Legend of Korra In Concert Tour",
@@ -59774,6 +60203,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -59967,26 +60397,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
-  },
-  {
     "source": "webfetch",
     "sources": [
       "webfetch",
@@ -60015,7 +60425,22 @@
       }
     ],
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "album-release"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -65173,7 +65598,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -66398,7 +66825,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199487400%2F159033129452%2F1%2Foriginal.20261209-154848?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6b5519212c1eb8cf5b98b675ef3a2142",
     "url": "https://www.eventbrite.com/e/wated-x-trinity-rooler-thunder-studio-18-tickets-2003453317805",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-13",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "18+"
+      ],
+      "region": "south-bay",
+      "near_home": false
+    }
   },
   {
     "title": "An Evening with Lord Huron",
@@ -68084,6 +68522,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -72922,6 +73361,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -74435,6 +74875,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -74495,6 +74936,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -82086,26 +82528,6 @@
       "region": "westside",
       "near_home": false
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/bakersfield-03-greedo-live-in-concert-paradise-palace-18-tickets-2000157959299",
-    "title": "Bakersfield: 03 GREEDO  — Live in Concert @ Paradise Palace [18+]",
-    "date": "2027-02-13",
-    "start": "2027-02-13T20:00:00-08:00",
-    "end": "2027-02-14T02:00:00-08:00",
-    "venue": "Paradise Palace Event Center",
-    "neighborhood": "Bakersfield",
-    "address": "1430 Weedpatch Highway, Bakersfield, CA 93307",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "20.05",
-    "detail": "Halloween w/ 03 Greedo live in concert Friday, Oct 30 at Paradise Palace. A full costume party built around the Wolf. Bakersfield, lock in.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196924871%2F159033129452%2F1%2Foriginal.20261030-125828?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b70e804bbb6f2ef98602d2fd98f7e547",
-    "url": "https://www.eventbrite.com/e/bakersfield-03-greedo-live-in-concert-paradise-palace-18-tickets-2000157959299",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
   },
   {
     "title": "La Mirada Theatre presents: To Kill a Mockingbird",
@@ -90185,7 +90607,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -90500,6 +90924,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "21+"
       ],
       "region": null,
@@ -103085,7 +103510,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -103251,7 +103678,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
