@@ -122,8 +122,11 @@ sources:
     method: scrape
     url: http://roadhouse.permanentrecordsla.com/
     priority: 1
-    status: active
+    status: flaky
     notes: >
+      Marked flaky 2026-12-13 — 2 consecutive failures (12/12, 12/13): the host answers every
+      request with `302 Found` → `location: /` (a redirect loop), so fetch_roadhouse.py gets no
+      page. Catalog rows last refreshed 12/11; the DICE slug still carries a sliver.
       THE calendar of record for the Roadhouse (Cypress Park record store + venue; garage/
       indie/punk bills, plus the shop's free oddities — Fred Armisen's Playlist Live!
       in-stores, vinyl happy hours, comedy, trivia). Registered 2026-08-12 after the DICE
