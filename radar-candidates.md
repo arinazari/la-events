@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/13/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
+_Generated 12/14/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -254,13 +254,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 6/5 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96) |
 | Sun 6/6 | 3 | A Perfect Circle with special guest The Cult | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/a-perfect-circle-with-special-guest-hollywood-california-06-06-2027/event/0B00653707C3852B) |
 | Wed 6/9 | 3 | Matchbox Twenty - 30 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C) |
+| Fri 6/11 | 3 | Banda MS de Sergio Lizarraga (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Sun 1/17 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-17-2027/event/0900649DE899654B) |
-| Sun 1/17 | 2 | The History of R&B - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AA74Qe) |
 | Wed 1/20 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-20-2027/event/090064A4B79AF95E) |
 | Wed 1/20 | 2 | Steve Winwood | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 1/21 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-21-2027/event/090064A4B7A6F97C) |
@@ -297,6 +296,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Mon 3/1 | 2 | Westlife 25 - The Anniversary North American Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/westlife-25-the-anniversary-north-american-inglewood-california-03-01-2027/event/0A00656ADC0EABE4) |
 | Fri 3/5 | 2 | Tim Allen - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 3/7 | 2 | Elevation Worship & Steven Furtick | Kia Forum | big-venue | [link](https://www.ticketmaster.com/elevation-worship-steven-furtick-inglewood-california-03-07-2027/event/09006528E7F4DAA3) |
+| Sun 3/7 | 2 | A-Lin JOURNEY WORLD TOUR 2027 - Los Angeles | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/alin-journey-world-tour-2027-los-inglewood-california-03-07-2027/event/0A006588D531A3D2) |
 | Wed 3/17 | 2 | Don Omar "The Last King World Tour" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-03-17-2027/event/090064AFE55AB260) |
 | Sun 3/21 | 2 | Dustin Lynch - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAIrp) |
 
