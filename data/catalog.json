@@ -801,12 +801,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -1015,7 +1015,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -1085,7 +1085,16 @@
       "Time Out LA"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "art",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "source": "editorial",
@@ -1104,7 +1113,18 @@
       "UncoverLA"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "source": "editorial",
@@ -1123,7 +1143,18 @@
       "UncoverLA"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "workshop",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "pop-up"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Yaelokre w/ Ben Caplan",
@@ -2030,6 +2061,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -2385,12 +2417,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -2684,7 +2716,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -3217,7 +3249,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "other",
       "genre": [],
@@ -3514,7 +3546,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -4300,7 +4334,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -4345,7 +4379,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -4708,7 +4742,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -5433,7 +5467,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -7125,12 +7159,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -7173,7 +7207,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -7596,7 +7630,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -7834,7 +7868,7 @@
     "title": "American Contemporary Ballet: The Nutcracker Suite",
     "date": "2026-12-17",
     "venue": "Bank of America Plaza",
-    "neighborhood": "Downtown LA",
+    "neighborhood": "DTLA",
     "category": "theater",
     "url": "https://us.patronbase.com/_ACBDances/Productions/32/Performances",
     "detail": "75-minute immersive Nutcracker with live musicians + post-show artist reception; remaining dates 12/17-12/20, 12/23, 12/24 (times vary). 333 S Hope St.",
@@ -7842,7 +7876,18 @@
       "Time Out LA"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "stage",
+      "genre": [
+        "ballet"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "title": "NUTCRACKER! Magical Christmas Ballet",
@@ -8679,7 +8724,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -8916,7 +8961,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -9761,7 +9808,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -11257,6 +11306,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -12125,12 +12175,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -12183,7 +12233,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -13076,7 +13126,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -13119,7 +13169,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -13678,7 +13728,16 @@
       "LAist"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "stage",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -14670,7 +14729,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -15757,7 +15816,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -18024,6 +18085,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -18093,10 +18155,10 @@
       "webfetch",
       "Los Feliz Flea"
     ],
-    "detail": "Last-Minute Christmas Gift Market, 11 AM - 5 PM.",
+    "detail": "Last-Minute Christmas Gift Market, 11 AM-5 PM; listed as 'Los Feliz Flea in Echo Park'",
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "market",
       "genre": [],
@@ -18275,12 +18337,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -18323,7 +18385,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -18372,7 +18434,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -18421,7 +18483,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -18470,7 +18532,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -19736,7 +19798,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -19775,7 +19837,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -20477,26 +20539,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
-  },
-  {
     "source": "editorial",
     "start": "18:30",
     "lineup": [],
@@ -20514,7 +20556,19 @@
       "Time Out LA"
     ],
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [
+        "outdoor",
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "The Hot Sardines",
@@ -20860,7 +20914,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "other",
       "genre": [],
@@ -22131,12 +22185,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$45",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -22179,7 +22233,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -22228,7 +22282,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -22275,7 +22329,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -22696,7 +22750,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [],
@@ -22738,7 +22792,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -23396,7 +23450,9 @@
     "neighborhood": "Los Feliz",
     "category": "general",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Luke Strand & Friends"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -23404,25 +23460,26 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Dresden"
     ],
     "organizers": null,
-    "detail": "Recurring weekly Wed jazz/jam session, 8:30-11:30pm",
-    "price": "No cover",
+    "detail": "Wednesdays 8:30-11:30pm: modern, soulful, jazzy jam session. No cover.",
+    "price": "Free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-08-30",
+    "last_seen": "2026-12-14",
     "tags": {
-      "type": "live-music",
-      "genre": [
-        "jazz"
-      ],
+      "type": "other",
+      "genre": [],
       "setting": [
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "eastside",
       "near_home": true
     }
@@ -23999,7 +24056,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -24602,7 +24659,9 @@
     "neighborhood": "Los Feliz",
     "category": "general",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "David Moscoe & Company"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -24610,15 +24669,16 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Dresden"
     ],
     "organizers": null,
-    "detail": "Recurring weekly Sat, instrumental jazz quartet with guests, 9:15pm-12:15am",
-    "price": "No cover",
+    "detail": "Saturdays 9:15pm-12:15am: lounge-style instrumental jazz quartet with rotating guests. No cover.",
+    "price": "Free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-08-30",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -24628,7 +24688,9 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "eastside",
       "near_home": true
     }
@@ -25135,6 +25197,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -25876,7 +25939,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -26647,7 +26710,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -26688,7 +26751,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -27036,6 +27099,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -27262,7 +27326,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -27378,7 +27442,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -28250,7 +28314,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -28340,7 +28404,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -28438,6 +28502,41 @@
     "organizers": null,
     "ra_pick": false,
     "afterhours": false
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "The Dresden"
+    ],
+    "title": "Luke Strand & Friends",
+    "date": "2026-12-30",
+    "start": "20:30",
+    "venue": "The Dresden",
+    "neighborhood": "Los Feliz",
+    "lineup": [
+      "Luke Strand & Friends"
+    ],
+    "category": "live_music",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.thedresden.com/events/",
+    "detail": "Wednesdays 8:30-11:30pm: modern, soulful, jazzy jam session. No cover.",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
   },
   {
     "title": "2026 Premium Season Tickets",
@@ -29708,7 +29807,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -30523,7 +30624,9 @@
         "warehouse"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -31097,6 +31200,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -32394,7 +32498,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -32987,46 +33091,6 @@
       "region": "eastside",
       "near_home": true
     }
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "title": "Daft Disko: NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "31.58",
-    "detail": "2 Parties in 1 as Daft Disko & The Hustle collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197728665%2F290918113901%2F1%2Foriginal.20261110-232946?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b1295d23a674734d6cf24d03511c27d1",
-    "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -33637,7 +33701,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33722,7 +33788,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33815,7 +33883,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -34602,7 +34672,7 @@
     "start": "2027-01-01T20:00:00-08:00",
     "end": "2027-01-02T02:00:00-08:00",
     "venue": "Eastwood",
-    "neighborhood": "La",
+    "neighborhood": "Los Angeles",
     "address": "611 s western, La, CA 90005",
     "lat": null,
     "lng": null,
@@ -34612,7 +34682,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199728577%2F275632666550%2F1%2Foriginal.20261213-235814?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dd1f0efc4aac3940d8cce25bcdacac20",
     "url": "https://www.eventbrite.com/e/habibi-nights-first-friday-new-years-party-tickets-2006675987898",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -35556,7 +35635,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -36159,7 +36240,57 @@
     "url": "https://santamonica.harvelles.com/events/149258",
     "detail": null,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "The Dresden"
+    ],
+    "title": "David Moscoe & Company",
+    "date": "2027-01-02",
+    "start": "21:15",
+    "venue": "The Dresden",
+    "neighborhood": "Los Feliz",
+    "lineup": [
+      "David Moscoe & Company"
+    ],
+    "category": "live_music",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.thedresden.com/events/",
+    "detail": "Saturdays 9:15pm-12:15am: lounge-style instrumental jazz quartet with rotating guests. No cover.",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
   },
   {
     "title": "The Baker Brothers Jazz Orchestra",
@@ -37780,6 +37911,41 @@
     }
   },
   {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "The Dresden"
+    ],
+    "title": "Lisa Crawley Trio",
+    "date": "2027-01-03",
+    "start": "19:30",
+    "venue": "The Dresden",
+    "neighborhood": "Los Feliz",
+    "lineup": [
+      "Lisa Crawley Trio"
+    ],
+    "category": "live_music",
+    "price": "Free",
+    "image": null,
+    "url": "https://www.thedresden.com/events/",
+    "detail": "1st & 3rd Sundays 7:30-10:30pm: piano-driven lounge act. No cover.",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
     "date": "2027-01-06",
     "start": "19:30",
@@ -38245,12 +38411,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -38333,6 +38499,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "free",
         "free-rsvp"
@@ -39201,7 +39368,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -40661,6 +40828,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -40858,7 +41026,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -41169,7 +41337,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -41856,7 +42024,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -42145,7 +42313,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -43333,6 +43501,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -44164,12 +44333,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -44502,7 +44671,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -46409,7 +46578,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199750527%2F159033129452%2F1%2Foriginal.20261214-105826?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f5c8e0eb31c80873f27aa4a761ae9219",
     "url": "https://www.eventbrite.com/e/wated-x-sxtcy-dead-x-the-circle-oc-18-tickets-2006704275507",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": "hall",
+      "vibe": [
+        "18+"
+      ],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
@@ -46557,7 +46739,9 @@
     "neighborhood": "Los Feliz",
     "category": "general",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "Aaron Halford & the Soul Solution"
+    ],
     "links": [
       {
         "source": "webfetch",
@@ -46565,15 +46749,16 @@
       }
     ],
     "sources": [
-      "webfetch"
+      "webfetch",
+      "The Dresden"
     ],
     "organizers": null,
-    "detail": "Recurring 4th Sun, soul/jazz/R&B/funk, 7:30-10:30pm",
-    "price": "No cover",
+    "detail": "4th Sundays 7:30-10:30pm: soul, jazz, R&B, and funk. No cover.",
+    "price": "Free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-08-30",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -46584,7 +46769,9 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "eastside",
       "near_home": true
     }
@@ -47416,7 +47603,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -47465,7 +47652,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -47514,7 +47701,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -47560,7 +47747,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "organizers": null,
     "genre": null,
     "ra_pick": false,
@@ -48283,7 +48470,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -48765,7 +48952,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -49438,7 +49625,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -50334,7 +50521,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -51015,12 +51202,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -51055,7 +51242,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -51078,7 +51265,7 @@
     "start": "2027-01-20T21:00:00-08:00",
     "end": "2027-01-21T02:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -51088,7 +51275,18 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199508558%2F473461263511%2F1%2Foriginal.20261209-205707?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=01fa10d54d0960892a0c5c6941390ad0",
     "url": "https://www.eventbrite.com/e/clinic-ft-normalize-tickets-2006345928682",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -51971,12 +52169,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -52015,7 +52213,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -53690,12 +53888,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -55929,12 +56127,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -56057,6 +56255,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -56159,7 +56358,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -56298,26 +56497,6 @@
     "genre": null,
     "ra_pick": false,
     "afterhours": false
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -56861,12 +57040,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -57161,12 +57340,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -57175,6 +57354,35 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Dynasty Typewriter"
+    ],
+    "title": "Sasquatch Presents: Mountain Time Live!",
+    "date": "2027-01-25",
+    "start": "19:00",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "lineup": [],
+    "category": "Comedy",
+    "price": null,
+    "image": null,
+    "url": "https://calendar.dynastytypewriter.com/shows/sasquatch-presents-mountain-time-live-25-jan",
+    "detail": "Doors 6:00 pm",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -57732,12 +57940,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -58584,12 +58792,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -58670,7 +58878,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -60025,12 +60233,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -61517,7 +61725,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -62348,7 +62558,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -62466,7 +62676,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -62888,12 +63098,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -63582,7 +63792,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -63626,7 +63836,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -64489,6 +64699,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -64810,7 +65021,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -64855,7 +65066,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -65905,7 +66116,7 @@
     "genre": null,
     "price": "$40",
     "url": "https://wl.seetickets.us/event/edi-patterson-playgirl/714608?afflky=LargoAtTheCoronet",
-    "detail": "Will call 6:00 PM, doors 19:00, show 20:00",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "links": [
       {
         "source": "webfetch",
@@ -65914,7 +66125,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -68736,12 +68947,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -69327,6 +69538,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -70076,7 +70288,7 @@
     "genre": null,
     "price": "$50",
     "url": "https://wl.seetickets.us/event/judd-apatow-and-friends-a-benefit/714657?afflky=LargoAtTheCoronet",
-    "detail": "Will call 6:00 PM, doors 19:00, show 20:00",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "links": [
       {
         "source": "webfetch",
@@ -70085,7 +70297,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -70094,6 +70306,40 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Dynasty Typewriter"
+    ],
+    "title": "What's the Story with Grant O'Brien",
+    "date": "2027-01-05",
+    "start": "19:00",
+    "venue": "Dynasty Typewriter",
+    "neighborhood": "Westlake",
+    "lineup": [
+      "Grant O'Brien"
+    ],
+    "category": "Comedy",
+    "price": null,
+    "image": null,
+    "url": "https://calendar.dynastytypewriter.com/shows/what-s-the-story-with-grant-o-brien-05-jan",
+    "detail": "Doors 6:00 pm",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -70840,6 +71086,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -70900,6 +71147,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -71315,13 +71563,15 @@
   },
   {
     "source": "webfetch",
-    "title": "THE ULTIMATE IMPROV SHOW",
+    "title": "THE ULTIMATE IMPROV SHOW W/PATTON OSWALT",
     "date": "2027-01-08",
     "start": "19:30",
     "venue": "Dynasty Typewriter",
     "neighborhood": "Westlake",
     "category": "Comedy",
-    "lineup": [],
+    "lineup": [
+      "Patton Oswalt"
+    ],
     "price": null,
     "detail": "Doors 6:30 pm",
     "url": "https://calendar.dynastytypewriter.com/shows/the-ultimate-improv-show-08-jan",
@@ -71337,7 +71587,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -71876,12 +72126,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -72475,12 +72725,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -73084,12 +73334,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -73682,7 +73932,7 @@
     "start": "2027-02-07T16:00:00-08:00",
     "end": "2027-02-07T22:00:00-08:00",
     "venue": "Sofitel Los Angeles at Beverly Hills",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Beverly Hills",
     "address": "8555 Beverly Boulevard, #90048, Los Angeles, CA 90048",
     "lat": null,
     "lng": null,
@@ -73692,7 +73942,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F873412799%2F250013248247%2F1%2Foriginal.20241013-161547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f32a9e649ac3554e1b825b09fc128970",
     "url": "https://www.eventbrite.com/e/afrobeats-day-party-beverly-hills-ivory-edition-tickets-2005734523954",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -74158,12 +74421,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74380,12 +74643,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -74996,7 +75259,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -78115,12 +78378,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -78457,7 +78720,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -78498,7 +78761,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -79260,7 +79523,7 @@
     "price": "$40",
     "image": null,
     "url": "https://wl.seetickets.us/event/aaron-chen/713624",
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "links": [
       {
         "source": "webfetch",
@@ -79278,7 +79541,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -79953,7 +80216,7 @@
       "Colin Hay"
     ],
     "price": "$55",
-    "detail": "Will call 6:00 PM, doors 19:00, show 20:00",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "url": "https://wl.seetickets.us/event/colin-hay/713848",
     "links": [
       {
@@ -79972,7 +80235,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -80011,7 +80274,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -80447,12 +80710,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -81925,12 +82188,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -83877,7 +84140,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -84675,12 +84938,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -84892,7 +85155,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -86755,7 +87018,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -86893,12 +87158,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -87070,6 +87335,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "21+"
       ],
       "region": null,
@@ -87936,7 +88202,23 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199749451%2F159033129452%2F1%2Foriginal.20261214-104050?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9ebafa007f57f7ed508169b64f50903c",
     "url": "https://www.eventbrite.com/e/wated-x-trinity-2hot2play-the-circle-oc-18-tickets-2006701804115",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": "hall",
+      "vibe": [
+        "afterhours",
+        "18+"
+      ],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
     "title": "Sylvan Esso",
@@ -90322,12 +90604,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -91291,12 +91573,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -93475,7 +93757,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -93924,6 +94206,38 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "title": "Two Dykes and a Mic: Soaking Wet Tour",
+    "date": "2027-03-10",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "Beverly Grove",
+    "lineup": [
+      "Two Dykes and a Mic",
+      "Fortune Feimster"
+    ],
+    "category": "Comedy",
+    "price": "$40",
+    "image": null,
+    "url": "https://wl.seetickets.us/event/two-dykes-and-a-mic-soaking-wet-tour/714721?afflky=LargoAtTheCoronet",
+    "detail": "SPECIAL GUEST: FORTUNE FEIMSTER",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "comedy",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
     }
   },
   {
@@ -96288,12 +96602,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -96358,7 +96672,7 @@
     "url": "https://calendar.dynastytypewriter.com/shows/mike-rice-05-mar",
     "detail": "Doors 6:00 pm",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -96367,7 +96681,16 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "links": [],
+    "sources": [
+      "webfetch",
+      "Dynasty Typewriter"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "The Who's Tommy (Touring)",
@@ -97879,7 +98202,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -99716,7 +100039,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -99882,7 +100207,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -100006,12 +100333,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -100048,7 +100375,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -100218,12 +100545,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -100564,7 +100891,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -107910,6 +108237,37 @@
     }
   },
   {
+    "source": "webfetch",
+    "sources": [
+      "webfetch",
+      "Largo at the Coronet"
+    ],
+    "title": "Sara Watkins",
+    "date": "2027-04-05",
+    "start": "20:00",
+    "venue": "Largo at the Coronet",
+    "neighborhood": "Beverly Grove",
+    "lineup": [
+      "Sara Watkins"
+    ],
+    "category": "live_music",
+    "price": "$40",
+    "image": null,
+    "url": "https://wl.seetickets.us/event/sara-watkins/714607?afflky=LargoAtTheCoronet",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
     "title": "Arthur Hill",
     "date": "2027-04-06",
     "start": "20:00",
@@ -111402,12 +111760,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -111606,7 +111964,21 @@
     "url": "https://tockify.com/sugarmillsaloon/detail/1721/1807671600000",
     "detail": "",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "rock"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "Riverdance",
@@ -115090,7 +115462,18 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-wellermen-215567",
     "detail": null,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Haken - In A Fever Dream Tour",
@@ -117759,7 +118142,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
@@ -117790,7 +118173,7 @@
     "price": "$40",
     "image": null,
     "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623",
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "links": [
       {
         "source": "webfetch",
@@ -117808,7 +118191,7 @@
       "Largo at the Coronet"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -118047,7 +118430,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -122670,12 +123053,12 @@
       "Largo at the Coronet"
     ],
     "organizers": null,
-    "detail": "Will call 6:00 PM, doors 7:00 PM, show 8:00 PM",
+    "detail": "Will Call 6:00 PM / Doors 7:00 PM / Show 8:00 PM",
     "price": "$40",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -125186,7 +125569,7 @@
       "Dynasty Typewriter"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -125228,7 +125611,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "tags": {
       "type": "film",
       "genre": [
