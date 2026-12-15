@@ -905,6 +905,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -1576,7 +1577,10 @@
     "organizers": null,
     "genre": null,
     "ra_pick": false,
-    "afterhours": false
+    "afterhours": false,
+    "editorial_mentions": [
+      "We Like LA"
+    ]
   },
   {
     "source": "editorial",
@@ -1794,6 +1798,165 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "LAist"
+    ],
+    "title": "Lugya'h at Maydan Market x Chef Daniel Patterson",
+    "date": "2026-12-15",
+    "start": null,
+    "venue": "Maydan Market",
+    "neighborhood": "West Adams",
+    "lineup": [],
+    "category": "food-drink",
+    "genre": null,
+    "price": "$175 + tax",
+    "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-9-15",
+    "detail": "One-night Oaxacan collab dinner with Jacaranda's Daniel Patterson, mezcal and wine pairings.",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-9-15",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "We Like LA"
+    ],
+    "title": "Holiday Tiendita",
+    "date": "2026-12-15",
+    "start": "16:00",
+    "venue": "Guelaguetza Restaurant",
+    "neighborhood": "Koreatown",
+    "lineup": [],
+    "category": "market",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+    "detail": "Eleven local makers plus Oaxacan food, cocktails and a live set by Jazz Matias (4-9pm).",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "We Like LA"
+    ],
+    "title": "Lugya'h x Jacaranda Dinner",
+    "date": "2026-12-15",
+    "start": "17:30",
+    "venue": "Lugya'h",
+    "neighborhood": null,
+    "lineup": [],
+    "category": "food-drink",
+    "genre": null,
+    "price": "$175",
+    "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+    "detail": "One-night four-course collab with chef Daniel Patterson, mezcal and wine pairings; seatings 5:30 and 8pm.",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "UncoverLA"
+    ],
+    "title": "Randy's Donuts x Disney's The Lion King",
+    "date": "2026-12-15",
+    "start": null,
+    "venue": "Randy's Donuts (all L.A. corporate locations)",
+    "neighborhood": null,
+    "lineup": [],
+    "category": "food-drink",
+    "genre": null,
+    "price": null,
+    "url": "https://uncoverla.com/2026/12/09/best-los-angeles-events-december-2026/",
+    "detail": "Limited-edition Lion King donut; through Jan 15, 2027.",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://uncoverla.com/2026/12/09/best-los-angeles-events-december-2026/",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "UncoverLA"
+    ],
+    "end_date": "2027-01-15",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -2393,7 +2556,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -3835,6 +4000,48 @@
       "setting": [],
       "scale": "hall",
       "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "Discover LA"
+    ],
+    "title": "Las Posadas",
+    "date": "2026-12-16",
+    "start": "18:30",
+    "venue": "Olvera Street",
+    "neighborhood": "DTLA",
+    "lineup": [],
+    "category": "community",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
+    "detail": "Nightly procession (7:15pm) and children's piñata (6:30pm) with free pan dulce and champurrado, Dec 16-24.",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "end_date": "2026-12-24",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
       "region": "dtla",
       "near_home": true
     }
@@ -6760,7 +6967,103 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189752851%2F1353655287983%2F1%2Foriginal.20260728-014628?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.516&fp-y=0.649&s=6ac0d694f69be0ccedab1ce88f9331dc",
     "url": "https://www.eventbrite.com/e/electric-jungle-tickets-2006815825155",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house",
+        "dnb"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "We Like LA"
+    ],
+    "title": "Locals' Night at Santa Monica Pier: Sandy Cane Lane",
+    "date": "2026-12-17",
+    "start": "15:30",
+    "venue": "Santa Monica Pier",
+    "neighborhood": "Santa Monica",
+    "lineup": [],
+    "category": "community",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+    "detail": "Cheer on the Pier finale with marionettes, Santa photos, crafts and a car-decorating contest (3:30-8pm).",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "source": "editorial",
+    "sources": [
+      "editorial",
+      "We Like LA"
+    ],
+    "title": "Pitch-a-Friend at the Eastwood",
+    "date": "2026-12-17",
+    "start": "19:00",
+    "venue": "The Eastwood",
+    "neighborhood": null,
+    "lineup": [],
+    "category": "community",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+    "detail": "Friends pitch single friends via slide decks, then a singles mixer; RSVP recommended.",
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
+        "label": "info"
+      }
+    ],
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "NUTCRACKER! Magical Christmas Ballet",
@@ -7070,7 +7373,10 @@
       "near_home": false
     },
     "image": "https://s1.ticketm.net/dam/a/fff/f6d140e3-86db-4e6a-9df3-f5addcd45fff_SOURCE",
-    "lineup_genre": "Pop"
+    "lineup_genre": "Pop",
+    "editorial_mentions": [
+      "Discover LA"
+    ]
   },
   {
     "title": "Dave Koz Christmas Tour 2026",
@@ -7437,6 +7743,9 @@
     "updated_at": "2026-12-15",
     "changed_fields": [
       "start"
+    ],
+    "editorial_mentions": [
+      "Discover LA"
     ]
   },
   {
@@ -7834,7 +8143,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -8067,7 +8378,10 @@
       "region": "hollywood",
       "near_home": false
     },
-    "image": "https://images.discovery-prod.axs.com/2026/10/faetooth-tickets_12-18-26_86_6ac69f2fa61b7.jpg"
+    "image": "https://images.discovery-prod.axs.com/2026/10/faetooth-tickets_12-18-26_86_6ac69f2fa61b7.jpg",
+    "editorial_mentions": [
+      "Discover LA"
+    ]
   },
   {
     "title": "Los Angeles Ballet Presents The Nutcracker",
@@ -8679,7 +8993,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -10176,6 +10492,8 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
+        "b2b",
         "free",
         "free-rsvp"
       ],
@@ -13117,7 +13435,10 @@
       "near_home": true
     },
     "image": "https://s1.ticketm.net/dam/a/dd4/ca75be73-8d2b-4e5c-b402-12ce21ec5dd4_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-    "lineup_genre": "Dance/Electronic"
+    "lineup_genre": "Dance/Electronic",
+    "editorial_mentions": [
+      "Discover LA"
+    ]
   },
   {
     "title": "Earl Sweatshirt & MIKE Home on the Range Tour 2026",
@@ -13167,6 +13488,9 @@
     "updated_at": "2026-12-03",
     "changed_fields": [
       "lineup"
+    ],
+    "editorial_mentions": [
+      "Discover LA"
     ]
   },
   {
@@ -13769,7 +14093,11 @@
       "vibe": [],
       "region": "south-bay",
       "near_home": false
-    }
+    },
+    "editorial_mentions": [
+      "Time Out LA",
+      "Discover LA"
+    ]
   },
   {
     "title": "Rave Of Hopes and Dreams La (Undertale / Deltarune Cosrave)",
@@ -14702,7 +15030,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -15803,6 +16133,9 @@
     "updated_at": "2026-12-09",
     "changed_fields": [
       "status"
+    ],
+    "editorial_mentions": [
+      "Discover LA"
     ]
   },
   {
@@ -16599,7 +16932,8 @@
     "detail": "Two sing-along performances (times not stated); complimentary cocoa and kids' crafts from 10am.",
     "editorial_mentions": [
       "Time Out LA",
-      "We Like LA"
+      "We Like LA",
+      "Discover LA"
     ],
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
@@ -16978,6 +17312,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -19509,26 +19844,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
-    "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
-  },
-  {
     "title": "The Hot Sardines",
     "date": "2026-12-20",
     "start": "14:00",
@@ -20757,7 +21072,8 @@
     },
     "editorial_mentions": [
       "Time Out LA",
-      "We Like LA"
+      "We Like LA",
+      "Discover LA"
     ]
   },
   {
@@ -24237,6 +24553,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -26381,6 +26698,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -29124,7 +29442,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -29939,7 +30259,9 @@
         "warehouse"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -30513,6 +30835,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -32602,46 +32925,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "title": "Daft Disko: NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "31.58",
-    "detail": "2 Parties in 1 as Daft Disko & The Hustle collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197728665%2F290918113901%2F1%2Foriginal.20261110-232946?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b1295d23a674734d6cf24d03511c27d1",
-    "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
-  },
-  {
     "title": "The Book of Mormon (Touring)",
     "date": "2027-01-01",
     "start": "19:30",
@@ -33250,7 +33533,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33335,7 +33620,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -33428,7 +33715,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -34272,11 +34561,14 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "disco"
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours",
+        "all-night-set"
+      ],
       "region": null,
       "near_home": false
     },
@@ -34309,7 +34601,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -35253,7 +35559,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -35971,7 +36279,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "The Baker Brothers Jazz Orchestra",
@@ -37731,7 +38053,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
@@ -38290,6 +38626,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "free",
         "free-rsvp"
@@ -38383,7 +38720,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Anna Von Hausswolff: Iconoclasts Tour",
@@ -39383,7 +39734,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -39410,7 +39775,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -40755,6 +41134,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -41551,7 +41931,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "AJ McLean of Backstreet Boys",
@@ -42384,7 +42778,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Seth David (18 and Over)",
@@ -43524,6 +43932,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -44892,7 +45301,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -44923,7 +45346,18 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "2-Day Ticket: Dogs In A Pile",
@@ -46749,7 +47183,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "5 Star Theatricals presents Rapunzel and her Holiday Wish",
@@ -48759,7 +49207,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -49342,7 +49804,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "The Legend of Korra In Concert Tour",
@@ -50007,7 +50483,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -50992,7 +51482,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -51639,7 +52143,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -52645,7 +53163,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Christian Nodal PA'L CORA TOUR",
@@ -54514,7 +55046,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -56705,6 +57251,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -56948,26 +57495,6 @@
     "afterhours": false
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
-  },
-  {
     "source": "webfetch",
     "sources": [
       "webfetch",
@@ -56992,7 +57519,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -57955,7 +58496,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
@@ -58555,7 +59110,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -59565,7 +60134,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -61274,7 +61857,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Drag Show: “Saturday Drag Brunch” at Hamburger Mary's West Hollywood",
@@ -62476,7 +63073,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -63817,7 +64416,7 @@
     "start": "2027-01-30T16:00:00-08:00",
     "end": "2027-01-30T21:00:00-08:00",
     "venue": "Jungle Hollywood",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "Hollywood",
     "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
     "lat": null,
     "lng": null,
@@ -63827,7 +64426,22 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199793586%2F24428251094%2F1%2Foriginal.20261214-224641?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.022&fp-y=0.552&s=612c34dc657381036417fbfeea075e43",
     "url": "https://www.eventbrite.com/e/derrick-carter-colette-and-wally-callerio-at-jungle-hollywood-tickets-2006753319198",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "disco"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -63854,7 +64468,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "An Evening with Lord Huron",
@@ -64024,7 +64652,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -64053,7 +64695,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "It's Magic!",
@@ -64906,7 +65562,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Madds Buckley",
@@ -65761,6 +66431,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -70779,6 +71450,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -71650,7 +72322,20 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -71679,7 +72364,20 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -72425,6 +73123,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -72485,6 +73184,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -73204,7 +73904,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -73653,7 +74367,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "source": "webfetch",
@@ -73684,7 +74412,20 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -74234,7 +74975,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -88889,7 +89644,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -89204,6 +89961,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "21+"
       ],
       "region": null,
@@ -90111,7 +90869,20 @@
     "url": "https://www.vibratogrilljazz.com/music/53kc9byzs6arhzddgn9pj46pktnjpt-hmhxk",
     "detail": "Merry Christmas!",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Sylvan Esso",
@@ -102226,7 +102997,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -102392,7 +103165,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -128329,7 +129104,21 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "blues",
+        "funk-soul"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "The Great Gatsby (Touring)",
