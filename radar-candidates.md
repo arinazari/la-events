@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/14/2026 deterministically (no API). 192 candidates. Signals: big-venue 157, festival 32, tracked 5._
+_Generated 12/15/2026 deterministically (no API). 199 candidates. Signals: big-venue 163, festival 33, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -48,6 +48,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |
+| Thu 2/4 | 3 | Dilla Fest 2027 | The Regent Theater | festival | [link](https://www.ticketmaster.com/dilla-fest-2027-los-angeles-california-02-04-2027/event/09006589DBAF161E) |
 | Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
 | Sat 2/6 | 3 | Classics : Painting in Notes | Terrace Theater - Long Beach Conve | festival | [link](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922) |
 | Fri 2/19 | 3 | Palm Springs Int'l Jazz Festival Presents Kenny Barron Tri | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-19-2027/event/0A00657DD9816BA1) |
@@ -196,6 +197,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/26 | 3 | Joe - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 2/26 | 3 | Ricardo Arjona - Lo Que El Seco No Dijo Parte II | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB) |
 | Sat 2/27 | 3 | Kenia OS: K de Karma Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/kenia-os-k-de-karma-tour-inglewood-california-02-27-2027/event/0A00653EC6F228E1) |
+| Sat 2/27 | 3 | Aska Yang and Panda Hsiung (21 and Over) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkAv6) |
 
 ## March 2027
 
@@ -205,6 +207,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 3/5 | 3 | 2hollis: The Pirouette Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/2hollis-the-pirouette-tour-inglewood-california-03-05-2027/event/09006554C41482E5) |
 | Sat 3/6 | 3 | Freestyle Explosion | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B) |
 | Sat 3/6 | 3 | Intocable: Texicano Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/intocable-texicano-tour-2027-inglewood-california-03-06-2027/event/0900656BD17DF748) |
+| Sat 3/6 | 3 | Babyface - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkAZ-) |
 | Sat 3/13 | 3 | Bigbang 2027 World Tour | SoFi Stadium | big-venue | [link](https://www.ticketmaster.com/bigbang-inglewood-california-03-13-2027/event/0A00655ED2B19A8C) |
 | Sat 3/20 | 3 | Grupo Cañaveral & Los Hermanos Flores | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/grupo-canaveral-los-hermanos-flores-inglewood-california-03-20-2027/event/0A006532A1D27C43) |
 | Fri 3/26 | 3 | Keith Sweat (21 and Over) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
@@ -223,6 +226,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 4/9 | 3 | Jay Wheeler - La Voz Favorita Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-09-2027/event/0A00654405517B6A) |
 | Fri 4/16 | 3 | Fonseca: Antes Que El Tiempo Se Vaya Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84) |
 | Sat 4/17 | 3 | Jesse & Joy - El Amor De Mexico | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207) |
+| Sat 4/17 | 3 | Chelo - El Adios de Una Grande | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/chelo-el-adios-de-una-grande-ontario-california-04-17-2027/event/0900658DFC1CFBCF) |
 | Fri 4/23 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4) |
 | Fri 4/23 | 3 | Yuri & Lucero - ENTRE AMIGAS TOUR | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E) |
 | Sat 4/24 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-24-2027/event/0B006528E9AB6118) |
@@ -255,6 +259,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 6/6 | 3 | A Perfect Circle with special guest The Cult | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/a-perfect-circle-with-special-guest-hollywood-california-06-06-2027/event/0B00653707C3852B) |
 | Wed 6/9 | 3 | Matchbox Twenty - 30 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C) |
 | Fri 6/11 | 3 | Banda MS de Sergio Lizarraga (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
+| Sat 6/12 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F) |
 
 ## January 2027
 
@@ -299,6 +304,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 3/7 | 2 | A-Lin JOURNEY WORLD TOUR 2027 - Los Angeles | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/alin-journey-world-tour-2027-los-inglewood-california-03-07-2027/event/0A006588D531A3D2) |
 | Wed 3/17 | 2 | Don Omar "The Last King World Tour" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-03-17-2027/event/090064AFE55AB260) |
 | Sun 3/21 | 2 | Dustin Lynch - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAIrp) |
+| Wed 3/31 | 2 | Brad Paisley - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZOg) |
 
 ## April 2027
 
@@ -327,6 +333,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 5/2 | 2 | Ha*Ash - No Me Hablen de Amor | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/haash-no-me-hablen-de-amor-inglewood-california-05-02-2027/event/0A00652FC2E6A548) |
 | Tue 5/4 | 2 | Tesla (21+) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 5/7 | 2 | Franco Escamilla - "El Juicio" Tour | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/franco-escamilla-el-juicio-tour-ontario-california-05-07-2027/event/0900652F048122D5) |
+| Sat 5/8 | 2 | KATT WILLIAMS LIVE | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/katt-williams-live-ontario-california-05-08-2027/event/0900658B327530BA) |
 | Sun 5/16 | 2 | TINASHE - 2nd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets) |
 | Tue 5/18 | 2 | TINASHE - 3rd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets) |
 | Wed 5/19 | 2 | Megadeth: Vaccination Of The Nations Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-inglewood-california-05-19-2027/event/09006567044C4559) |
