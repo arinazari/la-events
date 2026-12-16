@@ -200,16 +200,21 @@
         "url": "https://www.theelrey.com/"
       },
       {
+        "source": "editorial",
+        "url": "https://theelrey.com/events/detail/?event_id=1541590"
+      },
+      {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9Ab"
       }
     ],
     "sources": [
       "goldenvoice",
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Concert.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -606,7 +611,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -806,7 +813,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "21+, 2-drink minimum; doors 8pm; listing says 9:30pm, description says 9:00pm",
@@ -814,7 +822,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -894,7 +902,7 @@
     "url": "https://www.samfirstbar.com/events/jimmy-branly-trio-with-andy-langham-rene-camacho-2",
     "detail": "Havana-born Jimmy Branly is a first-call powerhouse drummer, performing and recording with legends ranging from Chucho Valdez to Lyle Mays.",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -1216,7 +1224,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -1965,7 +1973,12 @@
     "venue": "Zero Lounge",
     "neighborhood": "Hollywood",
     "category": "comedy",
-    "lineup": [],
+    "lineup": [
+      "Curtis Cook",
+      "Brandie Posey",
+      "Rick Wood",
+      "John Michael Bond"
+    ],
     "price": "Free",
     "detail": "Free weekly Wednesday stand-up with rotating hosts, coinciding with the 7-10pm happy hour; runs Wednesdays until Dec 30.",
     "editorial_mentions": [
@@ -1978,7 +1991,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "comedy",
       "genre": [
@@ -1991,7 +2004,11 @@
       ],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Paul McCarthy's Chocolate Factory",
@@ -2004,7 +2021,7 @@
       "andSons Chocolatiers"
     ],
     "category": "art",
-    "price": "$5 suggested donation; sculptures $200",
+    "price": "$5 suggested donation",
     "url": "https://www.pamuseum.org/",
     "detail": "Working chocolate production line casting limited-edition Santa sculptures; Wed-Sat 2-7pm through Dec 26.",
     "source": "editorial",
@@ -2013,7 +2030,7 @@
       "We Like LA"
     ],
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "art",
       "genre": [],
@@ -2024,19 +2041,32 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
-    "title": "Chanticleer",
+    "title": "Chanticleer: A Chanticleer Christmas",
     "date": "2026-12-16",
-    "start": null,
+    "start": "20:00",
     "venue": "Walt Disney Concert Hall",
     "neighborhood": "DTLA",
     "lineup": [
       "Chanticleer"
     ],
     "category": "music",
-    "price": null,
+    "price": "From $39",
     "url": "https://bit.ly/3UKWHCp",
     "detail": "Grammy-winning vocal ensemble holiday concert (from We Like LA's sponsored LA Phil post).",
     "source": "editorial",
@@ -2045,7 +2075,7 @@
       "We Like LA"
     ],
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -2054,7 +2084,20 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.laphil.com/events/instances/6z04cm86/2026-12-16/chanticleer-3"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -2062,12 +2105,14 @@
       "editorial",
       "Discover LA"
     ],
-    "title": "Las Posadas",
+    "title": "Las Posadas on Olvera Street",
     "date": "2026-12-16",
     "start": "18:30",
     "venue": "Olvera Street",
     "neighborhood": "DTLA",
-    "lineup": [],
+    "lineup": [
+      "Grupo Rondalla del Sol"
+    ],
     "category": "community",
     "genre": null,
     "price": "Free",
@@ -2078,6 +2123,10 @@
         "source": "editorial",
         "url": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend",
         "label": "info"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.olveraevents.com/olvera-street-las-posadas"
       }
     ],
     "editorial_mentions": [
@@ -2085,7 +2134,7 @@
     ],
     "end_date": "2026-12-24",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "other",
       "genre": [],
@@ -2096,7 +2145,10 @@
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "New Year's Evil",
@@ -2138,6 +2190,82 @@
         "matinee"
       ],
       "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Newport Beach Christmas Boat Parade",
+    "date": "2026-12-16",
+    "start": null,
+    "venue": "Newport Harbor (Marina Park)",
+    "neighborhood": "Newport Beach",
+    "category": "community",
+    "lineup": [],
+    "price": "Free from shore",
+    "detail": "118th annual boat parade, 100+ decorated boats, nightly drone shows, holiday market at Marina Park.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/newport-beach-christmas-boat-parade"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Sara Bareilles: A New York Evening",
+    "date": "2026-12-16",
+    "start": null,
+    "venue": "Grammy Museum",
+    "neighborhood": "DTLA",
+    "category": "music",
+    "lineup": [
+      "Sara Bareilles"
+    ],
+    "price": null,
+    "detail": "Evening program at the Grammy Museum.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://grammymuseum.org/event/a-new-york-evening-with-sara-bareilles/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
       "near_home": true
     }
   },
@@ -2186,7 +2314,7 @@
     "lineup_genre": "Performance Art"
   },
   {
-    "title": "Cece Winans",
+    "title": "Christmas with CeCe Winans",
     "date": "2026-12-17",
     "start": "19:00",
     "venue": "Peacock Theater - LA",
@@ -2202,15 +2330,20 @@
         "url": "https://www.peacocktheater.com/"
       },
       {
+        "source": "editorial",
+        "url": "https://www.peacocktheater.com/events/detail/cecewinans121726"
+      },
+      {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFjS"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Holiday concert.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -2436,11 +2569,16 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/disney-presents-the-lion-king-touring-los-angeles-california-12-17-2026/event/0B00650BD7706DC3"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.ticketmaster.com/disney-presents-the-lion-king-touring-tickets/artist/820969?venueId=90160&"
       }
     ],
     "sources": [
       "webfetch",
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "* DELIVERY DELAY UNTIL SEPT 15 5:00P PM * Disabled seating is reserved for the exclusive use of the disabled patron and their companion. The purchase or use of disabled seating locations by non-disabled individuals is strictly prohibited and may result in ejection and/or for feiture of the ticket price.",
@@ -2876,14 +3014,19 @@
       {
         "source": "19hz",
         "url": "https://www.facebook.com/events/2046951906020131/"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.axs.com/events/1639842/kim-petras-tickets"
       }
     ],
     "sources": [
       "ticketmaster",
-      "19hz"
+      "19hz",
+      "editorial"
     ],
     "organizers": "Mixed Feelings",
-    "detail": null,
+    "detail": "Concert.",
     "image": "https://s1.ticketm.net/dam/a/523/cf7599c3-4dda-4a46-83b4-dd32d0dc8523_SOURCE",
     "price": "$169+",
     "ra_pick": false,
@@ -2955,14 +3098,19 @@
     ]
   },
   {
-    "title": "11th Annual Country Christmas",
+    "title": "11th Annual California Country Christmas",
     "date": "2026-12-17",
     "start": "18:30",
     "venue": "House of Blues Anaheim",
     "neighborhood": "Anaheim",
     "category": "Music",
     "genre": "Country",
-    "lineup": [],
+    "lineup": [
+      "Redneck Rodeo",
+      "Presley Tennant",
+      "Kylie Trout",
+      "MONARK"
+    ],
     "links": [
       {
         "source": "ticketmaster",
@@ -2970,12 +3118,13 @@
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "Bring an unwrapped toy valued at $10 or more for donation and receive a free ticket to the show! General Admission Standing Only. Age Restriction: This is an all-ages event. All guests, regardless of age, are required to have a ticket for entry. Doors: 6:30 PM FEATURED ARTISTS: Redneck Rodeo Presley Tennant Kyle Schuesler Jayden Secor Cassie B Steven Cortez Kayln Franklin Wall Brett Tomberlin…",
     "image": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-    "price": null,
+    "price": "$14 or free with unwrapped toy",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-10-13",
@@ -2987,7 +3136,9 @@
       ],
       "setting": [],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "far",
       "near_home": false
     },
@@ -3519,7 +3670,7 @@
     "url": "https://santamonica.harvelles.com/shows/396373",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -3544,7 +3695,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "Blues/Soul",
@@ -3570,7 +3722,7 @@
     "price": "$16.80-$39.20",
     "detail": "Please join us in celebrating the release of Shai Golan’s new album, Homecoming. Featuring new original music and an exciting new quartet!",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -4185,7 +4337,7 @@
     "detail": "At The Bardot (Avalon's upstairs room).",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -4666,7 +4818,7 @@
     "url": "https://tixr.com/e/217417",
     "detail": "Fourth annual edition.",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -4742,20 +4894,29 @@
     "neighborhood": "Historic Filipinotown",
     "category": "music",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "David Horvitz",
+      "Joseph Mosconi",
+      "Sophia Le Fraga"
+    ],
     "links": [
       {
         "source": "dice",
         "url": "https://dice.fm/event/6b188489f3bb360001c1100d"
+      },
+      {
+        "source": "editorial",
+        "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22"
       }
     ],
     "sources": [
-      "dice"
+      "dice",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Book launch with food-themed readings by artists and poets.",
     "image": "https://dice-media.imgix.net/attachments/2026-12-08/61ebb49c-7ae0-4c5e-8612-e5e136fb9264.jpg?rect=0%2C0%2C842%2C842",
-    "price": null,
+    "price": "Free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-09",
@@ -4767,7 +4928,9 @@
         "diy"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "eastside",
       "near_home": true
     }
@@ -5121,13 +5284,17 @@
         "source": "editorial",
         "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
         "label": "info"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.santamonicapier.org/sandycanelane"
       }
     ],
     "editorial_mentions": [
       "We Like LA"
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "other",
       "genre": [],
@@ -5138,7 +5305,10 @@
       ],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -5154,7 +5324,7 @@
     "lineup": [],
     "category": "community",
     "genre": null,
-    "price": "Free",
+    "price": "Free (RSVP recommended)",
     "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
     "detail": "Friends pitch single friends via slide decks, then a singles mixer; RSVP recommended.",
     "links": [
@@ -5162,24 +5332,32 @@
         "source": "editorial",
         "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/",
         "label": "info"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.pitch-a-friend.com/losangeles"
       }
     ],
     "editorial_mentions": [
       "We Like LA"
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "other",
       "genre": [],
       "setting": [],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "HSR Vol 2: Back, Back, Forth, & Forth",
@@ -5221,6 +5399,281 @@
         "tba-location"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-17",
+    "start": "14:00",
+    "venue": "Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "category": "arts",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$5 suggested donation",
+    "detail": "Working chocolate production line performance (Wed-Sat, 2-7pm, through Dec 26).",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Newport Beach Christmas Boat Parade",
+    "date": "2026-12-17",
+    "start": null,
+    "venue": "Newport Harbor (Marina Park)",
+    "neighborhood": "Newport Beach",
+    "category": "community",
+    "lineup": [],
+    "price": "Free from shore",
+    "detail": "118th annual boat parade, 100+ decorated boats, nightly drone shows, holiday market at Marina Park.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/newport-beach-christmas-boat-parade"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Las Posadas on Olvera Street",
+    "date": "2026-12-17",
+    "start": "18:30",
+    "venue": "Olvera Street",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [
+      "Grupo Rondalla del Sol"
+    ],
+    "price": "Free",
+    "detail": "Nightly Posadas (Dec 16-24): piñata 6:30pm, procession 7:15pm, free pan dulce and champurrado.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.olveraevents.com/olvera-street-las-posadas"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Jane Lynch's A Swingin' Little Christmas",
+    "date": "2026-12-17",
+    "start": "19:00",
+    "venue": "Blue Note LA",
+    "neighborhood": "Hollywood",
+    "category": "music",
+    "lineup": [
+      "Jane Lynch",
+      "Kate Flannery",
+      "Tim Davis",
+      "Tony Guerrero Quintet"
+    ],
+    "price": null,
+    "detail": "Holiday show; 7pm and 9:30pm sets.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.bluenotejazz.com/la/tm-event/jane-lynchs-a-swingin-little-christmas/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Disney on Ice",
+    "date": "2026-12-17",
+    "start": null,
+    "venue": "Crypto.com Arena",
+    "neighborhood": "DTLA",
+    "category": "general",
+    "lineup": [],
+    "price": null,
+    "detail": "Family holiday ice show.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.disneyonice.com/en-us/tickets/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Music With A Mission: Freebo & Alice Howe",
+    "date": "2026-12-17",
+    "start": "14:30",
+    "venue": "The Midnight Mission",
+    "neighborhood": "Skid Row",
+    "category": "music",
+    "lineup": [
+      "Freebo",
+      "Alice Howe"
+    ],
+    "price": "Free",
+    "detail": "Free folk/blues/Americana set in the Main Dining Room (2:30-4pm).",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "folk",
+        "blues"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Bushwick News Network Screening + Stand-Up",
+    "date": "2026-12-17",
+    "start": "20:30",
+    "venue": "Laugh Factory",
+    "neighborhood": "Hollywood",
+    "category": "comedy",
+    "lineup": [
+      "Nikki Glaser",
+      "Carmen Christopher",
+      "Jaqueline Blizzard",
+      "Bini Yamin",
+      "Dean Blizzard"
+    ],
+    "price": "$28.16",
+    "detail": "Web-series episode screening followed by live stand-up.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.laughfactory.com/clubs/hollywood/shows/2002761220724"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -5508,13 +5961,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-18-2026/event/090064BBE484EE0D"
+      },
+      {
+        "source": "editorial",
+        "url": "https://thekiaforum.com/event/gracie-abrams-5/"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Arena tour stop; Holly Humberstone opens.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -5768,15 +6226,20 @@
         "url": "https://www.peacocktheater.com/"
       },
       {
+        "source": "editorial",
+        "url": "https://www.axs.com/events/1536063/love-actually-in-concert-film-with-live-orchestra-tickets"
+      },
+      {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZF14"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Film screening with live orchestra playing Craig Armstrong's score.",
     "image": "https://s1.ticketm.net/dam/a/aee/862e521c-694d-4ef4-84c3-0fa9b91d1aee_TABLET_LANDSCAPE_LARGE_16_9.jpg",
     "price": null,
     "ra_pick": false,
@@ -5785,7 +6248,9 @@
     "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
-      "genre": [],
+      "genre": [
+        "classical"
+      ],
       "setting": [],
       "scale": "arena",
       "vibe": [],
@@ -5841,7 +6306,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 18)",
     "date": "2026-12-18",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -5893,7 +6358,8 @@
       "19hz",
       "webfetch:The Venice West",
       "The Venice West",
-      "venice-west"
+      "venice-west",
+      "editorial"
     ],
     "organizers": null,
     "genre": "house, nu-disco",
@@ -6302,7 +6768,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -6502,7 +6970,8 @@
     "genre": "Metal",
     "lineup": [
       "Faetooth",
-      "Glixen and Starling"
+      "Glixen",
+      "Starling"
     ],
     "links": [
       {
@@ -6524,10 +6993,11 @@
     ],
     "sources": [
       "goldenvoice",
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Doom metal bill.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -6562,19 +7032,24 @@
     "genre": "Dance",
     "lineup_genre": "Dance",
     "lineup": [
-      "Los Angeles Ballet Presents The Nutcracker"
+      "Los Angeles Ballet"
     ],
     "links": [
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-18-2026/event/09006548CBABEA86"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dolbytheatre.com/events/details/the_nutcracker_8"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "LA Ballet's Nutcracker, Dec 18-27, matinee and evening shows.",
     "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -6582,11 +7057,8 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-16",
     "tags": {
-      "type": "stage",
-      "genre": [
-        "dance",
-        "ballet"
-      ],
+      "type": "film",
+      "genre": [],
       "setting": [],
       "scale": "hall",
       "vibe": [],
@@ -7162,7 +7634,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -8001,7 +8475,7 @@
       "Sam First (Westchester)"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -8660,6 +9134,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "free",
         "free-rsvp"
@@ -10809,7 +11284,8 @@
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "Ages 21+ Welcome w/ Valid ID Doors: 8PM *All times are subject to change",
@@ -11106,6 +11582,463 @@
       "scale": null,
       "vibe": [],
       "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Stevie Wonder: Songs in the Key of Life 50th Anniversary",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Intuit Dome",
+    "neighborhood": "Inglewood",
+    "category": "music",
+    "lineup": [
+      "Stevie Wonder"
+    ],
+    "price": null,
+    "detail": "50th-anniversary Songs in the Key of Life show (LAist lists Fri and Sat).",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.stubhub.com/stevie-wonder-tickets/performer/10869"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "south-bay",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Nochebuena: A Christmas Spectacular",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "The Soraya",
+    "neighborhood": "Northridge",
+    "category": "music",
+    "lineup": [
+      "Ballet Folklórico de Los Ángeles",
+      "Aida Cuevas"
+    ],
+    "price": null,
+    "detail": "11th annual mariachi-infused holiday show celebrating regions of Mexico.",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://thesoraya.org/whats-on/en/nochebuena/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-18",
+    "start": "14:00",
+    "venue": "Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "category": "arts",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$5 suggested donation",
+    "detail": "Working chocolate production line performance (Wed-Sat, 2-7pm, through Dec 26).",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Newport Beach Christmas Boat Parade",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Newport Harbor (Marina Park)",
+    "neighborhood": "Newport Beach",
+    "category": "community",
+    "lineup": [],
+    "price": "Free from shore",
+    "detail": "118th annual boat parade, 100+ decorated boats, nightly drone shows, holiday market at Marina Park.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/newport-beach-christmas-boat-parade"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Las Posadas on Olvera Street",
+    "date": "2026-12-18",
+    "start": "18:30",
+    "venue": "Olvera Street",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [
+      "Grupo Rondalla del Sol"
+    ],
+    "price": "Free",
+    "detail": "Nightly Posadas (Dec 16-24): piñata 6:30pm, procession 7:15pm, free pan dulce and champurrado.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.olveraevents.com/olvera-street-las-posadas"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Jane Lynch's A Swingin' Little Christmas",
+    "date": "2026-12-18",
+    "start": "19:00",
+    "venue": "Blue Note LA",
+    "neighborhood": "Hollywood",
+    "category": "music",
+    "lineup": [
+      "Jane Lynch",
+      "Kate Flannery",
+      "Tim Davis",
+      "Tony Guerrero Quintet"
+    ],
+    "price": null,
+    "detail": "Holiday show; 7pm and 9:30pm sets.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.bluenotejazz.com/la/tm-event/jane-lynchs-a-swingin-little-christmas/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Minaret Winter Jazz Festival: Closing Night",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Lodge Room",
+    "neighborhood": "Highland Park",
+    "category": "music",
+    "lineup": [
+      "Knower"
+    ],
+    "price": null,
+    "detail": "Fourth annual festival closes with Knower.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.minaretrecords.com/shows"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [],
+      "scale": "room",
+      "vibe": [
+        "festival"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Present Past 2026: The Devils",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Academy Museum",
+    "neighborhood": "Miracle Mile",
+    "category": "film",
+    "lineup": [],
+    "price": null,
+    "detail": "Restoration/preservation screening series.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.academymuseum.org/programs/series/present-past-2026"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema",
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Disney on Ice",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Crypto.com Arena",
+    "neighborhood": "DTLA",
+    "category": "general",
+    "lineup": [],
+    "price": null,
+    "detail": "Family holiday ice show.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.disneyonice.com/en-us/tickets/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Studio Ghibli Fest",
+    "date": "2026-12-18",
+    "start": null,
+    "venue": "Fine Arts Theatre",
+    "neighborhood": "Beverly Hills",
+    "category": "film",
+    "lineup": [],
+    "price": "$20",
+    "detail": "Retrospective of all 22 Ghibli features opens; runs through Jan 10, showtimes vary.",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.japanhousela.com/events/studio-ghibli-movie-screenings-japanese-animation-hayao-miyazaki-gkids/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "film",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Bollman House Winter Wonderland",
+    "date": "2026-12-18",
+    "start": "18:30",
+    "venue": "Henry O. Bollman House",
+    "neighborhood": "Hollywood",
+    "category": "arts",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Holiday projection mapping on the historic facade, sidewalk viewing (6:30-8pm).",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Murder Mystery Holiday Dinner Party: Dead as a Doornail",
+    "date": "2026-12-18",
+    "start": "18:30",
+    "venue": "Redondo Beach Historic Library",
+    "neighborhood": "Redondo Beach",
+    "category": "theater",
+    "lineup": [],
+    "price": "$81.88",
+    "detail": "Interactive murder-mystery dinner.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.eventbrite.com/e/murder-mystery-holiday-dinner-party-dead-as-a-doornail-tickets-2004327594791"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "stage",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "south-bay",
       "near_home": false
     }
   },
@@ -11448,13 +12381,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-19-2026/event/090064BBE48FEE25"
+      },
+      {
+        "source": "editorial",
+        "url": "https://thekiaforum.com/event/gracie-abrams-5/"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Arena tour stop; Holly Humberstone opens.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -11567,18 +12505,24 @@
     "category": "Music",
     "genre": "Pop",
     "lineup": [
-      "Dub Club",
       "Keith and Tex",
-      "Keith Poppin"
+      "Keith Poppin",
+      "Soul Syndicate",
+      "Ocean 11"
     ],
     "links": [
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/dub-club-presents-keith-and-tex-los-angeles-california-12-19-2026/event/0900649DB04BD88A"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.ticketmaster.com/event/0900649DB04BD88A"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "Keep up to date with all our upcoming events by visiting The Echo's social media and website. @theechola theecho.com Entry for the Echoplex will be located at: 1154 Glendale Blvd, Los Angeles, CA 90026",
@@ -11590,6 +12534,7 @@
     "tags": {
       "type": "live-music",
       "genre": [
+        "funk-soul",
         "pop"
       ],
       "setting": [],
@@ -11629,10 +12574,11 @@
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Final show of the Home on the Range Tour.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -11728,7 +12674,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -11775,7 +12721,7 @@
     "source": "webfetch",
     "title": "Satin Jackets (Dec 19)",
     "date": "2026-12-19",
-    "start": "10:30pm-2:30am",
+    "start": "22:30",
     "venue": "The Venice West",
     "neighborhood": "Venice",
     "lineup": [
@@ -12236,10 +13182,15 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/stevie-wonder-songs-in-the-key-inglewood-california-12-19-2026/event/09006524823041CB"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.ticketmaster.com/stevie-wonder-songs-in-the-key-of-life-performances-50th-anniversary-inglewood-12-19-2026/event/09006524823041CB"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "What You Need To Know As tickets for this event sell out, Verified Resale tickets may be available. Resale tickets, marked as pink dots on the map, are not affiliated with the artist. They are priced by individual sellers who keep the profit, and these prices may exceed face value. Every Verified Resale ticket on Ticketmaster is authenticated so you can trust you'll get in, unlike other sites.…",
@@ -12793,7 +13744,7 @@
     "genre": "Dance",
     "lineup_genre": "Dance",
     "lineup": [
-      "Los Angeles Ballet Presents The Nutcracker"
+      "Los Angeles Ballet"
     ],
     "links": [
       {
@@ -12803,13 +13754,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-19-2026/event/09006548CBB0EA91"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dolbytheatre.com/events/details/the_nutcracker_8"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "LA Ballet's Nutcracker, Dec 18-27, matinee and evening shows.",
     "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -12817,11 +13773,8 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-16",
     "tags": {
-      "type": "stage",
-      "genre": [
-        "dance",
-        "ballet"
-      ],
+      "type": "film",
+      "genre": [],
       "setting": [],
       "scale": "hall",
       "vibe": [],
@@ -13208,7 +14161,9 @@
         "club"
       ],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -14287,19 +15242,24 @@
       {
         "source": "dice",
         "url": "https://dice.fm/event/6afcc86b62e32800016ccf9f"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dice.fm/event/aab3ad-road-dog-booking-presents-the-22nd-annual-bowiemas-19th-dec-gold-diggers-los-angeles-tickets"
       }
     ],
     "sources": [
-      "dice"
+      "dice",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Bowie-themed holiday party with live performances, drag and go-go dancers.",
     "image": "https://dice-media.imgix.net/attachments/2026-11-19/4fe443d7-2b22-4b45-84e5-d6574987dfef.jpg?rect=0%2C0%2C1080%2C1080",
     "price": "$25.75",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -14307,11 +15267,12 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "drag"
+      ],
       "region": "eastside",
       "near_home": true
     },
-    "status": "unlisted",
     "updated_at": "2026-12-09",
     "changed_fields": [
       "status"
@@ -14489,7 +15450,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -14576,7 +15537,7 @@
     "url": "https://santamonica.harvelles.com/events/147829",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -14608,7 +15569,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "Blues/Soul",
@@ -15053,23 +16015,38 @@
     "price": "Free",
     "image": null,
     "url": "https://www.timeout.com/los-angeles/shopping/holiday-markets-in-los-angeles",
-    "detail": "Holiday market on three Saturdays (Dec 5, 12, 19), 2-8pm.",
+    "detail": "Final of three Saturday-evening outdoor holiday markets with local makers.",
     "editorial_mentions": [
       "Time Out LA"
     ],
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "market",
       "genre": [],
-      "setting": [],
+      "setting": [
+        "outdoor"
+      ],
       "scale": null,
       "vibe": [
         "free"
       ],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/the-chocolate-dispensary-holiday-market"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -15101,12 +16078,15 @@
   },
   {
     "source": "editorial",
-    "title": "Holiday Sing-Along",
+    "title": "Celebrating Christmas with Le Concert d'Astrée",
     "date": "2026-12-19",
-    "start": null,
+    "start": "11:30",
     "venue": "Walt Disney Concert Hall",
     "neighborhood": "DTLA",
-    "lineup": [],
+    "lineup": [
+      "LA Phil",
+      "Le Concert d'Astrée"
+    ],
     "category": "music",
     "price": null,
     "image": null,
@@ -15118,7 +16098,7 @@
       "Discover LA"
     ],
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -15127,7 +16107,24 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.laphil.com/events/instances/eyd6hv8a/2026-12-19/holiday-sing-along-2026"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.laphil.com/events/instances/s5fpmdw4/2026-12-19/celebrating-christmas-with-le-concert-d-astree"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Old World Holiday Candelight Concert Series",
@@ -15335,7 +16332,7 @@
     "detail": "Tagged: grateful dead, jerry garcia, jerry garcia band",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -15494,6 +16491,7 @@
       ],
       "scale": "bar",
       "vibe": [
+        "afterhours",
         "free"
       ],
       "region": "dtla",
@@ -17823,6 +18821,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -17942,7 +18941,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "stage",
       "genre": [],
@@ -17951,7 +18950,11 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "editorial",
@@ -18102,24 +19105,389 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
-    "title": "SUBMISSION EVENTS PRESENTS \" MARVEL VS DC\"  ( AVENGERS DOOMSDAY EDITION)",
+    "title": "Nochebuena: A Christmas Spectacular",
     "date": "2026-12-19",
-    "start": "2026-12-19T22:00:00-05:00",
-    "end": "2026-12-20T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready for an epic showdown as Avengers and Doomsday clash in the ultimate Marvel vs DC battle!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199180642%2F133060900643%2F1%2Foriginal.20261204-042312?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8b27f86de2be8b29256b08d98d49ee31",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-marvel-vs-dc-avengers-doomsday-edition-tickets-2005947912204",
+    "start": null,
+    "venue": "The Soraya",
+    "neighborhood": "Northridge",
+    "category": "music",
+    "lineup": [
+      "Ballet Folklórico de Los Ángeles",
+      "Aida Cuevas"
+    ],
+    "price": null,
+    "detail": "11th annual mariachi-infused holiday show celebrating regions of Mexico.",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://thesoraya.org/whats-on/en/nochebuena/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-19",
+    "start": "14:00",
+    "venue": "Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "category": "arts",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$5 suggested donation",
+    "detail": "Working chocolate production line performance (Wed-Sat, 2-7pm, through Dec 26).",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Newport Beach Christmas Boat Parade",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Newport Harbor (Marina Park)",
+    "neighborhood": "Newport Beach",
+    "category": "community",
+    "lineup": [],
+    "price": "Free from shore",
+    "detail": "118th annual boat parade, 100+ decorated boats, nightly drone shows, holiday market at Marina Park.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/newport-beach-christmas-boat-parade"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Las Posadas on Olvera Street",
+    "date": "2026-12-19",
+    "start": "18:30",
+    "venue": "Olvera Street",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [
+      "Grupo Rondalla del Sol"
+    ],
+    "price": "Free",
+    "detail": "Nightly Posadas (Dec 16-24): piñata 6:30pm, procession 7:15pm, free pan dulce and champurrado.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.olveraevents.com/olvera-street-las-posadas"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Present Past 2026: La Dérive / In Which Annie Gives It Those Ones",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Academy Museum",
+    "neighborhood": "Miracle Mile",
+    "category": "film",
+    "lineup": [],
+    "price": null,
+    "detail": "Restoration/preservation screening series.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.academymuseum.org/programs/series/present-past-2026"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema",
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Maurice Prom",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Los Globos",
+    "neighborhood": "Silver Lake",
+    "category": "nightlife",
+    "lineup": [],
+    "price": null,
+    "detail": "hiNRG '80s gay disco party; half of proceeds benefit Baby Gay; may sell out.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "queer"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Disney on Ice",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Crypto.com Arena",
+    "neighborhood": "DTLA",
+    "category": "general",
+    "lineup": [],
+    "price": null,
+    "detail": "Family holiday ice show.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.disneyonice.com/en-us/tickets/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Bollman House Winter Wonderland",
+    "date": "2026-12-19",
+    "start": "18:30",
+    "venue": "Henry O. Bollman House",
+    "neighborhood": "Hollywood",
+    "category": "arts",
+    "lineup": [],
+    "price": "Free",
+    "detail": "Holiday projection mapping on the historic facade, sidewalk viewing (6:30-8pm).",
+    "editorial_mentions": [
+      "We Like LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-14-2026-to-12-18-2026/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Ana Gasteyer with Long Beach Symphony: Sugar and Booze",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Long Beach Symphony",
+    "neighborhood": "Long Beach",
+    "category": "music",
+    "lineup": [
+      "Ana Gasteyer",
+      "Long Beach Symphony"
+    ],
+    "price": null,
+    "detail": "Holiday pops concert.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://longbeachsymphony.org/concerts-events/sugar-and-booze/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "classical"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "south-bay",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Inland Pacific Ballet: The Nutcracker",
+    "date": "2026-12-19",
+    "start": null,
+    "venue": "Bridges Auditorium, Pomona College",
+    "neighborhood": "Claremont",
+    "category": "theater",
+    "lineup": [
+      "Inland Pacific Ballet"
+    ],
+    "price": null,
+    "detail": "Holiday Nutcracker performances.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "stage",
+      "genre": [
+        "ballet"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "The Hot Sardines",
@@ -18228,13 +19596,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-20-2026/event/090064BBE49DEE4D"
+      },
+      {
+        "source": "editorial",
+        "url": "https://thekiaforum.com/event/gracie-abrams-5/"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Arena tour stop; Holly Humberstone opens.",
     "price": null,
     "ra_pick": false,
     "afterhours": false,
@@ -18625,7 +19998,7 @@
     "genre": "Dance",
     "lineup_genre": "Dance",
     "lineup": [
-      "Los Angeles Ballet Presents The Nutcracker"
+      "Los Angeles Ballet"
     ],
     "links": [
       {
@@ -18635,13 +20008,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-20-2026/event/09006548CBB5EA9D"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dolbytheatre.com/events/details/the_nutcracker_8"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "LA Ballet's Nutcracker, Dec 18-27, matinee and evening shows.",
     "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -18649,11 +20027,8 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-16",
     "tags": {
-      "type": "stage",
-      "genre": [
-        "dance",
-        "ballet"
-      ],
+      "type": "film",
+      "genre": [],
       "setting": [],
       "scale": "hall",
       "vibe": [],
@@ -19055,7 +20430,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -19063,7 +20439,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -19311,26 +20687,34 @@
     }
   },
   {
-    "title": "L.A. County Holiday Celebration",
+    "title": "67th L.A. County Holiday Celebration",
     "date": "2026-12-20",
     "start": "11:00",
     "venue": "Dorothy Chandler Pavilion",
     "neighborhood": "DTLA",
     "category": "electronic",
     "genre": null,
-    "lineup": [],
+    "lineup": [
+      "AGBU LA Choir",
+      "Julian Torres y Mariachi Cenzontle"
+    ],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2593189"
+      },
+      {
+        "source": "editorial",
+        "url": "https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
-    "price": null,
+    "detail": "Free holiday variety show, a dozen music and dance ensembles; two 90-minute performances.",
+    "price": "Free (reservation required)",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-25",
@@ -19343,7 +20727,8 @@
       "setting": [],
       "scale": "hall",
       "vibe": [
-        "day-party"
+        "day-party",
+        "free"
       ],
       "region": "dtla",
       "near_home": true
@@ -20935,6 +22320,442 @@
     }
   },
   {
+    "title": "The Great Messiah Sing-Along",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "Walt Disney Concert Hall",
+    "neighborhood": "DTLA",
+    "category": "music",
+    "lineup": [
+      "Los Angeles Master Chorale",
+      "Grant Gershon"
+    ],
+    "price": null,
+    "detail": "Audience sings Handel's Messiah as chorus with the LA Master Chorale.",
+    "editorial_mentions": [
+      "Time Out LA",
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://tickets.lamasterchorale.org/7312/7330"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [],
+      "scale": "hall",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Nochebuena: A Christmas Spectacular",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "The Soraya",
+    "neighborhood": "Northridge",
+    "category": "music",
+    "lineup": [
+      "Ballet Folklórico de Los Ángeles",
+      "Aida Cuevas"
+    ],
+    "price": null,
+    "detail": "11th annual mariachi-infused holiday show celebrating regions of Mexico.",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://thesoraya.org/whats-on/en/nochebuena/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "latin"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Newport Beach Christmas Boat Parade",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "Newport Harbor (Marina Park)",
+    "neighborhood": "Newport Beach",
+    "category": "community",
+    "lineup": [],
+    "price": "Free from shore",
+    "detail": "118th annual boat parade, 100+ decorated boats, nightly drone shows, holiday market at Marina Park.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/newport-beach-christmas-boat-parade"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Smorgasburg LA (final Sunday of season)",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "ROW DTLA",
+    "neighborhood": "Arts District",
+    "category": "food-drink",
+    "lineup": [
+      "Black Almond BBQ",
+      "Casa de Lola",
+      "Kreung LA",
+      "Lindfors Farms",
+      "Sweet Lady Jane"
+    ],
+    "price": null,
+    "detail": "Weekly Sunday food market; Dec 20 is the last date.",
+    "editorial_mentions": [
+      "Time Out LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-los-angeles-the-weeks-best-events"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "market",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Las Posadas on Olvera Street",
+    "date": "2026-12-20",
+    "start": "18:30",
+    "venue": "Olvera Street",
+    "neighborhood": "DTLA",
+    "category": "community",
+    "lineup": [
+      "Grupo Rondalla del Sol"
+    ],
+    "price": "Free",
+    "detail": "Nightly Posadas (Dec 16-24): piñata 6:30pm, procession 7:15pm, free pan dulce and champurrado.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.olveraevents.com/olvera-street-las-posadas"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Present Past 2026: The Sign of the Cross",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "Academy Museum",
+    "neighborhood": "Miracle Mile",
+    "category": "film",
+    "lineup": [],
+    "price": null,
+    "detail": "Restoration/preservation screening series.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.academymuseum.org/programs/series/present-past-2026"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema",
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "LA Chamber Orchestra: Bach's Christmas Oratorio",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "The Wallis",
+    "neighborhood": "Beverly Hills",
+    "category": "music",
+    "lineup": [
+      "Los Angeles Chamber Orchestra",
+      "Los Angeles Master Chorale singers"
+    ],
+    "price": null,
+    "detail": "Bach's Christmas Oratorio with LA Master Chorale singers.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://thewallis.org/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "classical"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Disney on Ice",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "Crypto.com Arena",
+    "neighborhood": "DTLA",
+    "category": "general",
+    "lineup": [],
+    "price": null,
+    "detail": "Family holiday ice show.",
+    "editorial_mentions": [
+      "Discover LA"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.disneyonice.com/en-us/tickets/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": "arena",
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Jazz Sunday: Corbin Jones' Big Band",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "The Mint",
+    "neighborhood": "Mid-City",
+    "category": "music",
+    "lineup": [
+      "Corbin Jones' Big Band",
+      "Kevin Kanner"
+    ],
+    "price": null,
+    "detail": "Sunday big-band jazz.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://themintla.com/listing/jazz-sunday-corbin-jones-big-band-kevin-kanner-jazz/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "A Eulogy for Jane Doe",
+    "date": "2026-12-20",
+    "start": "17:00",
+    "venue": "The Pickle Factory at Frogtown Creative",
+    "neighborhood": "Frogtown",
+    "category": "arts",
+    "lineup": [
+      "Cathy Linh Che",
+      "Xochitl-Julisa Bermejo",
+      "Michelle Peñaloza",
+      "Marla Kavanaugh",
+      "Geneviève Gros-Louis"
+    ],
+    "price": "Free",
+    "detail": "Readings and music honoring women lost to femicide and homelessness.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://eulogyforjanedoe.com"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Inland Pacific Ballet: The Nutcracker",
+    "date": "2026-12-20",
+    "start": null,
+    "venue": "Bridges Auditorium, Pomona College",
+    "neighborhood": "Claremont",
+    "category": "theater",
+    "lineup": [
+      "Inland Pacific Ballet"
+    ],
+    "price": null,
+    "detail": "Holiday Nutcracker performances.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "stage",
+      "genre": [
+        "ballet"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
     "title": "Drag Show: \"Wild Wednesdays\" @ Hamburger Mary's Long Beach",
     "date": "2026-12-23",
     "start": "19:30",
@@ -21314,7 +23135,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:00 PM. 2 drink minimum. 21+.",
@@ -21322,7 +23144,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -21441,7 +23263,7 @@
     "detail": "Los Angeles pianist, composer, and singer songwriter Alec Schulman brings a distinctive voice to jazz, blending lyrical improvisation with deeply personal storytelling.",
     "url": "https://www.samfirstbar.com/events/alec-schulman-quartet-with-katisse-buckingham-jermaine-paul-myles-martin",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -22058,7 +23880,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/mayer-hawthorne-dj-set--217017",
     "detail": "DJ set.",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "club",
       "genre": [
@@ -22219,6 +24041,46 @@
       "vibe": [
         "afterhours"
       ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Paul McCarthy's Chocolate Factory",
+    "date": "2026-12-23",
+    "start": "14:00",
+    "venue": "Performance Art Museum",
+    "neighborhood": "Chinatown",
+    "category": "arts",
+    "lineup": [
+      "Paul McCarthy"
+    ],
+    "price": "$5 suggested donation",
+    "detail": "Working chocolate production line performance (Wed-Sat, 2-7pm, through Dec 26).",
+    "editorial_mentions": [
+      "Time Out LA",
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "gallery"
+      ],
+      "scale": null,
+      "vibe": [],
       "region": "dtla",
       "near_home": true
     }
@@ -22466,7 +24328,7 @@
     "genre": "Dance",
     "lineup_genre": "Dance",
     "lineup": [
-      "Los Angeles Ballet Presents The Nutcracker"
+      "Los Angeles Ballet"
     ],
     "links": [
       {
@@ -22480,13 +24342,18 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-the-nutcracker-sensory-hollywood-california-12-26-2026/event/09006548CBC4EACD"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dolbytheatre.com/events/details/the_nutcracker_8"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "LA Ballet's Nutcracker, Dec 18-27, matinee and evening shows.",
     "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -22494,11 +24361,8 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-16",
     "tags": {
-      "type": "stage",
-      "genre": [
-        "dance",
-        "ballet"
-      ],
+      "type": "film",
+      "genre": [],
       "setting": [],
       "scale": "hall",
       "vibe": [],
@@ -22913,6 +24777,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -23450,7 +25315,7 @@
     "detail": "Tagged: grateful dead, jerry garcia, jerry garcia band",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -23565,7 +25430,8 @@
     "sources": [
       "webfetch",
       "harvelles",
-      "Harvelle's"
+      "Harvelle's",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "21+, 2-drink minimum; doors 8pm",
@@ -23573,7 +25439,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -24319,7 +26185,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -24327,7 +26194,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -24961,7 +26828,7 @@
     "detail": "An Allman Brothers Revival",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -25004,7 +26871,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -25012,7 +26880,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -25099,6 +26967,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -25263,7 +27132,7 @@
     "url": "https://www.samfirstbar.com/events/tuesday-happenings-hosted-by-devin-daniels-23",
     "detail": "Devin Daniels, one of the most unique and exciting voices from LA’s thriving creative music scene, leads tonight's \"Happenings\". House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -25618,6 +27487,41 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "title": "Equestfest",
+    "date": "2026-12-29",
+    "start": null,
+    "venue": "Los Angeles Equestrian Center",
+    "neighborhood": null,
+    "category": "community",
+    "lineup": [],
+    "price": null,
+    "detail": "Meet the Rose Parade horses.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/events/equestfest"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -26089,7 +27993,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:00 PM. 2 drink minimum. 21+.",
@@ -26097,7 +28002,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26263,7 +28168,7 @@
     "url": "https://www.samfirstbar.com/events/joshua-wellington-wong-free-play-album-release-with-devin-daniels-matt-stubbs-jermaine-paul-angelo-velasquez",
     "detail": "Debut album release for LA pianist/composer Joshua Wellington Wong (venue note: doors 6pm, sets ~7:30 and 9:30pm)",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -26656,7 +28561,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28051,7 +29956,9 @@
       ],
       "setting": [],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -28802,7 +30709,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -28810,7 +30718,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -28866,7 +30774,9 @@
         "warehouse"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -29440,6 +31350,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "18+"
       ],
@@ -30508,7 +32419,7 @@
     "url": "https://tixr.com/e/217418",
     "detail": "No Doubt tribute, New Year's Eve",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -31588,7 +33499,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199098979%2F2542998854221%2F1%2Foriginal.20261202-232736?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.511&fp-y=0.987&s=0d3286fdaba9e94b7c6fa32e3ae9d546",
     "url": "https://www.eventbrite.com/e/new-years-eve-party-2027-y2k27-millennium-meltdown-tickets-2004739899004",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "source": "eventbrite",
@@ -31608,47 +33528,51 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199302773%2F2952559872361%2F1%2Foriginal.20261206-232618?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=4382a096c303d7188febefc20d566305",
     "url": "https://www.eventbrite.com/e/casa-de-onda-new-years-eve-party-costa-mesa-tickets-2004205227788",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "far",
+      "near_home": false
+    }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
-    "title": "The Hustle: A 70's Disco NEW YEAR'S EVE [Palm Springs]",
+    "title": "NOOR's 2027 NYE Party",
     "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "electronic",
-    "price_min": "25.67",
-    "detail": "2 Parties in 1 as The Hustle and Daft Disko collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
-    "url": "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
+    "start": null,
+    "venue": "NOOR",
+    "neighborhood": null,
+    "category": "nightlife",
+    "lineup": [],
+    "price": null,
+    "detail": "New Year's Eve party.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://laist.com/events/noors-2027-nye-party"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "title": "Daft Disko: NEW YEAR'S EVE [Palm Springs]",
-    "date": "2026-12-31",
-    "start": "2026-12-31T21:00:00-08:00",
-    "end": "2027-01-01",
-    "venue": "The Saguaro Palm Springs",
-    "neighborhood": "Palm Springs",
-    "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "31.58",
-    "detail": "2 Parties in 1 as Daft Disko & The Hustle collide in Palm Spring this New Year's Eve!",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197728665%2F290918113901%2F1%2Foriginal.20261110-232946?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b1295d23a674734d6cf24d03511c27d1",
-    "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-palm-springs-tickets-2004687152237",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -32259,7 +34183,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -32344,7 +34270,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -32437,7 +34365,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -32705,12 +34635,13 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "price": null,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -33286,6 +35217,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set"
       ],
       "region": null,
@@ -33487,7 +35419,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-198443",
     "detail": "Live show at The Venice West (former Witzend); funk/soul/jam/Americana room, tickets via Tixr.",
     "first_seen": "2026-07-31",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -34320,7 +36252,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -34899,7 +36833,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "eastside",
       "near_home": false
     },
@@ -34909,7 +36845,8 @@
     "source": "webfetch",
     "sources": [
       "webfetch",
-      "Harvelle's"
+      "Harvelle's",
+      "Harvelle's (Santa Monica)"
     ],
     "title": "Alligator Beach 'New Orleans Funk Party'",
     "date": "2027-01-02",
@@ -34925,7 +36862,7 @@
     "url": "https://santamonica.harvelles.com/events/149258",
     "detail": null,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -34938,7 +36875,17 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://santamonica.harvelles.com/events/149258"
+      }
+    ],
+    "organizers": null,
+    "genre": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "source": "webfetch",
@@ -36456,7 +38403,7 @@
     "url": "https://santamonica.harvelles.com/events/147831",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -36488,7 +38435,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -37157,7 +39105,7 @@
     "url": "https://santamonica.harvelles.com/events/147845",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -37189,7 +39137,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "karaoke",
@@ -37212,7 +39161,7 @@
     "url": "https://www.samfirstbar.com/events/jenny-scheinmans-all-species-parade-album-release-concert-2nd-set-live-radio-broadcast-on-kjazz-88-1-fm",
     "detail": "Named Violinist of the Year in the 2025 DownBeat Critics Poll, she has released twelve albums of original music. Her latest project, One Hundred Years Today, explores her family's history through moving compositions inspired by love, resilience, and the power of music across generations.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -37422,7 +39371,7 @@
     "url": "https://tixr.com/e/217740",
     "detail": null,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -37476,6 +39425,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "free",
         "free-rsvp"
@@ -37983,10 +39933,10 @@
       "McCabe's Guitar Shop",
       "mccabes"
     ],
-    "detail": null,
+    "detail": "Sold out per venue calendar",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -37996,7 +39946,9 @@
         "bar"
       ],
       "scale": "bar",
-      "vibe": [],
+      "vibe": [
+        "sold-out"
+      ],
       "region": "westside",
       "near_home": false
     },
@@ -38026,7 +39978,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": null,
@@ -38034,7 +39987,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -38197,7 +40150,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -38344,7 +40297,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -39560,7 +41513,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/live-forever-tribute-to-oasis-215093",
     "detail": "Late show (10:30pm).",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -39983,6 +41936,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "all-night-set",
         "18+"
       ],
@@ -40331,7 +42285,7 @@
       "Sam First (Westchester)"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "other",
       "genre": [],
@@ -40843,7 +42797,7 @@
     "start": "2027-01-09T23:00:00-08:00",
     "end": "2027-01-10T05:00:00-08:00",
     "venue": "DTLA",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "DTLA",
     "address": "1625 Trinity St, Los Angeles, CA 90015",
     "lat": null,
     "lng": null,
@@ -40853,7 +42807,16 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881742%2F133060900643%2F1%2Foriginal.20261216-034536?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3221642bbf62ff17507b4208f5033b5b",
     "url": "https://www.eventbrite.com/e/nachturnal-events-presents-hexx-tickets-2006906409094",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "title": "AJ McLean of Backstreet Boys",
@@ -41107,7 +43070,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -41183,7 +43146,7 @@
     "url": "https://santamonica.harvelles.com/events/147832",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -41215,7 +43178,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -41485,12 +43449,12 @@
   {
     "title": "Rose Bowl Flea Market January 10, 2026",
     "date": "2027-01-10",
-    "start": "2027-01-10T05:00:00-08:00",
+    "start": "09:00",
     "venue": "Rose Bowl Stadium, Pasadena",
     "neighborhood": "Pasadena",
     "category": "flea",
     "genre": null,
-    "lineup": null,
+    "lineup": [],
     "links": [
       {
         "source": "recurring",
@@ -41516,7 +43480,11 @@
       "region": "valley",
       "near_home": false
     },
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1020579583%2F2425515024101%2F1%2Foriginal.20250430-222709?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=37f040bb709571a349c9855b321d2807"
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1020579583%2F2425515024101%2F1%2Foriginal.20250430-222709?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=37f040bb709571a349c9855b321d2807",
+    "updated_at": "2026-12-16",
+    "changed_fields": [
+      "start"
+    ]
   },
   {
     "title": "Silverlake Flea",
@@ -42959,6 +44927,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
@@ -43033,7 +45002,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -43448,7 +45417,7 @@
     "detail": "Music from the latest LADO B album. Doors 6:00 PM; music around 7:30 PM & 9:30 PM",
     "price": null,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -44372,7 +46341,7 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -44383,7 +46352,10 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "The TRL Party",
@@ -45122,7 +47094,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -46093,7 +48065,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -46461,19 +48433,24 @@
     "genre": "Dance",
     "lineup_genre": "Dance",
     "lineup": [
-      "Los Angeles Ballet Presents The Nutcracker"
+      "Los Angeles Ballet"
     ],
     "links": [
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/los-angeles-ballet-presents-the-nutcracker-hollywood-california-12-27-2026/event/09006548CBC8EAE1"
+      },
+      {
+        "source": "editorial",
+        "url": "https://dolbytheatre.com/events/details/the_nutcracker_8"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "LA Ballet's Nutcracker, Dec 18-27, matinee and evening shows.",
     "image": "https://s1.ticketm.net/dam/a/e1b/c69c19db-6190-435a-b3ff-4db8473d6e1b_SOURCE",
     "price": null,
     "ra_pick": false,
@@ -46481,14 +48458,13 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-12-16",
     "tags": {
-      "type": "stage",
-      "genre": [
-        "dance",
-        "ballet"
-      ],
+      "type": "film",
+      "genre": [],
       "setting": [],
       "scale": "hall",
-      "vibe": [],
+      "vibe": [
+        "matinee"
+      ],
       "region": "hollywood",
       "near_home": false
     }
@@ -46643,7 +48619,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -46651,7 +48628,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47216,7 +49193,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/salsa-vinyls-brunch-216745",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -47737,6 +49714,45 @@
     }
   },
   {
+    "title": "ROCK LEGENDS REIMAGINED: LED ZEPPELIN IN JAZZ",
+    "date": "2026-12-27",
+    "start": "20:00",
+    "venue": "The Venice West",
+    "neighborhood": "Venice",
+    "category": "music",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/rock-legends-reimagined-led-zeppelin-in-jazz-214256"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
+    "detail": null,
+    "price": null,
+    "source": "webfetch",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz",
+        "rock"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
     "date": "2027-01-12",
     "start": "19:00",
@@ -47925,7 +49941,7 @@
     "url": "https://santamonica.harvelles.com/events/147842",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -48518,7 +50534,7 @@
     "url": "https://santamonica.harvelles.com/events/147846",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -48550,7 +50566,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "karaoke",
@@ -48663,7 +50680,7 @@
     "detail": "NYC-based bassist blending Scandinavian influences with contemporary New York sounds.",
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -49423,12 +51440,13 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "detail": "Listing 9:30pm; description says showtime 10pm sharp; VIP seats reserved, GA first come",
     "price": "$30/$40/$45/$50 advance",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50141,7 +52159,7 @@
     "detail": "Listed as Sold Out on the McCabe's concerts page",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50352,7 +52370,7 @@
     "url": "https://santamonica.harvelles.com/events/147833",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -50384,7 +52402,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -51140,7 +53159,7 @@
     "url": "https://santamonica.harvelles.com/events/147847",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -51172,7 +53191,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "karaoke",
@@ -51419,6 +53439,48 @@
       ],
       "setting": [
         "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "date": "2027-01-20",
+    "start": null,
+    "venue": "Sam First (Westchester)",
+    "neighborhood": "Westchester",
+    "category": "music",
+    "genre": "jazz",
+    "lineup": [
+      "Larry Goldings",
+      "Peter Bernstein",
+      "Bill Stewart"
+    ],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.samfirstbar.com/events/larry-goldings-peter-bernstein-bill-stewart-organ-trio-8"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Sam First (Westchester)"
+    ],
+    "detail": null,
+    "price": null,
+    "source": "webfetch",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [
+        "jazz"
+      ],
+      "setting": [
+        "listening-bar"
       ],
       "scale": "bar",
       "vibe": [],
@@ -52080,7 +54142,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-1-21--216038",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -55998,7 +58060,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -56079,7 +58141,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/dead-by-midnight-212498",
     "detail": null,
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -56573,6 +58635,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "hollywood",
@@ -56902,26 +58965,6 @@
     }
   },
   {
-    "source": "eventbrite",
-    "id": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "title": "SUBMISSION EVENTS PRESENTS \" WALK THE PLANK\"",
-    "date": "2027-01-23",
-    "start": "2027-01-23T22:00:00-05:00",
-    "end": "2027-01-24T04:00:00-05:00",
-    "venue": "Goldfinger Club | Sunrise",
-    "neighborhood": "Sunrise",
-    "address": "3801 North University Drive, Sunrise, FL 33351",
-    "lat": null,
-    "lng": null,
-    "category": "general",
-    "price_min": "24.8",
-    "detail": "Get ready to dive into adventure and take the ultimate risk with Walk the Plank, brought to you by Submission Events.",
-    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199274992%2F133060900643%2F1%2Foriginal.20261206-073529?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=550356698b3e95aa55aaf427f83908f2",
-    "url": "https://www.eventbrite.com/e/submission-events-presents-walk-the-plank-tickets-2006019072045",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
     "date": "2027-01-24",
     "start": "19:00",
@@ -57193,7 +59236,7 @@
     "url": "https://santamonica.harvelles.com/events/147834",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -57225,7 +59268,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -57744,7 +59788,7 @@
     "url": "https://santamonica.harvelles.com/events/147840",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -57776,7 +59820,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -58305,7 +60350,7 @@
     "url": "https://santamonica.harvelles.com/events/147848",
     "detail": "Doors open at 8 PM. Show starts at 9:00PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -58337,7 +60382,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": "karaoke",
@@ -58637,7 +60683,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -59295,12 +61341,13 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "detail": null,
     "price": null,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -62506,7 +64553,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "hollywood",
       "near_home": false
     },
@@ -63935,7 +65984,7 @@
     "start": "2027-01-30T23:00:00-08:00",
     "end": "2027-01-31T05:00:00-08:00",
     "venue": "DTLA",
-    "neighborhood": "Los Angeles",
+    "neighborhood": "DTLA",
     "address": "1625 Trinity St, Los Angeles, CA 90015",
     "lat": null,
     "lng": null,
@@ -63945,7 +65994,20 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199882113%2F133060900643%2F1%2Foriginal.20261216-035618?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.606&fp-y=0.328&s=d8bb5734b9815ca4fb66db77e7d10e32",
     "url": "https://www.eventbrite.com/e/nachturnal-events-presents-the-official-after-party-for-bondage-ball-tickets-2006908781189",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
   },
   {
     "title": "An Evening with Lord Huron",
@@ -64004,7 +66066,7 @@
     "url": "https://santamonica.harvelles.com/events/147838",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64036,7 +66098,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -64639,7 +66702,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64674,7 +66737,7 @@
     "url": "https://santamonica.harvelles.com/events/147835",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -64706,7 +66769,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -64729,7 +66793,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/the-femmes-presents-pink-pony-brunch-216717",
     "detail": null,
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -65501,10 +67565,11 @@
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
-    "detail": null,
+    "detail": "Holiday concert.",
     "image": "https://s1.ticketm.net/dam/a/007/c8a22313-f355-4dbd-8a5e-994183aa3007_TABLET_LANDSCAPE_LARGE_16_9.jpg",
     "price": null,
     "ra_pick": false,
@@ -65802,7 +67867,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -65810,7 +67876,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -65934,6 +68000,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -66016,7 +68083,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/venice-western-line-dancing-216017",
     "detail": null,
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -66161,7 +68228,7 @@
     "detail": "\"Tuesday Happenings\" is a weekly series curated by 7x GRAMMY-nominated pianist/composer Gerald Clayton. House band performs one set at 7:30pm followed by a jam session from 9:30-11pm.",
     "price": "$22.40-$33.60",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -69413,7 +71480,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-26",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -69960,7 +72027,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -70999,6 +73066,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -71433,7 +73501,21 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199877787%2F533151786669%2F1%2Foriginal.20261216-020700?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.331&s=38ff7d897b32db6d8391649009fe176a",
     "url": "https://www.eventbrite.com/e/recollect-underground-tickets-2006901199512",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "deep-house",
+        "minimal"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours"
+      ],
+      "region": null,
+      "near_home": false
+    }
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -71581,7 +73663,7 @@
     "url": "https://santamonica.harvelles.com/events/147841",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -71613,7 +73695,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -71932,7 +74015,7 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -71945,7 +74028,10 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Disney Presents The Lion King (Touring)",
@@ -72543,7 +74629,7 @@
     "price": "$32",
     "detail": "Listing says 'Sat Jan 8 2027' but the event page header says Fri, Jan 8th, 8:00 pm (Jan 8 is a Friday).",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -72691,6 +74777,7 @@
       ],
       "scale": "room",
       "vibe": [
+        "afterhours",
         "18+"
       ],
       "region": "dtla",
@@ -72751,6 +74838,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "free",
         "free-rsvp"
       ],
@@ -72980,7 +75068,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -73527,6 +75615,84 @@
     }
   },
   {
+    "title": "Flashback: A 2010s EDM Tribute Party",
+    "date": "2027-01-08",
+    "start": null,
+    "venue": "Avalon Hollywood",
+    "neighborhood": "Hollywood",
+    "category": "nightlife",
+    "genre": "EDM",
+    "lineup": [],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://avalonhollywood.com/event/flashback-a-2010s-edm-tribute-party-los-angeles-2027-january-8/"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "Avalon Hollywood"
+    ],
+    "detail": null,
+    "price": null,
+    "source": "webfetch",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": "hall",
+      "vibe": [
+        "tribute"
+      ],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Purple Generation (Prince Tribute)",
+    "date": "2027-01-08",
+    "start": "20:00",
+    "venue": "The Venice West",
+    "neighborhood": "Venice",
+    "category": "music",
+    "genre": null,
+    "lineup": [
+      "Purple Generation"
+    ],
+    "links": [
+      {
+        "source": "webfetch",
+        "url": "https://www.tixr.com/groups/thevenicewest/events/purple-generation-prince-tribute--218384"
+      }
+    ],
+    "sources": [
+      "webfetch",
+      "The Venice West"
+    ],
+    "detail": "Tribute act",
+    "price": null,
+    "source": "webfetch",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [
+        "tribute"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
     "title": "Disney Presents The Lion King (Touring)",
     "date": "2027-01-19",
     "start": "19:30",
@@ -73749,7 +75915,7 @@
     "url": "https://santamonica.harvelles.com/events/147843",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -73781,7 +75947,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -74018,7 +76185,7 @@
       }
     ],
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -74031,7 +76198,10 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "organizers": null,
+    "ra_pick": false,
+    "afterhours": false
   },
   {
     "title": "Silver Lake Farmers Market",
@@ -74382,7 +76552,7 @@
     "url": "https://santamonica.harvelles.com/events/147844",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -74414,7 +76584,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -75737,7 +77908,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -78367,7 +80538,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -78411,7 +80582,7 @@
     "detail": "The Music of The Doors",
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -80120,7 +82291,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -80895,7 +83066,7 @@
       "Avalon Hollywood"
     ],
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "club",
       "genre": [
@@ -83205,7 +85376,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -84380,7 +86551,7 @@
     "price": null,
     "detail": null,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -85704,7 +87875,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -86656,7 +88827,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -87240,7 +89411,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/alex-cuba-197114",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -89326,7 +91497,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -89458,7 +91629,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -89773,6 +91946,7 @@
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "21+"
       ],
       "region": null,
@@ -90385,7 +92559,7 @@
     "url": "https://santamonica.harvelles.com/events/147836",
     "detail": null,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -90409,7 +92583,8 @@
     ],
     "sources": [
       "webfetch",
-      "Harvelle's"
+      "Harvelle's",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -91902,7 +94077,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -92115,7 +94290,7 @@
     "detail": "\"DOWN HERE WITH THE PEOPLE\": 2027 Solo Tour",
     "price": null,
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -94569,7 +96744,7 @@
     "detail": null,
     "price": null,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -95762,7 +97937,7 @@
     "url": "https://www.tixr.com/groups/thevenicewest/events/sam-burchfield-209703",
     "detail": null,
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -103022,7 +105197,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -103188,7 +105365,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -105900,7 +108079,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -107123,7 +109302,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -112292,7 +114471,23 @@
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199854678%2F2989491375821%2F1%2Foriginal.20261215-193416?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.473&fp-y=0.304&s=e7f3272b06d3f68edf1bdae562c23698",
     "url": "https://www.eventbrite.com/e/khen-davi-cielo-du-sol-tickets-2005787062097",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "melodic",
+        "progressive",
+        "house"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "sunset"
+      ],
+      "region": "westside",
+      "near_home": false
+    }
   },
   {
     "title": "Buena Vista Social Club (Touring)",
@@ -114048,7 +116243,7 @@
       "The Venice West"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -115100,7 +117295,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [],
@@ -121613,10 +123808,15 @@
       {
         "source": "ticketmaster",
         "url": "https://www.ticketmaster.com/coyote-wspecial-guestsxzibit-breal-sick-jacken-los-angeles-california-12-21-2026/event/0900655B8ED6547B"
+      },
+      {
+        "source": "editorial",
+        "url": "https://planomato.com/en/los-angeles/p/how-coyote-stole-christmas-regent-theater"
       }
     ],
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "editorial"
     ],
     "organizers": null,
     "detail": "Doors:7pm Show:8pm 18+ only Coyote ft Sick Jacken & Special Guests: Sirealist, Yelohill, UsVsThem, Montega & More!",
@@ -121717,7 +123917,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
@@ -121725,7 +123926,7 @@
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -121897,14 +124098,19 @@
         "source": "webfetch",
         "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
         "label": "tickets"
+      },
+      {
+        "source": "editorial",
+        "url": "https://wl.eventim.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet"
       }
     ],
     "sources": [
       "webfetch",
-      "Largo at the Coronet"
+      "Largo at the Coronet",
+      "editorial"
     ],
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "comedy",
       "genre": [],
@@ -122245,6 +124451,43 @@
       ],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "title": "Astronomy x Ecology Winter Solstice Hike",
+    "date": "2026-12-21",
+    "start": "15:30",
+    "venue": "Griffith Observatory",
+    "neighborhood": "Griffith Park",
+    "category": "community",
+    "lineup": [],
+    "price": "Free",
+    "detail": "2.25-mile evening solstice hike with stargazing, led by park ecologists and rangers.",
+    "editorial_mentions": [
+      "LAist"
+    ],
+    "links": [
+      {
+        "source": "editorial",
+        "url": "https://griffithobservatory.lacity.gov/event/astronomyxecology-dec2026/"
+      }
+    ],
+    "sources": [
+      "editorial"
+    ],
+    "source": "editorial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "tags": {
+      "type": "other",
+      "genre": [],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -128526,7 +130769,7 @@
     "url": "https://santamonica.harvelles.com/events/147839",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -128558,7 +130801,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
@@ -129441,7 +131685,7 @@
     "url": "https://santamonica.harvelles.com/events/147837",
     "detail": "Doors open at 8 PM. Show starts at 9:30PM. 2 drink minimum. 21+.",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "tags": {
       "type": "live-music",
       "genre": [
@@ -129473,7 +131717,8 @@
     "sources": [
       "webfetch",
       "Harvelle's",
-      "harvelles"
+      "harvelles",
+      "Harvelle's (Santa Monica)"
     ],
     "organizers": null,
     "genre": null,
