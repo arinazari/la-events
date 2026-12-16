@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/15/2026 deterministically (no API). 199 candidates. Signals: big-venue 163, festival 33, tracked 5._
+_Generated 12/16/2026 deterministically (no API). 200 candidates. Signals: big-venue 164, festival 33, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -362,6 +362,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
+| Sat 3/13 | 1 | ACORDEONES Y CORRIDOS | Acrisure Arena at Greater Palm Spr | big-venue | [link](https://www.ticketmaster.com/acordeones-y-corridos-palm-desert-california-03-13-2027/event/0A00658BEA9C7CC7) |
 | Fri 3/19 | 1 | Greta Van Fleet - Into The Beginning | Honda Center | big-venue | [link](https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-anaheim-california-03-19-2027/event/0900653DC495E09B) |
 | Sat 3/27 | 1 | 90's Corridos Tour 2027 | Honda Center | big-venue | [link](https://www.ticketmaster.com/90s-corridos-tour-2027-anaheim-california-03-27-2027/event/09006539CAF3F23D) |
 
