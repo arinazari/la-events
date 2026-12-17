@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/16/2026 deterministically (no API). 200 candidates. Signals: big-venue 164, festival 33, tracked 5._
+_Generated 12/17/2026 deterministically (no API). 199 candidates. Signals: big-venue 163, festival 33, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -175,7 +175,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 1/23 | 3 | Swimming Paul | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1645234/swimming-paul-tickets) |
 | Sat 1/23 | 3 | Cash Money & No Limit Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/cash-money-no-limit-tour-inglewood-california-01-23-2027/event/09006579F573BD28) |
 | Fri 1/29 | 3 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-29-2027/event/090064A4B7E1FA1A) |
-| Fri 1/29 | 3 | AYYBO | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1629391/ayybo-tickets) |
+| Fri 1/29 | 3 | AYYBO (18 and Over with Valid Government ID) | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1629391/ayybo-tickets) |
 | Sat 1/30 | 3 | Hassan Shamaizadeh: Final Curtain | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/hassan-shamaizadeh-final-curtain-inglewood-california-01-30-2027/event/0A006575FBB499BC) |
 
 ## February 2027
@@ -265,8 +265,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Wed 1/20 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-20-2027/event/090064A4B79AF95E) |
-| Wed 1/20 | 2 | Steve Winwood | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 1/21 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-21-2027/event/090064A4B7A6F97C) |
 | Sat 1/23 | 2 | Mike Epps (21 and Over) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeaQb) |
 | Sun 1/24 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-24-2027/event/090064A4B7B2F9A0) |
@@ -335,6 +333,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 5/7 | 2 | Franco Escamilla - "El Juicio" Tour | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/franco-escamilla-el-juicio-tour-ontario-california-05-07-2027/event/0900652F048122D5) |
 | Sat 5/8 | 2 | KATT WILLIAMS LIVE | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/katt-williams-live-ontario-california-05-08-2027/event/0900658B327530BA) |
 | Sun 5/16 | 2 | TINASHE - 2nd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets) |
+| Sun 5/16 | 2 | Tinashe | Shrine Auditorium-CA | big-venue | [link](http://www.shrineauditorium.com/) |
 | Tue 5/18 | 2 | TINASHE - 3rd Night Added! | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets) |
 | Wed 5/19 | 2 | Megadeth: Vaccination Of The Nations Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-inglewood-california-05-19-2027/event/09006567044C4559) |
 | Fri 5/28 | 2 | Gabriel "Fluffy" Iglesias Live - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZ-A) |
