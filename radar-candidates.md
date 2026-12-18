@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/17/2026 deterministically (no API). 199 candidates. Signals: big-venue 163, festival 33, tracked 5._
+_Generated 12/18/2026 deterministically (no API). 202 candidates. Signals: big-venue 165, festival 34, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -24,6 +24,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
 | Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
+| Sat 2/13 | 6 | SHELTER X ORGANIK FESTIVAL | TBA - DTLA | festival | [link](https://ra.co/events/2612212) |
 
 ## January 2027
 
@@ -193,6 +194,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 2/13 | 3 | 16th Annual NFL Honors - Live On Netflix, Hosted By Jamie  | Kia Forum | big-venue | [link](https://www.ticketmaster.com/16th-annual-nfl-honors-live-on-inglewood-california-02-13-2027/event/090065788B503E04) |
 | Fri 2/19 | 3 | Conjunto Primavera | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC) |
 | Sat 2/20 | 3 | Yuridia - Cartas Sobre La Mesa Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-inglewood-california-02-20-2027/event/0A006521AE4654FC) |
+| Sat 2/20 | 3 | HaiLai AhMu (21+ Event) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkoaU) |
 | Fri 2/26 | 3 | Morat YEM World Tour 2027 | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/morat-yem-world-tour-2027-inglewood-california-02-26-2027/event/090064AFF1A0DF67) |
 | Fri 2/26 | 3 | Joe - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 2/26 | 3 | Ricardo Arjona - Lo Que El Seco No Dijo Parte II | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB) |
@@ -260,12 +262,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Wed 6/9 | 3 | Matchbox Twenty - 30 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C) |
 | Fri 6/11 | 3 | Banda MS de Sergio Lizarraga (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sat 6/12 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F) |
+| Tue 6/15 | 3 | Third Eye Blind & 311 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/third-eye-blind-311-hollywood-california-06-15-2027/event/0B006582E03D3D64) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Thu 1/21 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-21-2027/event/090064A4B7A6F97C) |
 | Sat 1/23 | 2 | Mike Epps (21 and Over) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeaQb) |
 | Sun 1/24 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-24-2027/event/090064A4B7B2F9A0) |
 | Mon 1/25 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-25-2027/event/090064A4B7BFF9BB) |
@@ -364,6 +366,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 3/13 | 1 | ACORDEONES Y CORRIDOS | Acrisure Arena at Greater Palm Spr | big-venue | [link](https://www.ticketmaster.com/acordeones-y-corridos-palm-desert-california-03-13-2027/event/0A00658BEA9C7CC7) |
 | Fri 3/19 | 1 | Greta Van Fleet - Into The Beginning | Honda Center | big-venue | [link](https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-anaheim-california-03-19-2027/event/0900653DC495E09B) |
 | Sat 3/27 | 1 | 90's Corridos Tour 2027 | Honda Center | big-venue | [link](https://www.ticketmaster.com/90s-corridos-tour-2027-anaheim-california-03-27-2027/event/09006539CAF3F23D) |
+| Tue 3/30 | 1 | The Thorn | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/the-thorn-inglewood-california-03-30-2027/event/0A006590C6959093) |
 
 ## April 2027
 
