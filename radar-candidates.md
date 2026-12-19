@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/18/2026 deterministically (no API). 202 candidates. Signals: big-venue 165, festival 34, tracked 5._
+_Generated 12/19/2026 deterministically (no API). 200 candidates. Signals: big-venue 164, festival 33, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -37,17 +37,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Fri 1/22 | 4 | 2 DAY PASS - ALLEYCVT | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/alleycvt-hollywood-california-01-22-2027/event/09006541B472DF1C) |
-
-## February 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
 | Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |
 | Thu 2/4 | 3 | Dilla Fest 2027 | The Regent Theater | festival | [link](https://www.ticketmaster.com/dilla-fest-2027-los-angeles-california-02-04-2027/event/09006589DBAF161E) |
 | Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
@@ -128,7 +117,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 1/22 | 4 | Riordan - Remapped w/ Idemi & Boss Priester | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1642398/riordan-presents-remapped-tickets) |
 | Fri 1/29 | 4 | Ayybo | Shrine Auditorium & Expo Hall (Los | big-venue | [link](https://www.facebook.com/events/1673275484463088/) |
 
 ## February 2027
@@ -171,7 +159,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 1/22 | 3 | Pancho Barraza | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC) |
 | Sat 1/23 | 3 | Joyce Manor | Kia Forum | big-venue | [link](https://www.ticketmaster.com/joyce-manor-inglewood-california-01-23-2027/event/090064F8E444D2E7) |
 | Sat 1/23 | 3 | Swimming Paul | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1645234/swimming-paul-tickets) |
 | Sat 1/23 | 3 | Cash Money & No Limit Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/cash-money-no-limit-tour-inglewood-california-01-23-2027/event/09006579F573BD28) |
@@ -270,6 +257,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sat 1/23 | 2 | Mike Epps (21 and Over) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeaQb) |
 | Sun 1/24 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-24-2027/event/090064A4B7B2F9A0) |
+| Sun 1/24 | 2 | Elissa - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAeFf) |
 | Mon 1/25 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-25-2027/event/090064A4B7BFF9BB) |
 | Wed 1/27 | 2 | FLO - Therapy At The Club Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/flo-therapy-at-the-club-tour-inglewood-california-01-27-2027/event/0A00653DFE3BB997) |
 | Thu 1/28 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-28-2027/event/090064A4B7CBF9E1) |
