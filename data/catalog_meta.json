@@ -1,8 +1,8 @@
 {
-  "version": "9ddcd1bfdd96",
-  "content_version": "02614399f800",
-  "count": 2958,
-  "fetched_at": "2026-12-20T13:18:12+00:00",
+  "version": "9302f731af42",
+  "content_version": "d946693cc932",
+  "count": 2942,
+  "fetched_at": "2026-12-21T13:16:37+00:00",
   "added": 0,
   "updated": 1,
   "changes": [
@@ -13,6 +13,23 @@
       "fields": [
         "start"
       ]
+    }
+  ],
+  "stale_sources": [
+    {
+      "source": "Dynasty Typewriter",
+      "days": 3,
+      "count": 36
+    },
+    {
+      "source": "largo",
+      "days": 3,
+      "count": 38
+    },
+    {
+      "source": "Largo at the Coronet",
+      "days": 3,
+      "count": 55
     }
   ]
 }
