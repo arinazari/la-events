@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/21/2026 deterministically (no API). 194 candidates. Signals: big-venue 159, festival 32, tracked 5._
+_Generated 12/22/2026 deterministically (no API). 194 candidates. Signals: big-venue 159, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -237,12 +237,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 6/12 | 3 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F) |
 | Tue 6/15 | 3 | Third Eye Blind & 311 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/third-eye-blind-311-hollywood-california-06-15-2027/event/0B006582E03D3D64) |
 | Fri 6/18 | 3 | Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Nin | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127) |
+| Sat 6/19 | 3 | Brit Floyd Animals 50: World Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/brit-floyd-animals-50-world-tour-inglewood-california-06-19-2027/event/0A006587F1F1B353) |
 
 ## January 2027
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Mon 1/25 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-25-2027/event/090064A4B7BFF9BB) |
 | Wed 1/27 | 2 | FLO - Therapy At The Club Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/flo-therapy-at-the-club-tour-inglewood-california-01-27-2027/event/0A00653DFE3BB997) |
 | Thu 1/28 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-28-2027/event/090064A4B7CBF9E1) |
 | Fri 1/29 | 2 | Tom Segura | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeFjg) |
