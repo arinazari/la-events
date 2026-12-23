@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/22/2026 deterministically (no API). 194 candidates. Signals: big-venue 159, festival 32, tracked 5._
+_Generated 12/23/2026 deterministically (no API). 195 candidates. Signals: big-venue 159, festival 32, tracked 6._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -24,6 +24,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
 | Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
+| Sat 2/6 | 6 | Hot Since 82 at Palms Beach Club | Fit Social (San Diego) | tracked:Hot Since 82 | [link](https://events.leapevents.com/event/fngrs-crssd-presents-hot-since-82-pbc-2027) |
 | Sat 2/13 | 6 | SHELTER X ORGANIK FESTIVAL | TBA - DTLA | festival | [link](https://ra.co/events/2612212) |
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 | Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |

@@ -2,13 +2,13 @@
 
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
-| [2026-12-25](2026-12-25.md) | 16 | The Further Mis-Adventures of Cliff Booth 35mm |
-| [2027-01-01](2027-01-01.md) | 20 | Eddie C (Open to Close) at Bar Franca |
+| [2026-12-25](2026-12-25.md) | 14 | The Further Mis-Adventures of Cliff Booth 35mm |
+| [2027-01-01](2027-01-01.md) | 19 | Eddie C (Open to Close) at Bar Franca |
 | [2027-01-08](2027-01-08.md) | 18 | Sasha & John Digweed |
 | [2027-01-15](2027-01-15.md) | 15 | Vintage Culture (All Night Long) |
 | [2027-01-22](2027-01-22.md) | 19 | Certified Groovers: Gabbs |
 | [2027-01-29](2027-01-29.md) | 18 | Wh0, Toad |
-| [2027-02-05](2027-02-05.md) | 18 | Hot Since 82 |
+| [2027-02-05](2027-02-05.md) | 17 | Hot Since 82 |
 | [2027-02-12](2027-02-12.md) | 16 | WORK presents Dubfire20: Dubfire, Truncate, & NEKTER |
 | [2027-02-19](2027-02-19.md) | 20 | Patrick Topping |
 | [2027-02-26](2027-02-26.md) | 14 | Skyline Festival 2027 |
