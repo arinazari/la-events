@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/23/2026 deterministically (no API). 195 candidates. Signals: big-venue 159, festival 32, tracked 6._
+_Generated 12/24/2026 deterministically (no API). 194 candidates. Signals: big-venue 158, festival 32, tracked 6._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -244,7 +244,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Wed 1/27 | 2 | FLO - Therapy At The Club Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/flo-therapy-at-the-club-tour-inglewood-california-01-27-2027/event/0A00653DFE3BB997) |
 | Thu 1/28 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-28-2027/event/090064A4B7CBF9E1) |
 | Fri 1/29 | 2 | Tom Segura | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeFjg) |
 
@@ -356,7 +355,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Thu 5/20 | 1 | Calvin Harris - North America Tour | Honda Center (Anaheim) | big-venue | [link](https://www.ticketmaster.com/event/09006555CCBD0EA8) |
 | Tue 5/25 | 1 | Gabriel Iglesias - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAA-aF) |
 | Wed 5/26 | 1 | Gabriel "Fluffy" Iglesias Live - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZ-7) |
-| Thu 5/27 | 1 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-27-2027/event/09006548BAD7CE5D) |
+| Thu 5/27 | 1 | Calvin Harris - North America Tour | Kia Forum (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/event/09006548BAD7CE5D) |
 
 ## February 2027
 
