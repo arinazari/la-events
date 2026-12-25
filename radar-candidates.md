@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/24/2026 deterministically (no API). 194 candidates. Signals: big-venue 158, festival 32, tracked 6._
+_Generated 12/25/2026 deterministically (no API). 194 candidates. Signals: big-venue 157, festival 32, tracked 6, editorial 1._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -15,6 +15,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
+| Sat 1/30 | 5 | Laszewo | Hollywood Palladium | editorial | [link](https://www.ticketmaster.com/laszewo-hollywood-california-01-30-2027/event/090065491D4410B2) |
 | Sat 1/30 | 5 | MAU P PRESENTS: GENERATION REBRAND (18 and Over) | BMO Stadium | tracked:Mau P, big-venue | [link](https://www.ticketmaster.com/mau-p-presents-generation-rebrand-los-angeles-california-01-30-2027/event/0A006550EE2DDD30) |
 
 ## February 2027
@@ -102,12 +103,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 5/8 | 5 | An Evening with Wilco - Wilcoworld Tour 2027 | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-los-angeles-california-05-08-2027/event/090065743A3C8B3D) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Fri 1/29 | 4 | Ayybo | Shrine Auditorium & Expo Hall (Los | big-venue | [link](https://www.facebook.com/events/1673275484463088/) |
 
 ## February 2027
 
@@ -244,7 +239,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Thu 1/28 | 2 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-28-2027/event/090064A4B7CBF9E1) |
 | Fri 1/29 | 2 | Tom Segura | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeFjg) |
 
 ## February 2027
@@ -319,6 +313,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sun 6/6 | 2 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338) |
 | Thu 6/10 | 2 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341) |
+| Tue 6/22 | 2 | Donny Osmond - Crazy Horses 2027 Summer Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/donny-osmond-crazy-horses-2027-summer-inglewood-california-06-22-2027/event/0A0065586C492AB6) |
 
 ## February 2027
 

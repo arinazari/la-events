@@ -57148,12 +57148,12 @@
     },
     "e1863938baef": {
       "tier": "great",
-      "adjust": 0,
-      "why": "Polo & Pan is in your Spotify rotation and sits in the Balearic/Todd Terje orbit. It's a live-ish NYE at a not-yet-announced venue, so you're trusting the TBA.",
+      "adjust": 1,
+      "why": "Polo & Pan's Balearic-leaning disco-pop is a real NYE draw, but the venue is new and unannounced, so expect some logistics risk at $76+.",
       "confidence": "med",
-      "judged_at": "2026-12-14T13:22:52",
+      "judged_at": "2026-12-25T13:17:31",
       "input_version": 2,
-      "score_at_judge": 9
+      "score_at_judge": 11
     },
     "fc66c82de903": {
       "tier": "solid",
@@ -57910,13 +57910,13 @@
       "score_at_judge": 9
     },
     "5ddbf59dcb9a": {
-      "tier": "solid",
+      "tier": "great",
       "adjust": 0,
-      "why": "New Year's Day house day party at ANIMAL with no lineup posted. The RA pick and the day-party format are encouraging, but there's too little to go on to rank it higher.",
-      "confidence": "low",
-      "judged_at": "2026-12-19T13:20:05",
+      "why": "The New Year's Day recovery move: house from 2pm to 2am with outdoor space for $17 and an RA pick, though no lineup is posted.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
       "input_version": 2,
-      "score_at_judge": 7
+      "score_at_judge": 9
     },
     "9985a211c1db": {
       "tier": "skip",
@@ -58758,6 +58758,115 @@
       "judged_at": "2026-12-24T13:16:15",
       "input_version": 2,
       "score_at_judge": 6
+    },
+    "a4b6df9d30ca": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Monday late-night with no DJs named; an easy nearby tech-house nightcap, not a reason to go out.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "21c4872b71ae": {
+      "tier": "solid",
+      "adjust": -2,
+      "why": "Same unbilled Lexington after-hours run, on a Tuesday; only if you're already out downtown.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "a5a9227b352e": {
+      "tier": "solid",
+      "adjust": -2,
+      "why": "Another weeknight of the same run, still no names on the bill.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "729c8ed79702": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "If one night of this run is worth it, it's NYE: cheap or free, open to 5am, a fallback for after midnight elsewhere.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "29c3188c33fd": {
+      "tier": "skip",
+      "lane": "club:mainstream",
+      "adjust": 0,
+      "why": "Touring indie-disco party brand playing open-format Justice and LCD-style sets, so the French-house billing oversells it.",
+      "confidence": "high",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "fe30efcd0365": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Free NYE at a listening bar with Xica Soul and vinyl-house regular Hazy: the low-cost, selector-first way to do the night.",
+      "confidence": "high",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 11
+    },
+    "7e3765470f9c": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "Breakbot and Irfane are the Ed Banger disco-funk pairing behind 'Baby I'm Yours' - a real French bill for New Year's night at $35, and a better reason to go out than the anonymous house parties around it.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "6fc96fb11879": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Ray Kash is a long-running LA underground deep-house-to-techno DJ; cheap, close and late, but a local bill rather than a draw.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "fc96c57b1aaa": {
+      "tier": "solid",
+      "adjust": -2,
+      "why": "Recurring Sunday-night bar afters with no names on it, the last of a ten-night run; only if you're already out in DTLA.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "81e085bb80c5": {
+      "tier": "solid",
+      "adjust": -1,
+      "why": "Free vintage-and-vinyl flea close to home that has been running all month; an easy daytime drop-in, not a plan.",
+      "confidence": "high",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 4
+    },
+    "1888bbcfa0b3": {
+      "tier": "skip",
+      "adjust": 0,
+      "why": "No lineup at all, and billed as tech house, bass house and EDM on a Los Globos Friday - generic club night, whatever the genre tags say.",
+      "confidence": "med",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 7
+    },
+    "cdacc7753d5f": {
+      "tier": "solid",
+      "adjust": 2,
+      "why": "DTLA secret-location house running 11pm to 8am for $20; good if you want a true all-nighter, but Gabbs is an unknown quantity.",
+      "confidence": "low",
+      "judged_at": "2026-12-25T13:17:31",
+      "input_version": 2,
+      "score_at_judge": 8
     }
   }
 }
