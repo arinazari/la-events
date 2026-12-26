@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/25/2026 deterministically (no API). 194 candidates. Signals: big-venue 157, festival 32, tracked 6, editorial 1._
+_Generated 12/26/2026 deterministically (no API). 191 candidates. Signals: big-venue 154, festival 32, tracked 6, editorial 1._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -144,8 +144,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 1/29 | 3 | SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-29-2027/event/090064A4B7E1FA1A) |
-| Fri 1/29 | 3 | AYYBO (18 and Over with Valid Government ID) | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1629391/ayybo-tickets) |
 | Sat 1/30 | 3 | Hassan Shamaizadeh: Final Curtain | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/hassan-shamaizadeh-final-curtain-inglewood-california-01-30-2027/event/0A006575FBB499BC) |
 
 ## February 2027
@@ -234,12 +232,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Tue 6/15 | 3 | Third Eye Blind & 311 | Hollywood Bowl | big-venue | [link](https://www.ticketmaster.com/third-eye-blind-311-hollywood-california-06-15-2027/event/0B006582E03D3D64) |
 | Fri 6/18 | 3 | Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Nin | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127) |
 | Sat 6/19 | 3 | Brit Floyd Animals 50: World Tour 2027 | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/brit-floyd-animals-50-world-tour-inglewood-california-06-19-2027/event/0A006587F1F1B353) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Fri 1/29 | 2 | Tom Segura | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAeFjg) |
 
 ## February 2027
 
