@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/26/2026 deterministically (no API). 191 candidates. Signals: big-venue 154, festival 32, tracked 6, editorial 1._
+_Generated 12/27/2026 deterministically (no API). 188 candidates. Signals: big-venue 152, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -10,18 +10,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 2/27 | 8 | Skyline Festival 2027 | Ace * Mission Studios | festival, tracked:Chris Lorenzo,DJ Minx | [link](https://on.fgtix.com/trk/nlBW) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Sat 1/30 | 5 | Laszewo | Hollywood Palladium | editorial | [link](https://www.ticketmaster.com/laszewo-hollywood-california-01-30-2027/event/090065491D4410B2) |
-| Sat 1/30 | 5 | MAU P PRESENTS: GENERATION REBRAND (18 and Over) | BMO Stadium | tracked:Mau P, big-venue | [link](https://www.ticketmaster.com/mau-p-presents-generation-rebrand-los-angeles-california-01-30-2027/event/0A006550EE2DDD30) |
-
-## February 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
 | Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
@@ -139,12 +127,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Tue 6/1 | 4 | CROWDED HOUSE - The Far Beyond Tour 2027 | Greek Theatre | big-venue | [link](https://www.ticketmaster.com/crowded-house-the-far-beyond-tour-los-angeles-california-06-01-2027/event/0900658399927EC6) |
-
-## January 2027
-
-| Date | Sc | Event | Venue | Why | Link |
-|---|---|---|---|---|---|
-| Sat 1/30 | 3 | Hassan Shamaizadeh: Final Curtain | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/hassan-shamaizadeh-final-curtain-inglewood-california-01-30-2027/event/0A006575FBB499BC) |
 
 ## February 2027
 
