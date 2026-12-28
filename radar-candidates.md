@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/27/2026 deterministically (no API). 188 candidates. Signals: big-venue 152, festival 32, tracked 5._
+_Generated 12/28/2026 deterministically (no API). 189 candidates. Signals: big-venue 153, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -10,9 +10,9 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sat 2/27 | 8 | Skyline Festival 2027 | Ace * Mission Studios | festival, tracked:Chris Lorenzo,DJ Minx | [link](https://on.fgtix.com/trk/nlBW) |
+| Sat 2/27 | 9 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
-| Sat 2/27 | 7 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
 | Sat 2/6 | 6 | Hot Since 82 at Palms Beach Club | Fit Social (San Diego) | tracked:Hot Since 82 | [link](https://events.leapevents.com/event/fngrs-crssd-presents-hot-since-82-pbc-2027) |
 | Sat 2/13 | 6 | SHELTER X ORGANIK FESTIVAL | TBA - DTLA | festival | [link](https://ra.co/events/2612212) |
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
@@ -85,6 +85,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sun 3/7 | 0 | Happy Daps Fest - 2 Day Pass | The Observatory | festival | [link](https://www.ticketmaster.com/happy-daps-fest-day-2-santa-ana-california-03-07-2027/event/09006564DFBF10C7) |
+
+## June 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 6/26 | 6 | Two Feet | Greek Theatre (Los Angeles) | big-venue | [link](https://www.ticketmaster.com/event/0900652997806748) |
 
 ## May 2027
 
