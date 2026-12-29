@@ -762,20 +762,6 @@
       "enriched_at": "2026-11-22T13:20:58",
       "enriched_tier": "full"
     },
-    "78da9f41913f": {
-      "id": "78da9f41913f",
-      "description": "All-star jam session benefit at Harvelle's in Santa Monica (9:30pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "medium"
-    },
-    "80969effaa46": {
-      "id": "80969effaa46",
-      "description": "World Ballet Company's holiday Nutcracker with a live orchestra and about 40 dancers at the Fred Kavli Theatre in Thousand Oaks (7pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-23T13:21:44",
-      "confidence": "high"
-    },
     "b63d665072a7": {
       "id": "b63d665072a7",
       "description": "\"MILK CRATE MIC\" live night at Maui Sugar Mill Saloon in Tarzana, 8pm.",
@@ -807,13 +793,6 @@
     "42afb0383f97": {
       "id": "42afb0383f97",
       "description": "Touring production of Disney's The Lion King at the Hollywood Pantages Theatre, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "b7bdee9cbbe1": {
-      "id": "b7bdee9cbbe1",
-      "description": "John Mulaney stand-up show, \"Mister Whatever,\" at The Wiltern in Koreatown, 7:30pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-24T13:20:43",
       "confidence": "high"
@@ -866,13 +845,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-25T13:22:11",
       "confidence": "high"
-    },
-    "a4d729ed1a8b": {
-      "id": "a4d729ed1a8b",
-      "description": "Repertory screening of The Further Mis-Adventures of Cliff Booth at the New Beverly Cinema in Fairfax (12/28).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-25T13:22:11",
-      "confidence": "medium"
     },
     "fd67b236d8db": {
       "id": "fd67b236d8db",
@@ -1824,13 +1796,6 @@
       "enriched_at": "2026-11-30T13:18:27",
       "confidence": "high"
     },
-    "be8c4685166d": {
-      "id": "be8c4685166d",
-      "description": "Live music at Zebulon in Frogtown with The Heaven, Decay and Little Truck, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-01T13:22:18",
-      "confidence": "medium"
-    },
     "0893fd822a82": {
       "id": "0893fd822a82",
       "description": "Screening of The Gold Rush at the Vista Theater in Los Feliz, 2pm.",
@@ -2068,13 +2033,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-03T13:21:49",
       "confidence": "medium"
-    },
-    "524c05b08905": {
-      "id": "524c05b08905",
-      "description": "Season opener party at Ahau Tulum in Tulum, Mexico (not an LA venue), Mon 12/28 from 8pm: dinner with live music, then Eduardo Castillo and Oso until 1am.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-03T13:21:49",
-      "confidence": "high"
     },
     "5063ab2f9de9": {
       "id": "5063ab2f9de9",
@@ -2652,10 +2610,34 @@
     },
     "ad056514f4e5": {
       "id": "ad056514f4e5",
-      "description": "Conan O'Brien performs with The Vigodas and Olas Perdidas at The Bellwether in DTLA, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-05T13:26:25",
-      "confidence": "high"
+      "type": "live-music",
+      "subgenres": [
+        "rock"
+      ],
+      "label_orbit": [],
+      "energy": "loud, loose rock and rockabilly",
+      "setting": null,
+      "sounds_like": [],
+      "card": {
+        "draw": 3,
+        "rarity": 1,
+        "lineup_depth": 1
+      },
+      "artist_notes": [
+        {
+          "name": "The Vigodas",
+          "note": "Conan O'Brien's rock/rockabilly band, debuted in LA in August 2026: Conan on vocals and guitar with session and touring players Jason Roberts, Erik Kertes, Ben Alleman and Josh Adams."
+        },
+        {
+          "name": "Olas Perdidas",
+          "note": "Crosses Veracruz son jarocho (jarana, requinto) with Morricone-style spaghetti western writing; members have scored surf films including 180° South."
+        }
+      ],
+      "curator_note": "You like Conan, and here he's fronting an actual rock band of seasoned sidemen, so expect songs more than a comedy set. The venue lists it as sold out, so it's a resale hunt if you want in.",
+      "description": "Conan O'Brien sings and plays guitar with his new rock band The Vigodas, with Olas Perdidas supporting (all ages, listed as sold out).",
+      "confidence": "high",
+      "enriched_at": "2026-12-29T13:18:13",
+      "enriched_tier": "full"
     },
     "d2b4dc4533e8": {
       "id": "d2b4dc4533e8",
@@ -2723,13 +2705,6 @@
     "aab39dda0c6b": {
       "id": "aab39dda0c6b",
       "description": "WA$TED x TRINITY present Toxic Machinery, an industrial set of about 3 hours at The Vermont Hollywood (9pm, 18+).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-05T13:26:25",
-      "confidence": "high"
-    },
-    "387430a1fa02": {
-      "id": "387430a1fa02",
-      "description": "Film screening of David Fincher's Zodiac at Brain Dead Studios in Fairfax.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-05T13:26:25",
       "confidence": "high"
@@ -3602,13 +3577,6 @@
     "1f1d911993b5": {
       "id": "1f1d911993b5",
       "description": "Student performing-arts showcase at the Fred Kavli Theatre in Thousand Oaks, with instrumental and dance pieces by Woodland Hills Private School students, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-09T13:22:10",
-      "confidence": "high"
-    },
-    "406111216e16": {
-      "id": "406111216e16",
-      "description": "Dina Martina performs a comedy show at Dynasty Typewriter in Westlake (7pm).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-09T13:22:10",
       "confidence": "high"
@@ -5591,34 +5559,6 @@
       "enriched_at": "2026-12-15T13:20:06",
       "confidence": "high"
     },
-    "a47ed706027e": {
-      "id": "a47ed706027e",
-      "description": "Matinee screening of Bitter Christmas at Vidiots in Eagle Rock, 3:45pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-15T13:20:06",
-      "confidence": "medium"
-    },
-    "c94be8201bed": {
-      "id": "c94be8201bed",
-      "description": "Matinee screening of The Chronicles of Narnia: The Lion, the Witch and the Wardrobe at Vidiots in Eagle Rock, 4pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-15T13:20:06",
-      "confidence": "high"
-    },
-    "cfe7dacaa9e3": {
-      "id": "cfe7dacaa9e3",
-      "description": "Screening of The Friend's House is Here at Vidiots in Eagle Rock, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-15T13:20:06",
-      "confidence": "medium"
-    },
-    "1c5b15853868": {
-      "id": "1c5b15853868",
-      "description": "Vidiots Hornyfest screening of Call Me by Your Name in Eagle Rock, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-15T13:20:06",
-      "confidence": "high"
-    },
     "8a4ad23f706a": {
       "id": "8a4ad23f706a",
       "description": "New Year's Eve party at The Roxy on the Sunset Strip, 9pm, billed as a Swamp Dogg benefit for Parkinson's disease research with a Celebrity Telethon listed.",
@@ -6692,13 +6632,6 @@
     "454b0fd97b5b": {
       "id": "454b0fd97b5b",
       "description": "Monthly Second Sunday synthesizer soundbath at the Vintage Synthesizer Museum in Los Angeles (12-1:30pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-18T13:23:45",
-      "confidence": "high"
-    },
-    "b8f6eae9388a": {
-      "id": "b8f6eae9388a",
-      "description": "Water Tower with John C. Reilly, a live album recording at Largo at the Coronet in West Hollywood (8pm).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-18T13:23:45",
       "confidence": "high"
@@ -9217,13 +9150,6 @@
       "enriched_at": "2026-12-28T13:16:07",
       "enriched_tier": "full"
     },
-    "a4b6df9d30ca": {
-      "id": "a4b6df9d30ca",
-      "description": "Electronic after-hours night at The Lexington in DTLA, starting 11pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-23T13:30:56",
-      "confidence": "high"
-    },
     "21c4872b71ae": {
       "id": "21c4872b71ae",
       "description": "Electronic after-hours night at The Lexington in DTLA, starting 11pm.",
@@ -9577,13 +9503,6 @@
     "3037f2afef22": {
       "id": "3037f2afef22",
       "description": "Olivia Rodrigo's The Unraveled Tour at Intuit Dome in Inglewood, Jan 28, with The Last Dinner Party and Devon Again; this listing is the random-seat Silver Star Tickets ($20 plus fees, sold in pairs).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-24T13:16:15",
-      "confidence": "high"
-    },
-    "93aab3b169f2": {
-      "id": "93aab3b169f2",
-      "description": "35mm screening of The Further Mis-Adventures of Cliff Booth at the Vista Theater in Los Feliz (3pm and 7:30pm showings).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-24T13:16:15",
       "confidence": "high"
@@ -11630,13 +11549,6 @@
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "high"
     },
-    "e0652c38b913": {
-      "id": "e0652c38b913",
-      "description": "Early-morning afterparty at Tooneyverse in downtown LA, roughly 5am-noon, $15+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "high"
-    },
     "1ee7a812b775": {
       "id": "1ee7a812b775",
       "description": "Early-morning afterparty at Tooneyverse in downtown LA, roughly 5am-noon, $15+.",
@@ -11899,13 +11811,6 @@
     "e069352385cc": {
       "id": "e069352385cc",
       "description": "Vinyl-only open-air day-into-night session with Goodtunes and natebytheway, 6pm-12am; venue TBA, free before 7pm, $23-34 after.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "medium"
-    },
-    "7f7aa0d11663": {
-      "id": "7f7aa0d11663",
-      "description": "Early-morning electronic afterparty at Tooneyverse, 5am start; no lineup listed.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "medium"
@@ -12393,13 +12298,6 @@
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "medium"
     },
-    "0f755fa8dcb6": {
-      "id": "0f755fa8dcb6",
-      "description": "Daytime beach music series at Ahau Tulum in Tulum, Mexico, Dec 28 to Jan 10, from noon until sunset, run by SET Underground.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "high"
-    },
     "9fc895d1fff5": {
       "id": "9fc895d1fff5",
       "description": "Daft Disko's New Year's Eve party at the Moroccan Lounge in the Arts District, starting 9pm.",
@@ -12603,13 +12501,6 @@
       "enriched_at": "2026-12-28T13:16:07",
       "confidence": "medium"
     },
-    "928988a9742c": {
-      "id": "928988a9742c",
-      "description": "Permanent Records Roadhouse in Cypress Park, a record store and venue open 12-6pm; no performance lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-28T13:16:07",
-      "confidence": "low"
-    },
     "f3d620d70352": {
       "id": "f3d620d70352",
       "description": "6AM and IndustryHours fundraiser event at The Last Bookstore in DTLA starting noon; the venue is listed as TBA.",
@@ -12798,6 +12689,545 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-28T13:16:07",
       "confidence": "medium"
+    },
+    "cbff036e953e": {
+      "id": "cbff036e953e",
+      "description": "All-night electronic set from Patrick Holland and Vlada at a downtown LA venue still to be announced (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "6d2fc554dd06": {
+      "id": "6d2fc554dd06",
+      "description": "Electronic night \"Sorbet\" with Shane Thomas, Miracles, Geoboi, Wilson Good and MVSX at an Echo Park venue still TBA (11pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "deb4b5f393d1": {
+      "id": "deb4b5f393d1",
+      "description": "Pulp Fiction screened on 16mm at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "914ce3d6bfa9": {
+      "id": "914ce3d6bfa9",
+      "description": "Afternoon electronic session \"Freak Scene\" with DJ Jenny LSQ at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "9b511be71dea": {
+      "id": "9b511be71dea",
+      "description": "Afternoon electronic session \"Detention\" with DJ Naeem at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "520101be2460": {
+      "id": "520101be2460",
+      "description": "Electronic night \"Integrate\" with Aali Rehman and RN ISMO at Library Bar DTLA (9pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "aa508cda788a": {
+      "id": "aa508cda788a",
+      "description": "Afternoon electronic session \"Freak Scene\" with DJ Jenny LSQ at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "bff6417cdeac": {
+      "id": "bff6417cdeac",
+      "description": "ORIGIN presents MTRNM, an electronic night at ORIGIN in Los Angeles (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "80842f7cc532": {
+      "id": "80842f7cc532",
+      "description": "Afternoon electronic session \"Detention\" with DJ Naeem at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "8d55e0080492": {
+      "id": "8d55e0080492",
+      "description": "Afternoon electronic session \"Freak Scene\" with DJ Jenny LSQ at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "f157a1ac523c": {
+      "id": "f157a1ac523c",
+      "description": "Afternoon electronic session \"Detention\" with DJ Naeem at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "a2224823dc63": {
+      "id": "a2224823dc63",
+      "description": "Afternoon electronic session with DJ Shroomdaddy at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "62e272fa18a9": {
+      "id": "62e272fa18a9",
+      "description": "Late-night electronic DJ set by DJ Shay Elys at Del Monte Speakeasy in Venice (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "ad53324ab84e": {
+      "id": "ad53324ab84e",
+      "description": "Screening of Shock Treatment at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "f0add0273d96": {
+      "id": "f0add0273d96",
+      "description": "Book event with Friedman, Talone and Smart from Krupskaya Books at 2220 Arts + Archives in Historic Filipinotown (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "4cbdec5b2c17": {
+      "id": "4cbdec5b2c17",
+      "description": "Screening of Top Hat at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "553404fd9ae8": {
+      "id": "553404fd9ae8",
+      "description": "Reggaeton and 2000s throwback night (perreo classics and Y2K bangers) at Catch One in Mid-City (9:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "4fe109fbcbe8": {
+      "id": "4fe109fbcbe8",
+      "description": "New Year's Eve masquerade party at Moss in Los Angeles (8pm) with Henry Pope, PATRICIO, BL SUEDE and Le Fronk.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "88aa413900cd": {
+      "id": "88aa413900cd",
+      "description": "New Year's Eve night at Thunderbolt, an Echo Park cocktail bar; free entry, reservations recommended.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "03c3ef556782": {
+      "id": "03c3ef556782",
+      "description": "Local's Night live music at The Venice West in Venice (7pm) with Montgomery Taylor, Welcome Stranger and others.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "e4b4136076cc": {
+      "id": "e4b4136076cc",
+      "description": "Kailyn Hype performs at Del Monte Speakeasy in Venice (10pm); the listing gives no further detail.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "low"
+    },
+    "accefcc7f6ad": {
+      "id": "accefcc7f6ad",
+      "description": "Screening of the 1976 musical Bugsy Malone at the Vista Theater in Los Feliz (2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "78e5a4b14dc6": {
+      "id": "78e5a4b14dc6",
+      "description": "Screening of the 1976 musical Bugsy Malone at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "c57469aecd2c": {
+      "id": "c57469aecd2c",
+      "description": "Ryan Jackson-Embola show at Del Monte Speakeasy in Venice (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "be87284938bd": {
+      "id": "be87284938bd",
+      "description": "Beatles-themed brunch with The Beat 5 at The Venice West in Venice (11am).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "026bb6c1e1bc": {
+      "id": "026bb6c1e1bc",
+      "description": "Screening of Gaslight at the Vista Theater in Los Feliz (2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "3d3690bc47e2": {
+      "id": "3d3690bc47e2",
+      "description": "Ann Magnuson's Bongwater Cabaret with special guests at Zebulon in Frogtown (7pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "7a8b89409c73": {
+      "id": "7a8b89409c73",
+      "description": "Salsa night pop-up at The Venice West in Venice with Vibroso and DJ Jimmy Rumba (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "e208d3c197da": {
+      "id": "e208d3c197da",
+      "description": "Screening of Ride Lonesome at the Vista Theater in Los Feliz (2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "0f7291ca96d8": {
+      "id": "0f7291ca96d8",
+      "description": "Nemzzz's Locked In tour stop at The Echo in Echo Park (7pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "910792157368": {
+      "id": "910792157368",
+      "description": "20th-anniversary screening of The Prestige at the Vista Theater in Los Feliz (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "db3dc2b410db": {
+      "id": "db3dc2b410db",
+      "description": "Recurring Saturday Afrobeats night at Jungle Hollywood in Hollywood (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "1282242fba93": {
+      "id": "1282242fba93",
+      "description": "Screening of All of a Sudden at Vidiots in Eagle Rock (7pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "9dca493ae717": {
+      "id": "9dca493ae717",
+      "description": "Ben Williams Band live at Del Monte Speakeasy in Venice (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "e9d6ac32a20c": {
+      "id": "e9d6ac32a20c",
+      "description": "Madds Buckley live at The Roxy in West Hollywood (8pm), with support from Sparkbird.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "8cbf73a66c84": {
+      "id": "8cbf73a66c84",
+      "description": "Touring production of Disney's The Lion King at the Hollywood Pantages Theatre (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "0fec197a4e3d": {
+      "id": "0fec197a4e3d",
+      "description": "Doc Meets World live music at the Fonda Theatre in Hollywood (8pm); the listing gives little further detail.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "low"
+    },
+    "2dd87a5834f4": {
+      "id": "2dd87a5834f4",
+      "description": "Live album recording by the band Water Tower with John C. Reilly at Largo at the Coronet (8pm, $40).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "2399c5fe7e9b": {
+      "id": "2399c5fe7e9b",
+      "description": "Merkules live at The Parish at House of Blues Anaheim (7pm), all ages, general admission standing.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "017ab768c7ea": {
+      "id": "017ab768c7ea",
+      "description": "Free New Year's Eve disco party at the East Hollywood wine bar Tabula Rasa Bar, 9pm until past midnight (21+).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "5ba4d9c20403": {
+      "id": "5ba4d9c20403",
+      "description": "'Freak Scene' electronic night with DJ Jenny LSQ at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "fef0ed534fab": {
+      "id": "fef0ed534fab",
+      "description": "'Detention' electronic night with DJ Naeem at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "3977a2f48c0a": {
+      "id": "3977a2f48c0a",
+      "description": "Screening of Pulp Fiction on 16mm at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "dc2a0905ddd8": {
+      "id": "dc2a0905ddd8",
+      "description": "'Freak Scene' electronic night with DJ Jenny LSQ at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "1640b111be4c": {
+      "id": "1640b111be4c",
+      "description": "Screening of Pulp Fiction on 16mm at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "5aab6972686d": {
+      "id": "5aab6972686d",
+      "description": "Multi-artist music night at 2220 Arts + Archives in Historic Filipinotown with VORA, 다인 Deine, Michael Flanagan and Violet Hannesena (8pm, $20).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "200072635795": {
+      "id": "200072635795",
+      "description": "Screening of Pulp Fiction on 16mm at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "f3884e6d1eb6": {
+      "id": "f3884e6d1eb6",
+      "description": "Live show at The Smell in DTLA presented by Twoth, with DEAD YOU, Die Criminal and DEMIRAY (8:30pm, $12 advance / $15 at the door).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "b196c45a67f5": {
+      "id": "b196c45a67f5",
+      "description": "Screening of Pulp Fiction on 16mm at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "2c7f0acad30b": {
+      "id": "2c7f0acad30b",
+      "description": "Disco day party at Jungle Hollywood with Derrick Carter, Colette, Wally Callerio and Dayhota (Saturday 4-9pm, 21+).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "fee5456850d0": {
+      "id": "fee5456850d0",
+      "description": "One-hour New Year's Day sound bath sessions at the Philosophical Research Society in Los Feliz, at 2pm and 4pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "2e743e36c6d5": {
+      "id": "2e743e36c6d5",
+      "description": "DJ Crenshaw at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "82584edb0a99": {
+      "id": "82584edb0a99",
+      "description": "'irL word' music night at The Virgil in East Hollywood (10pm, listed at $16.51).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "low"
+    },
+    "3d302589ab9c": {
+      "id": "3d302589ab9c",
+      "description": "DJ Crenshaw at Sid The Cat Auditorium in South Pasadena (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "302670bc7b0a": {
+      "id": "302670bc7b0a",
+      "description": "Screening listed as 'On the Town' at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "354e40e72592": {
+      "id": "354e40e72592",
+      "description": "'Club Saturno' club night themed around Rauw Alejandro at The Virgil in East Hollywood (10pm, listed at $13.65).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "55d8d6e3844c": {
+      "id": "55d8d6e3844c",
+      "description": "Free New Year's Eve dance party at Benny Boy Brewing in Lincoln Heights, 6pm to 12:30am (21+, no reservations).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "d51aa56517da": {
+      "id": "d51aa56517da",
+      "description": "'Katalyst' monthly residency at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "aa3c2271a61d": {
+      "id": "aa3c2271a61d",
+      "description": "Miles Lennox Quartet performing at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "298cc51ab61b": {
+      "id": "298cc51ab61b",
+      "description": "Nicolaus Gelin performing at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "1178294d22f9": {
+      "id": "1178294d22f9",
+      "description": "'The Shared Song Sessions' live music night at The Venice West in Venice (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "2188cdf5f795": {
+      "id": "2188cdf5f795",
+      "description": "'WST CMPLX' night with Jade Antenna and DJ Jacob Han at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "73154588f019": {
+      "id": "73154588f019",
+      "description": "Astrid K Quartet performing at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "9bb1554cc665": {
+      "id": "9bb1554cc665",
+      "description": "Screening of Gaslight at the Vista Theater in Los Feliz (2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "74c6bee4ff9a": {
+      "id": "74c6bee4ff9a",
+      "description": "Screening of Gaslight at the Vista Theater in Los Feliz (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "14a2b65208b8": {
+      "id": "14a2b65208b8",
+      "description": "Screening of Ride Lonesome at the Vista Theater in Los Feliz (2pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "d8c80d80f6ee": {
+      "id": "d8c80d80f6ee",
+      "description": "'Tuesday Happenings' hosted by Paul Cornish at Sam First in Westchester (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "b6c33c71e406": {
+      "id": "b6c33c71e406",
+      "description": "'Amy Winehouse: Through the Lens of Jazz & Soul' show featuring Ines Belayouni at The Venice West in Venice (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "5e7e4d55a280": {
+      "id": "5e7e4d55a280",
+      "description": "'Milk Crate Mic' live music night at Maui Sugar Mill Saloon in Tarzana (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "low"
+    },
+    "4ff2769eb3e4": {
+      "id": "4ff2769eb3e4",
+      "description": "New Year's Eve party at The Mystic Museum, a Burbank oddities museum, 9pm to 1:30am (21+, $10.01-$33.42).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "6f4339ecf389": {
+      "id": "6f4339ecf389",
+      "description": "Veritus Miller & The Truth Troupe performing at Del Monte Speakeasy in Venice (8pm, listed at $14.63).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "0adec5f1ba68": {
+      "id": "0adec5f1ba68",
+      "description": "'Promised Land' presented by Ashton and Kentyah, featuring Paul Ill and Joe Kuras, at The Mint in Mid-City (7pm, $18.54).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "f5d4ff74a7bf": {
+      "id": "f5d4ff74a7bf",
+      "description": "'Aces Back to Back: A Jam Band Celebration' at The Mint in Mid-City (7pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "e164b08c108a": {
+      "id": "e164b08c108a",
+      "description": "Christine D'Clario's 'La Novia Tour' concert at YouTube Theater in Inglewood (8pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
+    },
+    "0fb457895299": {
+      "id": "0fb457895299",
+      "description": "'Joy To The World: Celebrate Chuck Negron' show at Whisky A Go Go in West Hollywood (7pm), with Chuck Negron, Tony Orlando, Paul Williams, Paul Stanley and others.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "d5905d698342": {
+      "id": "d5905d698342",
+      "description": "'The After Party Sundays' Sunday night party at Jungle Hollywood (10pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "medium"
+    },
+    "ddb3a20b9f8f": {
+      "id": "ddb3a20b9f8f",
+      "description": "'Yost Saturdays presents Ritmo Celestial,' an old-school reggaeton party at The Yost Theater in Santa Ana (10pm, free, 21+).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-29T13:18:13",
+      "confidence": "high"
     }
   },
   "artists": {
@@ -17516,6 +17946,14 @@
     "gi gi": {
       "note": "Texan producer working in ambient dub and downtempo; released the album In Lieu on Mood Hut.",
       "seen": "2026-12-28T13:16:07"
+    },
+    "the vigodas": {
+      "note": "Conan O'Brien's rock/rockabilly band, debuted in LA in August 2026: Conan on vocals and guitar with session and touring players Jason Roberts, Erik Kertes, Ben Alleman and Josh Adams.",
+      "seen": "2026-12-29T13:18:13"
+    },
+    "olas perdidas": {
+      "note": "Crosses Veracruz son jarocho (jarana, requinto) with Morricone-style spaghetti western writing; members have scored surf films including 180° South.",
+      "seen": "2026-12-29T13:18:13"
     }
   }
 }

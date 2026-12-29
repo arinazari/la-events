@@ -2,11 +2,11 @@
 
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
-| [2027-01-01](2027-01-01.md) | 17 | Eddie C (Open to Close) at Bar Franca |
-| [2027-01-08](2027-01-08.md) | 18 | Sasha & John Digweed |
-| [2027-01-15](2027-01-15.md) | 17 | Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G |
-| [2027-01-22](2027-01-22.md) | 15 | Afters @ Tooneyverse |
-| [2027-01-29](2027-01-29.md) | 18 | Wh0, Toad |
+| [2027-01-01](2027-01-01.md) | 18 | Eddie C (Open to Close) at Bar Franca |
+| [2027-01-08](2027-01-08.md) | 19 | Sasha & John Digweed |
+| [2027-01-15](2027-01-15.md) | 18 | Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G |
+| [2027-01-22](2027-01-22.md) | 16 | Afters @ Tooneyverse |
+| [2027-01-29](2027-01-29.md) | 19 | Wh0, Toad |
 | [2027-02-05](2027-02-05.md) | 17 | Hot Since 82 |
 | [2027-02-12](2027-02-12.md) | 20 | WORK presents Dubfire20: Dubfire, Truncate, & NEKTER |
 | [2027-02-19](2027-02-19.md) | 20 | Midnight Lovers with Make A Dance b2b Moxie - All Night Long |

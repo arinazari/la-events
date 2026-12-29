@@ -609,18 +609,22 @@ sources:
   - name: Largo at the Coronet
     category: comedy
     method: scrape
-    url: https://www.largo-la.com/calendar/
+    url: https://www.largo-la.com/
     priority: 2
     status: active
-    notes: Comedy + music hybrid; lineups often unannounced ("and friends") — high hit rate anyway.
+    notes: >
+      Comedy + music hybrid; lineups often unannounced ("and friends") — high hit rate anyway.
+      URL corrected 2026-12-29 (the /calendar/ path 404s; the full calendar is on the homepage).
 
   - name: Dynasty Typewriter
     category: comedy
     method: scrape
-    url: https://www.dynastytypewriter.com/calendar
+    url: https://calendar.dynastytypewriter.com/
     priority: 2
     status: active
-    notes: Westlake; alt-comedy. Close to Silver Lake.
+    notes: >
+      Westlake; alt-comedy. Close to Silver Lake. URL corrected 2026-12-29 (the main site's
+      /calendar redirects in a chain; the calendar subdomain reads cleanly via WebFetch).
 
   - name: Elysian Theater (Frogtown)
     category: comedy
@@ -876,7 +880,10 @@ sources:
     url: https://santamonica.harvelles.com/calendar
     priority: 3
     status: active
-    notes: Blues/soul/funk/burlesque since 1931. Seat Engine ticketing; no JSON-LD.
+    notes: >
+      Blues/soul/funk/burlesque since 1931. Seat Engine ticketing; no JSON-LD. The bare URL shows
+      the CURRENT month; use /calendar?month=M&year=YYYY for later ones and check the selected
+      month before trusting dates (a December page was read as January on 2026-12-29).
   - name: The Dresden (Los Feliz)
     category: live_music
     method: webfetch

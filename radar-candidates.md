@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/28/2026 deterministically (no API). 189 candidates. Signals: big-venue 153, festival 32, tracked 5._
+_Generated 12/29/2026 deterministically (no API). 190 candidates. Signals: big-venue 154, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -248,6 +248,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 3/5 | 2 | Tim Allen - Ages 21+ | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Sun 3/7 | 2 | Elevation Worship & Steven Furtick | Kia Forum | big-venue | [link](https://www.ticketmaster.com/elevation-worship-steven-furtick-inglewood-california-03-07-2027/event/09006528E7F4DAA3) |
 | Sun 3/7 | 2 | A-Lin JOURNEY WORLD TOUR 2027 - Los Angeles | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/alin-journey-world-tour-2027-los-inglewood-california-03-07-2027/event/0A006588D531A3D2) |
+| Thu 3/11 | 2 | XSCAPE - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkpf4) |
 | Wed 3/17 | 2 | Don Omar "The Last King World Tour" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-03-17-2027/event/090064AFE55AB260) |
 | Sun 3/21 | 2 | Dustin Lynch - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAAIrp) |
 | Wed 3/31 | 2 | Brad Paisley - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkZOg) |

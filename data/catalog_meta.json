@@ -1,10 +1,10 @@
 {
-  "version": "2716548cc563",
-  "content_version": "c90748d05577",
-  "count": 3086,
-  "fetched_at": "2026-12-28T13:16:58+00:00",
-  "added": 39,
-  "updated": 96,
+  "version": "823be4cfca78",
+  "content_version": "b2d7182c50e9",
+  "count": 3152,
+  "fetched_at": "2026-12-29T13:16:31+00:00",
+  "added": 87,
+  "updated": 99,
   "changes": [
     {
       "title": "The Midnight Rider Band (An Allman Brothers Revival)",
@@ -31,43 +31,43 @@
       ]
     },
     {
-      "title": "Slow Coast",
+      "title": "Megan Mullally and her band, Nancy And Beth",
       "date": "2027-01-30",
-      "venue": "Permanent Records Roadhouse",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "The Untouchables",
-      "date": "2027-01-30",
-      "venue": "The Venice West",
+      "venue": "Largo at the Coronet",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "Pink Fuzz",
+      "title": "Kate Berlant and Friends",
       "date": "2027-01-29",
-      "venue": "Permanent Records Roadhouse",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "No Duh (No Doubt Tribute) - New Year's Eve w/ Tribute to The Presidents of the USA",
-      "date": "2026-12-31",
-      "venue": "The Venice West",
+      "venue": "Largo at the Coronet",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "NYE Karaoke Night",
+      "title": "New Year's Eve at Dynasty Typewriter! w/ Jared Goldstein, Megan Gailey, Guy Branum, Felicia Folkes, Biniam Bizuneh, Luke Mones + More!",
       "date": "2026-12-31",
-      "venue": "Permanent Records Roadhouse",
+      "venue": "Dynasty Typewriter",
       "fields": [
-        "status"
+        "price"
+      ]
+    },
+    {
+      "title": "Casa de Onda New Year's Eve Party, Costa Mesa",
+      "date": "2026-12-31",
+      "venue": "1870 Harbor Blvd (Costa Mesa)",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Moet & Chandon's Baccarat: A New Year's Eve Soiree - Mariane Welter, L3XI, Christy Lawrence",
+      "date": "2026-12-31",
+      "venue": "Say Yes",
+      "fields": [
+        "start"
       ]
     },
     {
@@ -79,21 +79,11 @@
       ]
     },
     {
-      "title": "Factory 93 presents Bob Moses (Club Set) All Night Long",
-      "date": "2027-03-13",
-      "venue": "560 S Mission Rd.",
+      "title": "Moojo",
+      "date": "2027-01-02",
+      "venue": "Sound Nightclub (Los Angeles)",
       "fields": [
-        "price",
-        "start"
-      ]
-    },
-    {
-      "title": " Pretty But Wicked Presents: CFCF",
-      "date": "2027-03-13",
-      "venue": "Teragram Ballroom",
-      "fields": [
-        "price",
-        "start"
+        "price"
       ]
     },
     {
@@ -105,52 +95,52 @@
       ]
     },
     {
-      "title": "Danny Avila",
+      "title": "Minimal Effort: Sven V\u00e4th Extended Set",
+      "date": "2027-03-13",
+      "venue": "ORIGIN",
+      "fields": [
+        "start",
+        "lineup"
+      ]
+    },
+    {
+      "title": "Watkins Family Hour",
       "date": "2027-03-05",
-      "venue": "Academy LA",
+      "venue": "Largo at the Coronet",
       "fields": [
-        "price",
         "start"
       ]
     },
     {
-      "title": "Straight Tequila Night",
+      "title": "Pete Holmes: Living At Largo",
       "date": "2027-01-06",
-      "venue": "The Venice West",
+      "venue": "Largo at the Coronet",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "The Elvis Presley Birthday Bash",
+      "title": "Jeff Parker ETA IVtet",
       "date": "2027-01-07",
-      "venue": "The Venice West",
+      "venue": "Sid The Cat Auditorium",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Gary Gulman's 7th Hour",
+      "date": "2027-01-09",
+      "venue": "Largo at the Coronet",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "Live Forever - Tribute to Oasis",
+      "title": "Happy Wife Happy Life LIVE!",
       "date": "2027-01-09",
-      "venue": "The Venice West",
+      "venue": "Dynasty Typewriter",
       "fields": [
         "start"
-      ]
-    },
-    {
-      "title": "Wall of Sound + Weir Forever",
-      "date": "2027-01-09",
-      "venue": "The Venice West",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Dustin Wong",
-      "date": "2027-01-09",
-      "venue": "Permanent Records Roadhouse",
-      "fields": [
-        "status"
       ]
     },
     {
@@ -162,11 +152,19 @@
       ]
     },
     {
-      "title": "Ughh",
-      "date": "2027-01-16",
-      "venue": "Permanent Records Roadhouse",
+      "title": "Gary Gulman's 7th Hour",
+      "date": "2027-01-10",
+      "venue": "Largo at the Coronet",
       "fields": [
-        "status"
+        "start"
+      ]
+    },
+    {
+      "title": "Dinosaur Improv w/ Paul Scheer",
+      "date": "2027-01-16",
+      "venue": "Largo at the Coronet",
+      "fields": [
+        "start"
       ]
     },
     {
@@ -178,48 +176,36 @@
       ]
     },
     {
-      "title": "Fragile Porcelain Mice",
-      "date": "2027-01-16",
-      "venue": "Permanent Records Roadhouse",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "Talk Time",
+      "title": "Nocturna: Per Hammar, Truncate, Madeline, Swan Drama, Max Gor, Semko (Live), Adam Rose, Yanaiv, Capes B2B Adult Hits, Nanaceba B2B Stepushin, Hazy B2B H.U.D.L, Komlev, Dvvid, Rubbermiro, Blind Mutation, Vortic",
       "date": "2027-01-15",
-      "venue": "Permanent Records Roadhouse",
+      "venue": "TBA - DTLA",
       "fields": [
-        "status"
+        "lineup"
       ]
     },
     {
-      "title": "\"Tuesday Happenings\": Hosted by Gerald Clayton",
-      "date": "2027-01-12",
-      "venue": "Sam First",
+      "title": "Exhibition Opening | First Communion by AJ Paez",
+      "date": "2027-01-15",
+      "venue": "Junior High",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "Details coming soon...",
-      "date": "2027-01-14",
-      "venue": "Permanent Records Roadhouse",
+      "title": "All Star Show Celebration for Together California's Foster-Care Village",
+      "date": "2027-01-15",
+      "venue": "Largo at the Coronet",
       "fields": [
-        "status"
+        "start"
       ]
-    }
-  ],
-  "stale_sources": [
-    {
-      "source": "Dynasty Typewriter",
-      "days": 3,
-      "count": 35
     },
     {
-      "source": "editorial",
-      "days": 3,
-      "count": 26
+      "title": "LINDA PERRY (Rescheduled from 12/1 to 1/13)",
+      "date": "2027-01-13",
+      "venue": "Largo at the Coronet",
+      "fields": [
+        "start"
+      ]
     }
   ]
 }
