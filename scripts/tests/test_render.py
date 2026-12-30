@@ -352,16 +352,6 @@ def test_weekends_ahead_compressed_with_pointer():
     assert "(+" not in md.split("\n")[1]                           # single-date: no dates suffix
 
 
-def test_ops_banner_lives_in_footer_not_lede():
-    md = R.render_consolidated_md("2026-06-17", [("Next two weeks", _dm_cands())], [],
-                                  {"today": "2026-06-17", "meta": {}},
-                                  notice={"status": "expired", "days": 0},
-                                  dont_miss=R._dont_miss_md(_dm_cands()))
-    assert "Posh token expired" in md
-    assert md.index("## Don't miss") < md.index("Posh token expired")   # after the content
-    assert md.index("\n---\n") < md.index("Posh token expired")         # in the footer block
-
-
 def test_dont_miss_urgency_chips():
     tiered = {"title": "TieredShow", "iso_date": "2026-06-19", "venue": "V", "score": 9,
               "price": "$35 b4 11 / $47", "category": "electronic", "links": [],

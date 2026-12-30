@@ -66,8 +66,8 @@ hosted page will serve.
 
 ## Setup
 
-- Secrets (env vars, never committed): `TM_API_KEY` (free, developer.ticketmaster.com) and
-  `POSH_TOKEN` (~30-day Posh session JWT).
+- Secrets (env vars, never committed): `TM_API_KEY` (free, developer.ticketmaster.com).
+  `POSH_TOKEN` is optional (Posh answers anonymously; the token is only a fallback).
 - Allow network egress to app.ticketmaster.com, ra.co, dice.fm + the domains in `sources.yaml`.
 - Schedule the routine (`routines/daily-digest-prompt.md`) → commits to `main` → the Pages workflow
   redeploys the dashboard.

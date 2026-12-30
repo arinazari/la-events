@@ -8,7 +8,7 @@ import { readFileSync } from "node:fs";
 import { parse as yamlParse, parseDocument } from "yaml";
 import {
   applyDigestPatchDoc, newDigestDoc, applyProfilePatchDoc, applyPatchDoc, buildSystem, profileHash,
-  accumulateSSE, foldReaction, foldFeedback, buildTools,
+  accumulateSSE, foldReaction, foldFeedback, buildTools, textOf,
 } from "./concierge-worker.js";
 
 let passed = 0;
@@ -250,19 +250,28 @@ const SSE_OK = [
 /* ---- chat tool list: advisor rules ---- */
 {
   const names = (tools) => tools.map((t) => t.name);
-  const sonnet = buildTools({ advisorModel: "claude-opus-5-5", execModel: "claude-sonnet-5", canEdit: false });
+  const sonnet = buildTools({ advisorModel: "claude-opus-5-6", execModel: "claude-sonnet-5-6", canEdit: false });
   const adv = sonnet.find((t) => t.name === "advisor");
   assert.ok(adv, "Sonnet executor gets the Opus advisor");
-  assert.equal(adv.model, "claude-opus-5-5");
+  assert.equal(adv.model, "claude-opus-5-6");
   assert.equal(adv.max_uses, 1);                                    // one consult per API call
   assert.deepEqual(adv.caching, { type: "ephemeral" });             // advisor prompt cached
   assert.deepEqual(names(sonnet), ["advisor", "plan_with_friends"]);
-  const opus = buildTools({ advisorModel: "claude-opus-5-5", execModel: "claude-opus-5-5", canEdit: true });
+  const opus = buildTools({ advisorModel: "claude-opus-5-6", execModel: "claude-opus-5-6", canEdit: true });
   assert.ok(!names(opus).includes("advisor"), "Opus executor never consults itself");
   assert.equal(opus.length, 4);                                     // plan + taste/profile/digest edits
-  const off = buildTools({ advisorModel: "", execModel: "claude-sonnet-5", canEdit: false });
+  const off = buildTools({ advisorModel: "", execModel: "claude-sonnet-5-6", canEdit: false });
   assert.deepEqual(names(off), ["plan_with_friends"]);             // ADVISOR_MODEL="" disables it
   ok("tools: advisor capped + cached, skipped for an Opus executor or when disabled");
+}
+
+/* ---- reply text: a refusal never leaks a fragment ---- */
+{
+  const content = [{ type: "thinking", thinking: "" }, { type: "text", text: "Go to" }];
+  assert.equal(textOf({ stop_reason: "end_turn", content }), "Go to");
+  assert.match(textOf({ stop_reason: "refusal", content }), /declined/);
+  assert.match(textOf({ stop_reason: "refusal", content: [] }), /declined/);
+  ok("reply: refusal yields an honest line, not a fragment");
 }
 
 console.log(`\nall ${passed} worker edit tests passed`);

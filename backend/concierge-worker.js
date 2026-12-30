@@ -63,11 +63,11 @@ import CalendarCore from "../dashboard/calendar-core.js";
 // prefix: the page flags a stale deploy by comparing DATE PREFIXES against its
 // MIN_BACKEND_VERSION (dashboard/index.html) — day granularity only, the suffix is free-form
 // (same-day suffixes don't sort: "-stream10" < "-stream2").
-const VERSION = "2026-10-06-cal-verdicts";
+const VERSION = "2026-12-30-models-5-6";
 
 const DEFAULTS = {
-  ANTHROPIC_MODEL: "claude-sonnet-5",     // executor — does the bulk of generation
-  ADVISOR_MODEL: "claude-opus-5-5",        // advisor — consulted for multi-step planning (the newest Opus; must be a valid advisor for the executor)
+  ANTHROPIC_MODEL: "claude-sonnet-5-6",   // executor — does the bulk of generation
+  ADVISOR_MODEL: "claude-opus-5-6",        // advisor — consulted for multi-step planning (the newest Opus; must be a valid advisor for the executor)
   EFFORT: "medium",                         // executor effort: low | medium | high | xhigh | max
   DATA_URL: "https://arinazari.github.io/la-events/data.json",
   ALLOWED_ORIGIN: "https://arinazari.github.io",
@@ -335,8 +335,8 @@ function toolStatusLine(uses) {
  * Opus would have Opus consulting Opus, paying twice for the same brain. When present it's held
  * to ONE consult per API call (the post-tool follow-up call gets its own) and its prompt is cached
  * (5-min TTL), so a follow-up turn re-reads the ~20K-token grounded prefix at ~0.1x instead of full
- * Opus input price. The pair must be one Anthropic accepts (else EVERY request 400s): Sonnet 5 takes
- * Opus 5.5 or 4.8, Sonnet 5.5 rejects any Opus 4.x — bump them together. Opus 5.x advice
+ * Opus input price. The pair must be one Anthropic accepts (else EVERY request 400s): Sonnet 5.6
+ * takes Opus 5, 5.5 or 5.6 and rejects any Opus 4.x — bump them together. Opus 5.x advice
  * arrives encrypted (advisor_redacted_result); that's fine here, the Worker never reads it, only
  * echoes the block back within the request. Exported for tests. */
 export function buildTools({ advisorModel, execModel, canEdit }) {
@@ -452,7 +452,10 @@ export async function accumulateSSE(body, onEvent) {
   msg.content = msg.content.filter((b) => b && b.type);
   return msg;
 }
-function textOf(data) {
+export function textOf(data) {
+  // A safety-classifier decline is an HTTP 200 with empty or cut-off content — say so plainly
+  // rather than serving a fragment or "(no answer)".
+  if (data.stop_reason === "refusal") return "I couldn't answer that one — the model declined it. Try rephrasing.";
   return (data.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n").trim();
 }
 
@@ -1521,7 +1524,7 @@ export function foldFeedback(text, rec) {
  * AUTH: the caller must present the SAME session JWT this Worker holds as its POSH_TOKEN
  * secret (constant-time compare) — the digest runner already has it, so the relay adds no new
  * secret anywhere, and a stranger can't use this route to tunnel past Posh's bot wall.
- * Consequence: the ~monthly re-capture now updates THREE copies — cloud env, GH Actions,
+ * Consequence: a re-captured token (rarely needed — Posh answers anonymously) updates THREE copies — cloud env, GH Actions,
  * and `npx wrangler secret put POSH_TOKEN` — and a drifted Worker copy answers 401
  * x-posh-relay:auth-mismatch, which the fetcher reports as its own footer line (never as
  * token expiry).

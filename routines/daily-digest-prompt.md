@@ -6,7 +6,7 @@ as the routine prompt; repo = this one. Runs **daily** and maintains a rolling s
 every day as new events are announced and lineups firm up.
 
 Configure in the routine's environment (not here): the daily schedule, the network policy (outbound to
-app.ticketmaster.com, ra.co, dice.fm + the domains in sources.yaml), `TM_API_KEY` / `POSH_TOKEN`, and
+app.ticketmaster.com, ra.co, dice.fm + the domains in sources.yaml), `TM_API_KEY`, and
 **pre-approval for the fan-out tools** — allow the Agent/Task tool (and the Workflow tool, if you use it)
 so an unattended run doesn't block on an "Allow Claude to run a workflow/agent?" prompt and hang in
 *Running* (see the scheduled-run note below).
@@ -100,8 +100,7 @@ Run the la-events digest per .claude/skills/la-events/SKILL.md, in **weekend-set
    opening this stretch + notable one-night screenings; films appear in no other section, the
    site's marquee page carries what's now playing), **Around town** (city-pulse, NOT
    taste-ranked, de-duped against the slate, film-free), and **on the radar**. All slate content
-   is the editor slate (assemble over the scored pool + verdicts); ⭐ = the editor's must-sees. Ops notices (Posh-token expiry,
-   coverage gaps) render in the FOOTER — never restate them in the intro. Also keep the
+   is the editor slate (assemble over the scored pool + verdicts); ⭐ = the editor's must-sees. Ops notices (coverage gaps) render in the FOOTER — never restate them in the intro. Also keep the
    **per-weekend look-ahead** (backend option for the dashboard's per-weekend view): for each of the
    next ~16 weekends keyed by the **Friday**, `python scripts/render_digest.py --from <Fri> --to <Sun>
    --md digests/weekends/<Fri>.md`. Near weekends fill out; far
@@ -205,10 +204,3 @@ Run the la-events digest per .claude/skills/la-events/SKILL.md, in **weekend-set
 > NOT email. The planned delivery is a **hosted, bookmarkable page** served from these artifacts,
 > with on-page actions (re-scan sources, request an ad-hoc digest from the LLM). See ROADMAP
 > "Hosted page". Until it exists, open the committed weekend `.md` directly.
->
-> **Operational nudges ride in the digest, not your inbox** (consistent with no-email):
-> `render_digest --consolidated` auto-adds a **Posh-token re-auth banner** at the top of
-> `digests/latest.md` when `POSH_TOKEN` is within 5 days of expiry (or already dead) —
-> Posh has no token refresh, so the JWT must be re-captured by hand ~monthly. It's automatic
-> (reads the token's own expiry; no action in this routine). Sanity-check anytime with
-> `python scripts/posh_token_status.py`.

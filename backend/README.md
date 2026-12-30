@@ -290,9 +290,9 @@ fingerprint before debugging anything else.
 | `ANTHROPIC_API_KEY` | `wrangler secret put` | **required** — your Anthropic key |
 | `CONCIERGE_TOKEN`   | `wrangler secret put` | optional shared token gating the proxy (see Auth) |
 | `GITHUB_TOKEN`      | `wrangler secret put` | optional — a **fine-grained PAT scoped to this repo, Contents: read & write**. That one scope covers taste **and** profile self-edit AND the refresh/update buttons (the `repository_dispatch` endpoint requires Contents: write — *not* Actions). Set it to enable those; leave it unset and the Worker is chat-only. |
-| `POSH_TOKEN`        | `wrangler secret put` | optional — enables the `/posh` relay: `scripts/fetch_posh.py` retries through it when posh.vip's Cloudflare challenges the digest runner's datacenter IP (cloud sessions, GH Actions). Same session JWT as everywhere else; the route requires the caller to present a matching one, so **update this copy too at each ~monthly re-capture** or the fetcher will flag "sync the Worker copy". Unset → the route answers 501 and the fetcher degrades with an honest footer line. |
-| `ANTHROPIC_MODEL`   | `wrangler.toml [vars]` | **executor** model — does the bulk of generation (default `claude-sonnet-5`) |
-| `ADVISOR_MODEL`     | `wrangler.toml [vars]` | **advisor** the executor consults for multi-step planning (default `claude-opus-5-5`, the newest Opus — bump it when a newer one ships; `""` disables; must be a valid advisor for the executor — see Quality & cost; skipped automatically when the executor *is* this model) |
+| `POSH_TOKEN`        | `wrangler secret put` | optional — enables the `/posh` relay: `scripts/fetch_posh.py` retries through it when posh.vip's Cloudflare challenges the digest runner's datacenter IP (cloud sessions, GH Actions). Rarely needed: Posh answers anonymously, so the relay only matters while Cloudflare is challenging the runner. It needs the same live session JWT here and in the runner's `POSH_TOKEN`; without one the fetcher skips the relay and reports the block in the footer. |
+| `ANTHROPIC_MODEL`   | `wrangler.toml [vars]` | **executor** model — does the bulk of generation (default `claude-sonnet-5-6`) |
+| `ADVISOR_MODEL`     | `wrangler.toml [vars]` | **advisor** the executor consults for multi-step planning (default `claude-opus-5-6`, the newest Opus — bump it when a newer one ships; `""` disables; must be a valid advisor for the executor — see Quality & cost; skipped automatically when the executor *is* this model) |
 | `EFFORT`            | `wrangler.toml [vars]` | executor effort `low`/`medium`/`high`/`xhigh`/`max` (default `medium`) |
 | `MAX_TOKENS`        | `wrangler.toml [vars]` | output cap (default `8000`; raise if complex plans truncate — `stop_reason: max_tokens`) |
 | `DATA_URL`          | `wrangler.toml [vars]` | the published `data.json` to ground on (profile feeds are derived from it) |
@@ -305,22 +305,23 @@ fingerprint before debugging anything else.
 Tuned for **good multi-step planning at a sane per-message cost** (2026-09 model-tiering pass —
 it used to run Sonnet 4.6 at `max` with an uncapped, uncached Opus consult on every request):
 
-- **Advisor mode** — the cheap **executor** (Sonnet 5) does the generation and consults a stronger
-  **advisor** (Opus 5.5, the newest Opus) for planning (the `advisor_20260301` server tool).
+- **Advisor mode** — the cheap **executor** (Sonnet 5.6) does the generation and consults a stronger
+  **advisor** (Opus 5.6, the newest Opus) for planning (the `advisor_20260301` server tool).
   Opus-level plans at Sonnet-level bulk cost. The consult is capped at **one per API call**
   (`max_uses: 1`; the post-tool follow-up call gets its own) and its prompt is **cached** (5-min
   TTL), so a follow-up turn re-reads the grounded prefix at ~0.1× instead of full Opus input price.
-  The pair must be one Anthropic accepts, or **every** request 400s: Sonnet 5 takes Opus 5.5 or
-  4.8, while Sonnet 5.5 rejects any Opus 4.x — so bump executor and advisor together. When the
+  The pair must be one Anthropic accepts, or **every** request 400s: Sonnet 5.6 takes
+  Opus 5, 5.5 or 5.6 and rejects any Opus 4.x — so bump executor and advisor together. Opus 5.6
+  also needs an API org with standard 30-day data retention; under zero data retention set
+  `ADVISOR_MODEL=claude-opus-5-5`. When the
   executor *is* the advisor model (`ANTHROPIC_MODEL` set to that Opus) the Worker drops the
   advisor, since Opus consulting Opus pays twice for the same model. Opus 5.x advisors return
   their advice **encrypted** (`advisor_redacted_result`) — harmless here: the Worker never reads
   the advice, it only echoes the block back within the request. `buildTools` holds these rules
   (tested in `test-edits.mjs`).
-- **Medium effort + adaptive thinking** — `EFFORT=medium` + `thinking: adaptive`. Anthropic's
-  migration guidance puts Sonnet 5 at `medium` on par with Sonnet 4.6 at `high`; raise to
-  `high`/`max` if plans ever read thin (and then give `MAX_TOKENS` headroom — Sonnet 5's tokenizer
-  uses ~30% more tokens for the same text).
+- **Medium effort + adaptive thinking** — `EFFORT=medium` + `thinking: adaptive`. `medium` is
+  Anthropic's recommended starting point for Sonnet 5.6; raise to `high`/`max` if plans ever read
+  thin (and then raise `MAX_TOKENS` too — thinking counts against it).
 - **Prompt caching** — the persona + grounded feed (the big, stable prefix) is sent as a cache block,
   so turns 2+ of a conversation read it at ~0.1× input cost.
 - **Streaming upstream** — the Worker calls Anthropic with `stream: true` and folds the SSE back

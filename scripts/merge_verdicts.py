@@ -12,7 +12,7 @@ Usage:
   python scripts/merge_verdicts.py data/editor_batches/default/*.results.json
   python scripts/merge_verdicts.py data/editor_batches/<hash>/*.results.json --profile-hash <hash>
   python scripts/merge_verdicts.py -                 # read one results array from stdin
-  python scripts/merge_verdicts.py r.json --model claude-opus-4-8
+  python scripts/merge_verdicts.py r.json --model claude-opus-5-6
 """
 
 import argparse
