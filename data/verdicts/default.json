@@ -56067,15 +56067,6 @@
       "input_version": 2,
       "score_at_judge": 6
     },
-    "7a2da3519057": {
-      "tier": "great",
-      "adjust": 2,
-      "why": "TEED is in your core rotation, and his glossy nu-disco sits right next to Todd Terje. A NYE set at a club the size of the Spotlight is a rare booking. Check whether the $74 is a weekend pass.",
-      "confidence": "med",
-      "judged_at": "2026-12-07T13:23:25",
-      "input_version": 2,
-      "score_at_judge": 10
-    },
     "efa4e0e83447": {
       "tier": "great",
       "adjust": 2,
@@ -57112,11 +57103,11 @@
     "2c30ebb442dd": {
       "tier": "solid",
       "adjust": -1,
-      "why": "RL Grime on NYE is a bass/trap show, which is outside the house lane. He's in your Spotify, but $93 for drops isn't the pick.",
-      "confidence": "med",
-      "judged_at": "2026-12-14T13:21:55",
+      "why": "RL Grime is drop-heavy trap and bass, not house or techno. The score leans on your past pick and NYE scarcity, and $93 is a lot for that.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
       "input_version": 2,
-      "score_at_judge": 9
+      "score_at_judge": 11
     },
     "23bfbd78b892": {
       "tier": "solid",
@@ -57185,13 +57176,12 @@
     },
     "35ea6a9e0e17": {
       "tier": "solid",
-      "lane": "club:mainstream",
-      "adjust": 0,
-      "why": "Loud Luxury is radio-friendly bass-house ('Body') at a hall-scale room. Big-room fun is allowed, but this leans pop-EDM, not the tech-house or house-heavy booking you'd chase.",
-      "confidence": "med",
-      "judged_at": "2026-12-21T13:17:12",
+      "adjust": -2,
+      "why": "Loud Luxury is radio dance-pop off the back of 'Body', a long way from the groove end of house. The score oversells a New Year's Day hangover booking.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
       "input_version": 2,
-      "score_at_judge": 8
+      "score_at_judge": 10
     },
     "7b29bca09975": {
       "tier": "solid",
@@ -57242,12 +57232,12 @@
     },
     "c19634f4319b": {
       "tier": "great",
-      "adjust": 1,
-      "why": "Green Velvet is a genuine Chicago house originator, and a hard-groove tech-house set is squarely your thing. Reframe is a bit of a trek, but it's a Saturday night.",
+      "adjust": 2,
+      "why": "Green Velvet is one of the originators of hard-groove Chicago house, and this Framework night is the first Saturday of the year worth paying $68 for.",
       "confidence": "high",
-      "judged_at": "2026-12-14T13:22:52",
+      "judged_at": "2026-12-30T13:25:08",
       "input_version": 2,
-      "score_at_judge": 8
+      "score_at_judge": 10
     },
     "a228ad61395f": {
       "tier": "solid",
@@ -57351,13 +57341,13 @@
       "score_at_judge": 8
     },
     "66eaa7bfc683": {
-      "tier": "great",
+      "tier": "skip",
       "adjust": 0,
-      "why": "Egyptian Lover playing vinyl is an LA electro-funk pioneer in a small room for $23. It's more electro and old-school than house, but a rare, cheap booking.",
-      "confidence": "med",
-      "judged_at": "2026-12-14T13:22:52",
+      "why": "Egyptian Lover on vinyl is a real draw, but this EOS Lounge is in Santa Barbara (500 Anacapa St), not Los Angeles.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
       "input_version": 2,
-      "score_at_judge": 9
+      "score_at_judge": 11
     },
     "1b64a02a2d36": {
       "tier": "solid",
@@ -59135,12 +59125,13 @@
     },
     "ad056514f4e5": {
       "tier": "must-see",
+      "lane": "live-music:big",
       "adjust": 1,
-      "why": "Conan, one of your few comedy exceptions, in a hall-size room close to home on a Saturday. Billed with The Vigodas, so expect music as much as comedy.",
-      "confidence": "med",
-      "judged_at": "2026-12-28T13:16:07",
+      "why": "Not a comedy set: Conan sings and plays guitar with his new rock band, with Olas Perdidas opening at The Bellwether. Listed as sold out, so look for resale.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
       "input_version": 2,
-      "score_at_judge": 8
+      "score_at_judge": 12
     },
     "354713cfb2d4": {
       "tier": "solid",
@@ -59169,6 +59160,80 @@
       "judged_at": "2026-12-29T13:18:13",
       "input_version": 2,
       "score_at_judge": 4
+    },
+    "8d6e47e62786": {
+      "tier": "solid",
+      "lane": "club:mainstream",
+      "adjust": -2,
+      "why": "Indie-dance nostalgia party named for the LCD Soundsystem song, with no DJ billing to go on. A cheap, close fallback at $39, not a house night.",
+      "confidence": "med",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "f68bf1271c5d": {
+      "tier": "solid",
+      "lane": "club:mainstream",
+      "adjust": 0,
+      "why": "Indie sleaze prom is a throwback theme party, not an underground set. Still the easy, cheap Echo Park NYE if you want Electric Feels over a big room.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "fdbb8e61573f": {
+      "tier": "great",
+      "adjust": -1,
+      "why": "TOKiMONSTA with Bianca Oblivion for $20 is the better Jan 1 pick over Loud Luxury. Expect genre-hopping beats and club tracks more than straight house.",
+      "confidence": "med",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 8
+    },
+    "ec2c8a31678c": {
+      "tier": "solid",
+      "adjust": -3,
+      "why": "Free New Year's Day afters at a bare DTLA address with no names attached; only worth it if you're already out and nearby.",
+      "confidence": "low",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "535b5b77768f": {
+      "tier": "skip",
+      "adjust": -1,
+      "why": "A free perreo and guaracha versus night with no DJs billed; the 'disco' in the title is not a disco set.",
+      "confidence": "med",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 6
+    },
+    "3ba4408bafb1": {
+      "tier": "solid",
+      "adjust": 1,
+      "why": "Easy neighborhood option: Lily Ardalan, a local house/techno resident, at Club Tee Gee in Atwater.",
+      "confidence": "med",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 8
+    },
+    "50a8a18c6bd8": {
+      "tier": "great",
+      "adjust": 3,
+      "why": "Dave Aju b2b TK, Xica Soul b2b Tottie and Dor Wand make a deep soulful-house bill, and Xica Soul is one you already lean on heavily.",
+      "confidence": "high",
+      "judged_at": "2026-12-30T13:25:08",
+      "input_version": 2,
+      "score_at_judge": 10
+    },
+    "fb6e727ff84c": {
+      "tier": "great",
+      "adjust": 2,
+      "why": "TEED is in your core rotation, and his glossy nu-disco sits right next to Todd Terje. He plays New Year's Day at the Spotlight; the $74 listing is a three-night pass, so look for a single ticket.",
+      "confidence": "med",
+      "judged_at": "2026-12-07T13:23:25",
+      "input_version": 2,
+      "score_at_judge": 10
     }
   }
 }

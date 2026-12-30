@@ -762,48 +762,6 @@
       "enriched_at": "2026-11-22T13:20:58",
       "enriched_tier": "full"
     },
-    "b63d665072a7": {
-      "id": "b63d665072a7",
-      "description": "\"MILK CRATE MIC\" live night at Maui Sugar Mill Saloon in Tarzana, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "low"
-    },
-    "0a72e885dd26": {
-      "id": "0a72e885dd26",
-      "description": "French chanson and global-twist music at Vibrato Grill Jazz in Bel Air; show at 7:30pm, reservations required.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "70d8c83d227d": {
-      "id": "70d8c83d227d",
-      "description": "Allman Brothers tribute show by The Midnight Rider Band at The Venice West, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "d4e24b9d6e22": {
-      "id": "d4e24b9d6e22",
-      "description": "The No Chasers, a recurring weekly residency at Harvelle's in Santa Monica, 9:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "42afb0383f97": {
-      "id": "42afb0383f97",
-      "description": "Touring production of Disney's The Lion King at the Hollywood Pantages Theatre, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
-    "253f883e36b1": {
-      "id": "253f883e36b1",
-      "description": "John Mulaney stand-up show, \"Mister Whatever,\" at The Wiltern in Koreatown, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-24T13:20:43",
-      "confidence": "high"
-    },
     "4bb92ac41c97": {
       "id": "4bb92ac41c97",
       "description": "THINK:X performs Another Brick in the Stairway, a Pink Floyd and Led Zeppelin tribute show, at The Mint in Mid-City on 12/30.",
@@ -814,20 +772,6 @@
     "a9b4ca54c804": {
       "id": "a9b4ca54c804",
       "description": "Temper Festival 2026 electronic festival at Petco Park in San Diego on 12/30 with a long lineup including Zeds Dead, Whethan and Ninajirachi.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-25T13:22:11",
-      "confidence": "high"
-    },
-    "32553a655790": {
-      "id": "32553a655790",
-      "description": "Svdden Death electronic show at Avalon Hollywood on 12/30.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-25T13:22:11",
-      "confidence": "high"
-    },
-    "897b7f4a556b": {
-      "id": "897b7f4a556b",
-      "description": "Weekly farmers market on Sunset Blvd in Silver Lake, Tuesdays 1:30-7pm and Saturdays 8am-1:30pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-25T13:22:11",
       "confidence": "high"
@@ -845,13 +789,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-25T13:22:11",
       "confidence": "high"
-    },
-    "fd67b236d8db": {
-      "id": "fd67b236d8db",
-      "description": "Repertory screening of The Further Mis-Adventures of Cliff Booth at the New Beverly Cinema in Fairfax (12/29).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-25T13:22:11",
-      "confidence": "medium"
     },
     "92a6f0333ede": {
       "id": "92a6f0333ede",
@@ -1315,13 +1252,6 @@
       "confidence": "low",
       "enriched_at": "2026-12-14T13:21:55",
       "enriched_tier": "full"
-    },
-    "90cf1a499272": {
-      "id": "90cf1a499272",
-      "description": "TOKiMONSTA plays a New Year's Day night at Avalon Hollywood (10pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-11-27T13:21:53",
-      "confidence": "high"
     },
     "35ea6a9e0e17": {
       "id": "35ea6a9e0e17",
@@ -1794,20 +1724,6 @@
       "description": "Sunday vintage, design, and home goods flea at Fairfax High on Melrose, 10am to 4pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-11-30T13:18:27",
-      "confidence": "high"
-    },
-    "0893fd822a82": {
-      "id": "0893fd822a82",
-      "description": "Screening of The Gold Rush at the Vista Theater in Los Feliz, 2pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-01T13:22:18",
-      "confidence": "high"
-    },
-    "c709bf8717c0": {
-      "id": "c709bf8717c0",
-      "description": "'Tuesday Happenings' live music night hosted by Devin Daniels at Sam First in Westchester, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-01T13:22:18",
       "confidence": "high"
     },
     "6ae7ee2b976b": {
@@ -2470,39 +2386,6 @@
       "enriched_at": "2026-12-05T13:26:25",
       "confidence": "high"
     },
-    "66eaa7bfc683": {
-      "id": "66eaa7bfc683",
-      "type": "club",
-      "subgenres": [
-        "electro",
-        "hip-hop"
-      ],
-      "label_orbit": [
-        "Egyptian Empire"
-      ],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [
-        "Afrika Bambaataa",
-        "Man Parrish"
-      ],
-      "card": {
-        "draw": 2,
-        "rarity": 1,
-        "lineup_depth": 0
-      },
-      "artist_notes": [
-        {
-          "name": "Egyptian Lover",
-          "note": "LA electro-funk pioneer and 808 drum machine devotee behind the Egyptian Empire label; 'Egypt, Egypt' is a West Coast electro classic."
-        }
-      ],
-      "curator_note": "A founding father of West Coast electro playing a vinyl-focused set is a proper history lesson that you can dance to. The 808 energy is a different thing from house, but this is the kind of local legend you should see while you can.",
-      "description": "Vinyl-focused set from LA electro pioneer Egyptian Lover at EOS Lounge.",
-      "confidence": "medium",
-      "enriched_at": "2026-12-14T13:21:55",
-      "enriched_tier": "full"
-    },
     "52ae4e725b42": {
       "id": "52ae4e725b42",
       "description": "Tawanda jazz and soul show at Vibrato Grill Jazz in Bel Air, with 7pm and 9:30pm sets; reservations required.",
@@ -2705,13 +2588,6 @@
     "aab39dda0c6b": {
       "id": "aab39dda0c6b",
       "description": "WA$TED x TRINITY present Toxic Machinery, an industrial set of about 3 hours at The Vermont Hollywood (9pm, 18+).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-05T13:26:25",
-      "confidence": "high"
-    },
-    "5c0245d25947": {
-      "id": "5c0245d25947",
-      "description": "Film screening of Paul Thomas Anderson's Phantom Thread at Brain Dead Studios in Fairfax.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-05T13:26:25",
       "confidence": "high"
@@ -2937,37 +2813,6 @@
       "artist_notes": [],
       "curator_note": "A Daft Punk tribute night in the nostalgia-club mold. Fun if you want to sing along to Discovery, but it's not a night for selectors.",
       "description": "Decade-themed club night paying tribute to Daft Punk's Discovery on its anniversary, at Boardner's.",
-      "confidence": "medium",
-      "enriched_at": "2026-12-06T13:22:30",
-      "enriched_tier": "full"
-    },
-    "7a2da3519057": {
-      "id": "7a2da3519057",
-      "type": "club",
-      "subgenres": [
-        "disco",
-        "house"
-      ],
-      "label_orbit": [],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [
-        "Todd Terje",
-        "Metronomy"
-      ],
-      "card": {
-        "draw": 1,
-        "rarity": 1,
-        "lineup_depth": 0
-      },
-      "artist_notes": [
-        {
-          "name": "Teed",
-          "note": "UK producer Orlando Higginbottom; glossy nu-disco/synth-pop, shiny and danceable."
-        }
-      ],
-      "curator_note": "Teed's bright nu-disco is a fun way to spend New Year's Eve weekend, though it's more a party set than a dig. The ticket is a weekend pass, so check what you're buying.",
-      "description": "Teed (Totally Enormous Extinct Dinosaurs) plays The Spotlight on New Year's Eve as part of a NYE weekend pass.",
       "confidence": "medium",
       "enriched_at": "2026-12-06T13:22:30",
       "enriched_tier": "full"
@@ -3224,13 +3069,6 @@
       "enriched_at": "2026-12-06T13:22:30",
       "confidence": "high"
     },
-    "24106f61403b": {
-      "id": "24106f61403b",
-      "description": "Eternal Light, a cinematic music event at St. Luke's Episcopal Church, 7-10pm, with aquoferne, Brianna Tam, glasse, James Bishop and Myra Choo.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-06T13:22:30",
-      "confidence": "high"
-    },
     "4589385e0ffe": {
       "id": "4589385e0ffe",
       "description": "Normans, Chalk Teeth and Charm School play Zebulon in Frogtown, 8pm.",
@@ -3355,13 +3193,6 @@
       "description": "All-ages monthly fiber arts workshop in Glendale (knitting, crochet, sewing) with a suggested $5-10 donation, 1pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-07T13:23:25",
-      "confidence": "medium"
-    },
-    "6586df715569": {
-      "id": "6586df715569",
-      "description": "Live show by Maybellene Ryder and Brookelen with special guests at Zebulon in Frogtown, 8pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-08T13:23:49",
       "confidence": "medium"
     },
     "b4c110ba1659": {
@@ -3577,13 +3408,6 @@
     "1f1d911993b5": {
       "id": "1f1d911993b5",
       "description": "Student performing-arts showcase at the Fred Kavli Theatre in Thousand Oaks, with instrumental and dance pieces by Woodland Hills Private School students, 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-09T13:22:10",
-      "confidence": "high"
-    },
-    "76a22bed654a": {
-      "id": "76a22bed654a",
-      "description": "Dina Martina performs a comedy show at Dynasty Typewriter in Westlake (7pm).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-09T13:22:10",
       "confidence": "high"
@@ -4489,37 +4313,6 @@
       "description": "Bass and dubstep night at Exchange LA headlined by Cyclops, ProbCause and DMZ News Official.",
       "confidence": "low",
       "enriched_at": "2026-12-13T13:23:10",
-      "enriched_tier": "full"
-    },
-    "86d77bb6c60d": {
-      "id": "86d77bb6c60d",
-      "type": "club",
-      "subgenres": [
-        "techno",
-        "house"
-      ],
-      "label_orbit": [
-        "Omnidisc",
-        "Crosstown Rebels"
-      ],
-      "energy": "peak",
-      "setting": "club",
-      "sounds_like": [],
-      "card": {
-        "draw": 1,
-        "rarity": 0,
-        "lineup_depth": 1
-      },
-      "artist_notes": [
-        {
-          "name": "Danny Daze",
-          "note": "Miami techno/house producer on Omnidisc and Crosstown Rebels — respected selector on the US underground club circuit."
-        }
-      ],
-      "curator_note": "Danny Daze is a reliable name for driving, slightly weird club techno-house. One catch: the DICE link points to a Santa Barbara EOS Lounge, so check this is really an LA night before planning around it.",
-      "description": "Omnidisc label showcase with Danny Daze and Shokh at EOS Lounge, listed as 9pm-2am.",
-      "confidence": "low",
-      "enriched_at": "2026-12-20T13:19:30",
       "enriched_tier": "full"
     },
     "f6ce3be37609": {
@@ -5637,13 +5430,6 @@
       "enriched_at": "2026-12-16T13:20:53",
       "confidence": "medium"
     },
-    "d972d805fd67": {
-      "id": "d972d805fd67",
-      "description": "Screening of Star Trek: First Contact at Vidiots in Eagle Rock, 7:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-16T13:20:53",
-      "confidence": "high"
-    },
     "e5d4713fc8d4": {
       "id": "e5d4713fc8d4",
       "description": "Rose Bowl Flea Market in Pasadena on the second Sunday of the month, 9am general admission, with 2,500+ vendors.",
@@ -5715,20 +5501,6 @@
       "enriched_at": "2026-12-16T13:20:53",
       "confidence": "high"
     },
-    "f4d582ae0d44": {
-      "id": "f4d582ae0d44",
-      "description": "Screening of Ocean's Eleven (1960) at Vidiots in Eagle Rock, 4pm matinee.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-16T13:20:53",
-      "confidence": "high"
-    },
-    "d1a5638f4697": {
-      "id": "d1a5638f4697",
-      "description": "Equestfest at the Los Angeles Equestrian Center, where you can meet the Rose Parade horses.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-16T13:20:53",
-      "confidence": "high"
-    },
     "c3226a0a8a79": {
       "id": "c3226a0a8a79",
       "description": "Touring production of Disney's The Lion King at the Hollywood Pantages Theatre, 7:30pm.",
@@ -5788,13 +5560,6 @@
     "08d51c9099c2": {
       "id": "08d51c9099c2",
       "description": "Echoe presents vax and Yves! at The Echo in Echo Park, billed as hip-hop/rap.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-16T13:20:53",
-      "confidence": "medium"
-    },
-    "7057ac94ceb6": {
-      "id": "7057ac94ceb6",
-      "description": "CatVideoFest 2026, a cat-video compilation screening at the Vidiots cinema in Eagle Rock at 4:30pm.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-16T13:20:53",
       "confidence": "medium"
@@ -5861,13 +5626,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-16T13:20:53",
       "confidence": "high"
-    },
-    "ec805dac4030": {
-      "id": "ec805dac4030",
-      "description": "Arthouse/repertory screening of Bitter Christmas at Vidiots in Eagle Rock on Dec 29 at 7pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-16T13:20:53",
-      "confidence": "medium"
     },
     "78a0eb8aa397": {
       "id": "78a0eb8aa397",
@@ -6899,13 +6657,6 @@
       "enriched_at": "2026-12-19T13:20:32",
       "confidence": "medium"
     },
-    "eb684761cd0b": {
-      "id": "eb684761cd0b",
-      "description": "Gospel artist Jonathan McReynolds plays Blue Note Los Angeles in Hollywood, 9:30pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-19T13:20:32",
-      "confidence": "high"
-    },
     "b23a6b4a7ea5": {
       "id": "b23a6b4a7ea5",
       "description": "Saturday drag brunch at Hamburger Mary's in West Hollywood, 2:30pm, with the Brunchettes.",
@@ -7451,13 +7202,6 @@
       "confidence": "medium",
       "enriched_at": "2026-12-20T13:19:30",
       "enriched_tier": "full"
-    },
-    "08691510d5dc": {
-      "id": "08691510d5dc",
-      "description": "Weekly Tuesday house night at Keys in West Hollywood (upstairs room), this edition billed as a NYE warm-up called Paris at Night.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-20T13:19:30",
-      "confidence": "high"
     },
     "3f2340c7da1c": {
       "id": "3f2340c7da1c",
@@ -9150,13 +8894,6 @@
       "enriched_at": "2026-12-28T13:16:07",
       "enriched_tier": "full"
     },
-    "21c4872b71ae": {
-      "id": "21c4872b71ae",
-      "description": "Electronic after-hours night at The Lexington in DTLA, starting 11pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-23T13:30:56",
-      "confidence": "high"
-    },
     "a5a9227b352e": {
       "id": "a5a9227b352e",
       "description": "Electronic after-hours night at The Lexington in DTLA, starting 11pm.",
@@ -9416,13 +9153,6 @@
       "enriched_at": "2026-12-24T13:16:15",
       "confidence": "high"
     },
-    "c7edc44e58a7": {
-      "id": "c7edc44e58a7",
-      "description": "New Year's Eve house and tech house party at 2233 Jesse St, 10pm to 6am; free with RSVP before 11pm, otherwise $23 to $111.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-24T13:16:15",
-      "confidence": "high"
-    },
     "ca7ab9979475": {
       "id": "ca7ab9979475",
       "description": "Night at Apotheke in Chinatown featuring DJ Adam Lucky of The Numero Group, 9:30pm, Jan 1.",
@@ -9503,13 +9233,6 @@
     "3037f2afef22": {
       "id": "3037f2afef22",
       "description": "Olivia Rodrigo's The Unraveled Tour at Intuit Dome in Inglewood, Jan 28, with The Last Dinner Party and Devon Again; this listing is the random-seat Silver Star Tickets ($20 plus fees, sold in pairs).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-24T13:16:15",
-      "confidence": "high"
-    },
-    "98c6983fb933": {
-      "id": "98c6983fb933",
-      "description": "35mm screening of The Further Mis-Adventures of Cliff Booth at the Vista Theater in Los Feliz (3pm and 7:30pm showings).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-24T13:16:15",
       "confidence": "high"
@@ -11549,13 +11272,6 @@
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "high"
     },
-    "1ee7a812b775": {
-      "id": "1ee7a812b775",
-      "description": "Early-morning afterparty at Tooneyverse in downtown LA, roughly 5am-noon, $15+.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "high"
-    },
     "6a9bb5c98049": {
       "id": "6a9bb5c98049",
       "description": "Early-morning afterparty at Tooneyverse in downtown LA, roughly 5am-noon, $15+.",
@@ -11811,13 +11527,6 @@
     "e069352385cc": {
       "id": "e069352385cc",
       "description": "Vinyl-only open-air day-into-night session with Goodtunes and natebytheway, 6pm-12am; venue TBA, free before 7pm, $23-34 after.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "medium"
-    },
-    "d9705b6c43d2": {
-      "id": "d9705b6c43d2",
-      "description": "Early-morning electronic afterparty at Tooneyverse, 5am start; no lineup listed.",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "medium"
@@ -12375,13 +12084,6 @@
       "enriched_at": "2026-12-27T13:18:17",
       "confidence": "high"
     },
-    "d5f3f84c6a1e": {
-      "id": "d5f3f84c6a1e",
-      "description": "Daft Disko's New Year's Eve party at Hollywood Theatre in Vancouver, B.C. (not LA), 10pm.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-27T13:18:17",
-      "confidence": "high"
-    },
     "b57b29dd6cdb": {
       "id": "b57b29dd6cdb",
       "description": "New Year's Eve magic (illusion) night at Banana Bay Restaurant in Rowland Heights, 9pm.",
@@ -12500,20 +12202,6 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-28T13:16:07",
       "confidence": "medium"
-    },
-    "f3d620d70352": {
-      "id": "f3d620d70352",
-      "description": "6AM and IndustryHours fundraiser event at The Last Bookstore in DTLA starting noon; the venue is listed as TBA.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-28T13:16:07",
-      "confidence": "medium"
-    },
-    "8f5df2591a35": {
-      "id": "8f5df2591a35",
-      "description": "Permanent Records Roadhouse in Cypress Park, a record store and venue open 12-6pm; no performance lineup listed.",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-28T13:16:07",
-      "confidence": "low"
     },
     "6ca35dd65a73": {
       "id": "6ca35dd65a73",
@@ -12763,13 +12451,6 @@
     "f157a1ac523c": {
       "id": "f157a1ac523c",
       "description": "Afternoon electronic session \"Detention\" with DJ Naeem at Sid The Cat Auditorium in South Pasadena (5pm).",
-      "enriched_tier": "blurb",
-      "enriched_at": "2026-12-29T13:18:13",
-      "confidence": "medium"
-    },
-    "a2224823dc63": {
-      "id": "a2224823dc63",
-      "description": "Afternoon electronic session with DJ Shroomdaddy at Sid The Cat Auditorium in South Pasadena (5pm).",
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-29T13:18:13",
       "confidence": "medium"
@@ -13228,6 +12909,1229 @@
       "enriched_tier": "blurb",
       "enriched_at": "2026-12-29T13:18:13",
       "confidence": "high"
+    },
+    "50a8a18c6bd8": {
+      "id": "50a8a18c6bd8",
+      "type": "club",
+      "subgenres": [
+        "house",
+        "disco",
+        "ambient"
+      ],
+      "label_orbit": [
+        "Circus Company"
+      ],
+      "energy": "warm-up to groove / listening-leaning",
+      "setting": null,
+      "sounds_like": [],
+      "card": {
+        "draw": 1,
+        "rarity": 1,
+        "lineup_depth": 1
+      },
+      "artist_notes": [
+        {
+          "name": "Dave Aju",
+          "note": "SF producer (Marc Barrite) and longtime Circus Company artist — soulful, left-field minimal house built from his own vocals and samples; played Fabric, Panorama Bar and Rex Club."
+        },
+        {
+          "name": "Xica Soul",
+          "note": "LA DJ and radio host (Artform, KQBH) — soul, funk and house, an In Sheep's Clothing-circuit selector."
+        },
+        {
+          "name": "Tottie",
+          "note": "Dublab-affiliated LA radio host and co-founder of SOS Music, a !K7-backed label/platform spotlighting women and non-binary electronic artists."
+        },
+        {
+          "name": "Dor Wand",
+          "note": "dublab resident (Open Heart Social Club) and Basement-affiliated ambient artist/DJ — opens sets in live ambient before shifting into soulful house and Balearic."
+        }
+      ],
+      "curator_note": "A selectors' bill: Dave Aju sharing the decks, two LA radio heads going back to back, and Dor Wand easing in from ambient toward Balearic. Go if you want to hear people dig rather than chase drops.",
+      "description": "Late-night DJ party at Better Tomorrow with two back-to-back pairings (TK with Dave Aju, Xica Soul with Tottie) plus Dor Wand.",
+      "confidence": "medium",
+      "enriched_at": "2026-12-30T13:25:08",
+      "enriched_tier": "full"
+    },
+    "3ba4408bafb1": {
+      "id": "3ba4408bafb1",
+      "type": "club",
+      "subgenres": [
+        "house",
+        "techno",
+        "disco"
+      ],
+      "label_orbit": [],
+      "energy": "late-night neighborhood dancefloor",
+      "setting": "bar",
+      "sounds_like": [],
+      "card": {
+        "draw": 0,
+        "rarity": 0,
+        "lineup_depth": 0
+      },
+      "artist_notes": [
+        {
+          "name": "Lily Ardalan",
+          "note": "Native Angeleno DJ and event producer — genre-fluid house/techno sets, resident at Girl Math, Aftermidnight, and Nico's Wine Bar."
+        }
+      ],
+      "curator_note": "Low-stakes and close to home: Lily Ardalan moving between house, techno and disco in Atwater. Good for a Saturday when you want to dance without making a production of it.",
+      "description": "Lily Ardalan's Soft Beat night of house, techno and disco at Club Tee Gee in Atwater Village.",
+      "confidence": "medium",
+      "enriched_at": "2026-12-30T13:25:08",
+      "enriched_tier": "full"
+    },
+    "fdbb8e61573f": {
+      "id": "fdbb8e61573f",
+      "description": "New Year's Day electronic night at Avalon Hollywood with TOKiMONSTA on the lineup, 10pm start, $20.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "ec2c8a31678c": {
+      "id": "ec2c8a31678c",
+      "description": "Free late-night afters party at 129 E 3rd St in DTLA, 11pm start on New Year's Day.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "535b5b77768f": {
+      "id": "535b5b77768f",
+      "description": "Free 10pm party on Jan 2 at The Melrose House billed as LA Disco vs. Latino Heat, with perreo, Latin tech and guaracha.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "15f5c6888cc6": {
+      "id": "15f5c6888cc6",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 8.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "2c119a09d56f": {
+      "id": "2c119a09d56f",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 9.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "017b98c867a9": {
+      "id": "017b98c867a9",
+      "description": "House and disco night at Baby Battista @ Nico's with Lily Ardalan on the lineup, starting 8pm on Jan 22.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "76f03f8a69a1": {
+      "id": "76f03f8a69a1",
+      "description": "Electronic night at Avalon Hollywood with SVDDEN DEATH headlining alongside Wolfie, Malefik and Koya, 10pm, $50.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "086d4336ba40": {
+      "id": "086d4336ba40",
+      "description": "Free late-night afters party at 129 E 3rd St in DTLA, 11pm start on Dec 30.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4a0ede236db4": {
+      "id": "4a0ede236db4",
+      "description": "Utopia-presented New Year's Eve electronic party at 2233 Jesse St with Welker and a surprise second headliner, 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "3eed3b139586": {
+      "id": "3eed3b139586",
+      "description": "New Year's Eve party at The Mayan in DTLA, 10pm start, listed as free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "a2f17bf4f0b1": {
+      "id": "a2f17bf4f0b1",
+      "description": "New Year's Eve rooftop party at the Circa 55 Rooftop at the Beverly Hilton, 10pm start, listed by InterNations.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "b9ec02cc5170": {
+      "id": "b9ec02cc5170",
+      "description": "Utopia-presented MEGA party on New Year's Day, 11pm, free; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "a5ede89db71f": {
+      "id": "a5ede89db71f",
+      "description": "Utopia Day One party on New Year's Day at an undisclosed Los Angeles location, 11pm, free; lineup includes RCKSLVR, Novacane, Tempo Locco and Alden Song plus secret guests.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "4a3717aa2e00": {
+      "id": "4a3717aa2e00",
+      "description": "Electronic night at Homage Brewing in Pomona with Apiento and Suzanne Kraft, 10pm start on Jan 2.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "b5ff92d287ee": {
+      "id": "b5ff92d287ee",
+      "description": "Free 9pm party at Club Lagos DTLA on Jan 2, the third installment of the \"A Night Of Diamonds\" series.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "6b4f5fd3740e": {
+      "id": "6b4f5fd3740e",
+      "description": "18+ 2010s throwback party at Catch One Nightclub in Mid-City on Jan 2, 10pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "395914a6c752": {
+      "id": "395914a6c752",
+      "description": "New Year's party at a mansion location released after RSVP/approval, 10pm on Jan 2, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "d8a6e5256262": {
+      "id": "d8a6e5256262",
+      "description": "Cumbia night at Hello Stranger in Little Tokyo on Saturday Jan 2, 10pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "1caa87613101": {
+      "id": "1caa87613101",
+      "description": "Utopia Malfunktion party on Jan 2 at a venue released after RSVP/approval, 11pm, free; Gene Farris and Adam Auburn listed with a secret surprise guest.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "e412dd8dafbc": {
+      "id": "e412dd8dafbc",
+      "description": "Utopia x Reunite Malfunktion party on Jan 2 in Los Angeles with the venue not listed, 11pm, free, and a secret headliner.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "773f2d841123": {
+      "id": "773f2d841123",
+      "description": "Late-night party billing MON€¥CAT x SIM CITY with special guests on Jan 2 at 11:45pm; venue TBA, $2.13.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "88a51ff517fe": {
+      "id": "88a51ff517fe",
+      "description": "Free late-night afters party at 129 E 3rd St in DTLA, 11pm start on Sunday Jan 3.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "645fc45e47c3": {
+      "id": "645fc45e47c3",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 4.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "616aa44cf463": {
+      "id": "616aa44cf463",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 5.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "15abde5c7860": {
+      "id": "15abde5c7860",
+      "description": "Free late-night afters party at 129 E 3rd St in DTLA, 11pm start on Tuesday Jan 5.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "19768a23199b": {
+      "id": "19768a23199b",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 6.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "4400086e1e39": {
+      "id": "4400086e1e39",
+      "description": "All-night electronic event presented by Off Record and 14th Door featuring Mesmé at an undisclosed DTLA venue, starting 8pm on Jan 6.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "478c1622d9b4": {
+      "id": "478c1622d9b4",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 7.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "bc5c0ead8975": {
+      "id": "bc5c0ead8975",
+      "description": "House of Chic Radio show presented by Grace Bones at 4pm on Jan 8, with GraceBones and LO'99 listed; venue shown as TBA.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "cce082d1561c": {
+      "id": "cce082d1561c",
+      "description": "TRINITY-presented party with Stan Christ at 1720 Warehouse in the Arts District, 9pm on Jan 8, $15.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "6bc27824c98c": {
+      "id": "6bc27824c98c",
+      "description": "Grand-debut party for UFORIA on Jan 8 in Los Angeles with the venue not listed, 11pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "64c7964b9f61": {
+      "id": "64c7964b9f61",
+      "description": "Utopia Friday party on Jan 8, 11pm, free; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "28d0dd81d704": {
+      "id": "28d0dd81d704",
+      "description": "Electronic night at Homage Brewing in Pomona with Giacomo Rebellato and pollensource, 10pm start on Jan 9.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "c4e01f9339ab": {
+      "id": "c4e01f9339ab",
+      "description": "Electronic night at Apotheke in Chinatown with Stoni O Dragão, 9:30pm start on Jan 9.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "44b939b55885": {
+      "id": "44b939b55885",
+      "description": "Malfunktion party on Jan 9 with a surprise guest, 11pm, free; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "f5deffa53e8b": {
+      "id": "f5deffa53e8b",
+      "description": "Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 10.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "7a514359cdf7": {
+      "id": "7a514359cdf7",
+      "description": "New Year's Eve masquerade party at Level 8 in DTLA, 8pm start, with Tamara Lanza and Patience on the lineup.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "3ae7e727029f": {
+      "id": "3ae7e727029f",
+      "description": "Free late-night afters party at 129 E 3rd St in DTLA, 9pm start on New Year's Eve (Thursday Dec 31).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "cb3e5cb8c400": {
+      "id": "cb3e5cb8c400",
+      "description": "New Year's Eve rooftop party at 9pm, free; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "fb86d894c5ba": {
+      "id": "fb86d894c5ba",
+      "description": "New Year's Eve party in Downtown Los Angeles, 9pm start, $10.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "657c3498fa12": {
+      "id": "657c3498fa12",
+      "description": "New Year's Eve night at Black Rabbit in DTLA, titled as a Frank Ocean New Year's Eve, 9pm start, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "051df570b372": {
+      "id": "051df570b372",
+      "description": "New Year's Eve party at Optimist Studios featuring Xavier Wulf, 10pm start, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "1b12136549fd": {
+      "id": "1b12136549fd",
+      "description": "\"Pour Vous\" New Year's Eve party at 10pm, $19.1; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "5d1523b4c1f9": {
+      "id": "5d1523b4c1f9",
+      "description": "New Year's Eve party at The Velvet, 10pm start, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "17ab0ec65ca0": {
+      "id": "17ab0ec65ca0",
+      "description": "WETHEDREAMENT-presented New Year's Eve 2000s party at 5921 S Main St, 10pm start, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "9dd157cf0447": {
+      "id": "9dd157cf0447",
+      "description": "New Year's Eve party at a warehouse in Los Angeles (Sila), 10pm start, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "42aedbc41fe4": {
+      "id": "42aedbc41fe4",
+      "description": "New Year's Eve party with no title beyond a period, 10pm, free; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "e5f78975275e": {
+      "id": "e5f78975275e",
+      "description": "Galerie New Year's Eve party at 10:30pm, $67.28; venue is withheld until RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4804ae559f21": {
+      "id": "4804ae559f21",
+      "description": "SXTCY-presented New Year's Eve party with ANOLUXX at a secret location, 11pm start, $15.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "77e8ac916778": {
+      "id": "77e8ac916778",
+      "description": "End-of-year New Year's Eve party at Jade Beverly Hills, 11:30pm start, $21.83.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "e63826b53680": {
+      "id": "e63826b53680",
+      "description": "Free New Year's Eve party on Dec 31 starting 11:45pm; venue not yet listed.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "d9bdad55ec16": {
+      "id": "d9bdad55ec16",
+      "description": "Free New Year's Eve afterhours party starting 11:45pm on Dec 31; venue not yet listed.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "0c3612e7bb26": {
+      "id": "0c3612e7bb26",
+      "description": "18+ New Year's afterparty on Dec 31 from 11:45pm at a Van Nuys address, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "2cc088bb57a5": {
+      "id": "2cc088bb57a5",
+      "description": "Free weekly Friday Latin trap rave at Dames n Games nightclub, 9pm start; this listing is for Jan 1.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "cd5655d75721": {
+      "id": "cd5655d75721",
+      "description": "WETHEDREAMENT's New Year's party on Jan 2 at 1465 Hooper Ave, free, from 9pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "abc69c1f9e9f": {
+      "id": "abc69c1f9e9f",
+      "description": "TRINITY's 'The Purge' party at The Catwalk Club on Jan 2 from 9pm, $15.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "d627730f37e0": {
+      "id": "d627730f37e0",
+      "description": "Live-music brunch at The Venice West in Venice on Jan 2 starting 11am.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "fb5bffcb6a53": {
+      "id": "fb5bffcb6a53",
+      "description": "Tony Guerrero and Friends with Lia Booth at Vibrato Grill Jazz in Bel Air on Jan 2; two sets (7pm, 9:30pm) of Great American Songbook standards, reservations required.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "42bc1bfd0c34": {
+      "id": "42bc1bfd0c34",
+      "description": "Sunday Service party on Jan 3 from 11pm, free with RSVP/approval; venue revealed after approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4121798ca56f": {
+      "id": "4121798ca56f",
+      "description": "Sundaze in LA party on Jan 3 from 11pm, free with RSVP/approval; venue revealed after approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "8015e5460726": {
+      "id": "8015e5460726",
+      "description": "Sundaze party with UTOPIA x REUNITE on Jan 3 at 2270 Jesse St from 11pm, free, with a secret headliner.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "8ab6d243ef1f": {
+      "id": "8ab6d243ef1f",
+      "description": "Azar Lawrence Experience plays a John Coltrane tribute at Blue Note Los Angeles in Hollywood on Jan 4.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "cf17ebe934d0": {
+      "id": "cf17ebe934d0",
+      "description": "'First Tuesdays: Fresh Start' night at Precinct DTLA on Jan 5 from 9pm, with free health screenings.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "965ed22a258c": {
+      "id": "965ed22a258c",
+      "description": "House of Sappho presents 'The Devil's Playhouse' at Remix Room on Jan 7 from 8pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "84c7c5aa1771": {
+      "id": "84c7c5aa1771",
+      "description": "'My Big Fat Greek Shabbat' themed night at Shabbat House Beverly Hills on Jan 8 from 7pm, $34.55.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "7ece67c6c7f4": {
+      "id": "7ece67c6c7f4",
+      "description": "Whole Lotta Red party at Club Lagos on Jan 8 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "a9833680fe59": {
+      "id": "a9833680fe59",
+      "description": "PURRR music night at The Virgil in East Hollywood on Jan 8 from 10pm, $7.47.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "f04667f61a36": {
+      "id": "f04667f61a36",
+      "description": "Sheila Ajjie's birthday soiree at The Roger Room on Jan 9, starting 8:30am, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "1dac12c26440": {
+      "id": "1dac12c26440",
+      "description": "Club Daiji (Alhambra) night at DAIJI Club on Jan 9 from 8pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "e733a3f6ab6e": {
+      "id": "e733a3f6ab6e",
+      "description": "The No Chasers live music at Harvelle's in Santa Monica on Jan 9 from 9:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "df86f66c144f": {
+      "id": "df86f66c144f",
+      "description": "DJ Boogie Boudreaux (KCRW) DJ set at Sid The Cat Auditorium in South Pasadena on Jan 11 from 5pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "fc93b09522ee": {
+      "id": "fc93b09522ee",
+      "description": "SZR electronic day event at ANIMAL LA on Jan 16 from 2pm, with Von on the lineup.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "5d4f625f948a": {
+      "id": "5d4f625f948a",
+      "description": "HABIBI TAKEOVER electronic night at Bardot Hollywood on Jan 23 from 9pm, marking two years in LA.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "cab86adcd823": {
+      "id": "cab86adcd823",
+      "description": "Missus Jones live music at Harvelle's in Santa Monica on Jan 23 from 9:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "8b1648441bce": {
+      "id": "8b1648441bce",
+      "description": "Anastasia Coope, Syko Friend, Sun Araw and DJ Brian Foote at Zebulon in Frogtown on Jan 25 from 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "42e4402e9a90": {
+      "id": "42e4402e9a90",
+      "description": "Kahil El'Zabar's Ethnic Heritage Ensemble, a jazz group, at 2220 Arts + Archives on Feb 3 from 8pm, $33.69.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "18407aaac0e2": {
+      "id": "18407aaac0e2",
+      "description": "'One Night With Stussy' party at The Three Clubs in Hollywood on Dec 30 from 6pm, $30.92, with Zharia Amel, Mistress of Rap, Justice Allah and DJ Stussy.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "380af074eccc": {
+      "id": "380af074eccc",
+      "description": "'Meet Me at Midnight' New Year's Eve party at The Auld Fella on Wilshire on Dec 31 from 7:30pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "0cf3fbf8a6b7": {
+      "id": "0cf3fbf8a6b7",
+      "description": "PUBLIC West Hollywood New Year's Eve party on Dec 31 from 8pm, $160.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "7b0bb1a009c6": {
+      "id": "7b0bb1a009c6",
+      "description": "Free New Year's party at 'La' on Dec 31 from 8pm; venue listed only as 'La'.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "1fba6a13573d": {
+      "id": "1fba6a13573d",
+      "description": "Anime and wine night with Jinro soju at Sorry Not Sorry on Dec 31 from 8pm, $14.55.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "ef780cdbc2a3": {
+      "id": "ef780cdbc2a3",
+      "description": "New Year's Eve party at Happy Rabbit Bar and Lounge on Dec 31 from 8pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "f79521cb647f": {
+      "id": "f79521cb647f",
+      "description": "'El Ultimo Baile 2027' New Year's Eve party at La Boom nightclub on Dec 31 from 8pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "c6b1bd920cc7": {
+      "id": "c6b1bd920cc7",
+      "description": "Champagne Life NYE 2027 party at Kyros Lounge on Dec 31 from 8pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "6ded6c0c9dd9": {
+      "id": "6ded6c0c9dd9",
+      "description": "'9PM SHARP' R&B New Year's Eve celebration at 2338 E 8th St on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "78032d5880a2": {
+      "id": "78032d5880a2",
+      "description": "Themed New Year's Eve party at Club Lagos on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "841980fc344d": {
+      "id": "841980fc344d",
+      "description": "NYE 2027 underground block party at Dirty Laundry and Madame Siam on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "bb14e03fd103": {
+      "id": "bb14e03fd103",
+      "description": "Cumbias en el Club New Year's Eve party at Hello Stranger in Little Tokyo on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "6ef0c3cdc904": {
+      "id": "6ef0c3cdc904",
+      "description": "The Cookout LA NYE 2026 party at Candela La Brea on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "0289b2a0fe3c": {
+      "id": "0289b2a0fe3c",
+      "description": "Freddie Gibbs New Year's Eve special at Kung Fu Kitty on Dec 31 from 9pm, $44.55.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "58db696005ad": {
+      "id": "58db696005ad",
+      "description": "All White New Year's Eve mansion party at 454 S Holt Ave on Dec 31 from 9pm, $25.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "f6bf858cb59e": {
+      "id": "f6bf858cb59e",
+      "description": "18+ New Year's Eve party in DTLA with two stages on Dec 31 from 9pm, free; venue revealed after RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "02cfaeef68e1": {
+      "id": "02cfaeef68e1",
+      "description": "18+ 2000s-themed night with Kalan.FrFr at Catwalk on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "28e5841fdf28": {
+      "id": "28e5841fdf28",
+      "description": "New Year's Eve 2027 party with Kalan.FrFr at The Catwalk Club on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "0a1803a6b903": {
+      "id": "0a1803a6b903",
+      "description": "The Last Rodeo NYE 2027 party at Eastwood on Dec 31 from 9pm, $15.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "86e564060384": {
+      "id": "86e564060384",
+      "description": "'Dear 2027' New Year's Eve celebration at Mr. T in Los Angeles on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "668ef313cb82": {
+      "id": "668ef313cb82",
+      "description": "Trapeton New Year's Eve party at Catch One in Mid-City on Dec 31 from 9pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "804514dddb7e": {
+      "id": "804514dddb7e",
+      "description": "New Year's party at Ambrosia on Dec 31 from 9:30pm, free; venue revealed after RSVP/approval.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "87f30c23858f": {
+      "id": "87f30c23858f",
+      "description": "18+ New Year's Eve party with E.K.E. performing live at a San Fernando Valley venue on Dec 31 from 9:30pm, free.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "d77a1632efce": {
+      "id": "d77a1632efce",
+      "description": "Que Calor reggaeton and hip-hop night at Catch One in Mid-City on Jan 1 from 10pm, free, 18+.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "7dd55032e106": {
+      "id": "7dd55032e106",
+      "description": "Free pop-up art show with 26 galleries at 6145 Wilshire Blvd in Fairfax.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "943ba626bcda": {
+      "id": "943ba626bcda",
+      "description": "Free pop-up art show with 26 galleries at 6145 Wilshire Blvd in Fairfax.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "24fa3694a9f9": {
+      "id": "24fa3694a9f9",
+      "description": "Free weekly poker night at Happy Rabbit Bar and Lounge, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "f8e98dfc5fd7": {
+      "id": "f8e98dfc5fd7",
+      "description": "Free game night ('Deviant Game Night') at Precinct, 9pm; the listing title is the only detail given.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "d803c610f590": {
+      "id": "d803c610f590",
+      "description": "Listing titled 'Sync live LA' at Matrix Studios, 7am, $8.19; the source gives no further detail on what it is.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "264a9e7e6148": {
+      "id": "264a9e7e6148",
+      "description": "Free fan-meet and merch pickup for BoatOat with a Star Hunt group chat, at Heuk Hwa Dang, 6pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "dbaa1b9a1ac0": {
+      "id": "dbaa1b9a1ac0",
+      "description": "Night titled 'irL word: The Body' at Catch One in Mid-City, 9pm, $15; no further description in the source.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "582f00561970": {
+      "id": "582f00561970",
+      "description": "Night 1 of a two-night run by saxophonist Kojo Roney featuring Antoine Roney at Del Monte Speakeasy in Venice, 8pm, $18.03.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "b1633dc3d78b": {
+      "id": "b1633dc3d78b",
+      "description": "Night 2 of a two-night run by Kojo Roney featuring Antoine Roney at Del Monte Speakeasy in Venice, 8pm, $18.03.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4e9a80727a9d": {
+      "id": "4e9a80727a9d",
+      "description": "Weekly Silver Lake farmers market at 3700 Sunset Blvd (Tue 1:30-7pm, Sat 8am-1:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "2764036e641c": {
+      "id": "2764036e641c",
+      "description": "Live music night, Bleech 9:3, at The Echo in Echo Park, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "c93b58655947": {
+      "id": "c93b58655947",
+      "description": "Live show with Field Guide and Georgia Harmer at Permanent Records Roadhouse in Cypress Park, 6pm, $25.75.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "cc2052ec3320": {
+      "id": "cc2052ec3320",
+      "description": "Montana 700 on The Reminiscing Tour, live at Echoplex in Echo Park, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "00ce97d46447": {
+      "id": "00ce97d46447",
+      "description": "All-ages show, Tezzus with MOMMA BOYZ LIVE, at The Belasco downtown, 7pm; standing room only.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "489effbe6a93": {
+      "id": "489effbe6a93",
+      "description": "Screening of The Prestige (2006) marking its 20th anniversary at Vista Theater in Los Feliz, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "3702aef781cb": {
+      "id": "3702aef781cb",
+      "description": "Live show by Elke at The Virgil in East Hollywood, 7pm, $19.83.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "03042f4a6fd7": {
+      "id": "03042f4a6fd7",
+      "description": "Opening day of the free pop-up art show with 26 galleries at 6145 Wilshire Blvd in Fairfax, 4pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "efac936aa36e": {
+      "id": "efac936aa36e",
+      "description": "Screening of Blade Runner: The Final Cut at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "fe5a971433c0": {
+      "id": "fe5a971433c0",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "5f5f2d730715": {
+      "id": "5f5f2d730715",
+      "description": "Late-night screening of Death Proof at New Beverly Cinema in Fairfax, 11:59pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "3e347dff2b86": {
+      "id": "3e347dff2b86",
+      "description": "Screening of The Muppets Take Manhattan at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "a3743089adb4": {
+      "id": "a3743089adb4",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "39eafa8f745c": {
+      "id": "39eafa8f745c",
+      "description": "Late-night screening of Demon Seed at New Beverly Cinema in Fairfax, 11:59pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "57f2e03bdb43": {
+      "id": "57f2e03bdb43",
+      "description": "Free pop-up art show with 26 galleries at 6145 Wilshire Blvd in Fairfax.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "38a058474eee": {
+      "id": "38a058474eee",
+      "description": "Free weekly trivia night at Happy Rabbit Bar and Lounge, 10pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "ac98e32980ca": {
+      "id": "ac98e32980ca",
+      "description": "Screening of The Long Goodbye at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "eef92c916350": {
+      "id": "eef92c916350",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "b6709ec55d97": {
+      "id": "b6709ec55d97",
+      "description": "Late-night screening of Death Proof at New Beverly Cinema in Fairfax, 11:59pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "e8df2bc4f460": {
+      "id": "e8df2bc4f460",
+      "description": "Free weekly karaoke night at Happy Rabbit Bar and Lounge, 8pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "e2944c043782": {
+      "id": "e2944c043782",
+      "description": "Morning cartoon screening ('Cartoon Club') at New Beverly Cinema in Fairfax, 10am.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "1589e9c207d5": {
+      "id": "1589e9c207d5",
+      "description": "Screening of East of Eden at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "80d3c0630401": {
+      "id": "80d3c0630401",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "ef7c7f0bacd6": {
+      "id": "ef7c7f0bacd6",
+      "description": "Late-night screening of Eraserhead at New Beverly Cinema in Fairfax, 11:59pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "9552fdd7d45e": {
+      "id": "9552fdd7d45e",
+      "description": "Free weekly karaoke night at Happy Rabbit Bar and Lounge, 8pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "ed9ae2d42dde": {
+      "id": "ed9ae2d42dde",
+      "description": "Film screening of All of a Sudden at Vidiots in Eagle Rock, 6:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "6e6bb7b56a43": {
+      "id": "6e6bb7b56a43",
+      "description": "Soundwave presents Berlin-based DJ and artist Anahit Vardanyan at Community Berlin, 10pm, $30.65.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "90af483c7e75": {
+      "id": "90af483c7e75",
+      "description": "Touring production of the stage musical Disney's The Lion King at Hollywood Pantages Theatre, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "92e637f1f256": {
+      "id": "92e637f1f256",
+      "description": "Slow Crush (Belgian band) on its Australia Tour 2027, at The Comedy Chateau's Yorick Showroom in North Hollywood, 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4457b15f0ce6": {
+      "id": "4457b15f0ce6",
+      "description": "21+ showcase at The Peppermint Club in West Hollywood, 7pm, with Breaking Sound LA, Nutsa, EK Darkurai and Ashley Ann.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "88d6718c9d00": {
+      "id": "88d6718c9d00",
+      "description": "Dwight Yoakam and Friends, live at The Roxy on the Sunset Strip, 8pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "b60d072f2302": {
+      "id": "b60d072f2302",
+      "description": "Daft Disko New Year's Eve party at Hollywood Theatre, 10pm, free; the listing references Vancouver, so it may not be an LA event.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "low"
+    },
+    "06b7457b5b09": {
+      "id": "06b7457b5b09",
+      "description": "Screening of The Muppets Take Manhattan at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "cb20dbadaa59": {
+      "id": "cb20dbadaa59",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 6:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "1cc94f03fd48": {
+      "id": "1cc94f03fd48",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "be06766d949e": {
+      "id": "be06766d949e",
+      "description": "Free weekly 90s karaoke night at Happy Rabbit Bar and Lounge, 9pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "f105364b3329": {
+      "id": "f105364b3329",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "4f5f98e5e26d": {
+      "id": "4f5f98e5e26d",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "d4c9c29a378d": {
+      "id": "d4c9c29a378d",
+      "description": "Free weekly karaoke night at Happy Rabbit Bar and Lounge, 8pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "454a33c3ebbc": {
+      "id": "454a33c3ebbc",
+      "description": "Film screening of The Further Mis-Adventures of Cliff Booth at New Beverly Cinema in Fairfax, 7:30pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "fcbf5c8188b0": {
+      "id": "fcbf5c8188b0",
+      "description": "Screening of East of Eden at New Beverly Cinema in Fairfax, 2pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "4bcc10b6b453": {
+      "id": "4bcc10b6b453",
+      "description": "Film screening of \"The Further Mis-Adventures of Cliff Booth\" at the New Beverly Cinema in Fairfax (6:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "08952b1a1f47": {
+      "id": "08952b1a1f47",
+      "description": "Film screening of \"The Further Mis-Adventures of Cliff Booth\" at the New Beverly Cinema in Fairfax (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "f423f37df60e": {
+      "id": "f423f37df60e",
+      "description": "Film screening of \"The Further Mis-Adventures of Cliff Booth\" at the New Beverly Cinema in Fairfax (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "3d0287e345cc": {
+      "id": "3d0287e345cc",
+      "description": "Film screening of \"The Further Mis-Adventures of Cliff Booth\" at the New Beverly Cinema in Fairfax (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "ccef6126a704": {
+      "id": "ccef6126a704",
+      "description": "Film screening of \"The Further Mis-Adventures of Cliff Booth\" at the New Beverly Cinema in Fairfax (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "medium"
+    },
+    "247c195b51fc": {
+      "id": "247c195b51fc",
+      "description": "18+ six-week kink and fetish course taught by Pro Domme Grace Vee at Junior High in Glendale; this January session is $25 and starts at 7pm.",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "15eb3638ae4f": {
+      "id": "15eb3638ae4f",
+      "description": "Rob Kapilow and the Cal State Fullerton Jazz Band explore Count Basie's music in a live show at Cerritos Center for the Performing Arts (7:30pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "bc48f16fe288": {
+      "id": "bc48f16fe288",
+      "description": "Free \"Run It Back\" game night at Jungle Hollywood with Tekken 8 and Street Fighter 6 tournaments (5pm).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "c1ee329037f3": {
+      "id": "c1ee329037f3",
+      "description": "Little Stranger headlines with Shwayze and Damn Skippy at House of Blues Anaheim (7pm, all ages, standing general admission).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "2b8663aa5068": {
+      "id": "2b8663aa5068",
+      "description": "Buddy Holly and Ritchie Valens tribute show featuring Joshua Josue and Sal Copas at The Mint in Mid-City (7pm, $24.72).",
+      "enriched_tier": "blurb",
+      "enriched_at": "2026-12-30T13:25:08",
+      "confidence": "high"
+    },
+    "fb6e727ff84c": {
+      "id": "fb6e727ff84c",
+      "type": "club",
+      "subgenres": [
+        "disco",
+        "house"
+      ],
+      "label_orbit": [],
+      "energy": "peak",
+      "setting": "club",
+      "sounds_like": [
+        "Todd Terje",
+        "Metronomy"
+      ],
+      "card": {
+        "draw": 1,
+        "rarity": 1,
+        "lineup_depth": 0
+      },
+      "artist_notes": [
+        {
+          "name": "Teed",
+          "note": "UK producer Orlando Higginbottom; glossy nu-disco/synth-pop, shiny and danceable."
+        }
+      ],
+      "curator_note": "TEED's bright nu-disco is a fun way to spend New Year's Day night, though it's more a party set than a dig. The $74 listing is a three-night pass, so check for a single-night ticket.",
+      "description": "TEED (Totally Enormous Extinct Dinosaurs) plays The Spotlight on New Year's Day, the middle night of the club's three-night weekend.",
+      "confidence": "medium",
+      "enriched_at": "2026-12-06T13:22:30",
+      "enriched_tier": "full"
     }
   },
   "artists": {

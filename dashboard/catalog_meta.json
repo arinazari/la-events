@@ -1,32 +1,82 @@
 {
-  "version": "823be4cfca78",
-  "content_version": "b2d7182c50e9",
-  "count": 3152,
-  "fetched_at": "2026-12-29T13:16:31+00:00",
-  "added": 87,
-  "updated": 99,
+  "version": "5b9c7d63dab6",
+  "content_version": "66bcb94ea07a",
+  "count": 3276,
+  "fetched_at": "2026-12-30T13:26:35+00:00",
+  "added": 163,
+  "updated": 286,
   "changes": [
     {
-      "title": "The Midnight Rider Band (An Allman Brothers Revival)",
-      "date": "2026-12-29",
-      "venue": "The Venice West",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "\"Tuesday Happenings\": Hosted by Devin Daniels",
-      "date": "2026-12-29",
-      "venue": "Sam First",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Live Jazz LA Presents \"Wait & See\" Encore",
+      "title": "THINK:X Performing Another Brick In The Stairway - A Pink Floyd/ Led Zeppelin Experience",
       "date": "2026-12-30",
-      "venue": "The Venice West",
+      "venue": "The Mint",
       "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Nova Charisma",
+      "date": "2026-12-30",
+      "venue": "House of Blues Anaheim",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Luke Strand & Friends",
+      "date": "2026-12-30",
+      "venue": "The Dresden",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Version Control: Dru, Motorist, AboutNothing",
+      "date": "2026-12-30",
+      "venue": "The Airliner",
+      "fields": [
+        "start",
+        "lineup"
+      ]
+    },
+    {
+      "title": "Electric Jungle",
+      "date": "2026-12-30",
+      "venue": "Yost Theater",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Record Store and venue open 12-6pm.",
+      "date": "2026-12-30",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Slow Coast",
+      "date": "2027-01-30",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Through The Looking Glass - Fleetwood Smack, Lushbunny, Heidelicious, and K1K1",
+      "date": "2027-01-30",
+      "venue": "Casita Hollywood",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Colyn",
+      "date": "2027-01-30",
+      "venue": "613 Imperial St",
+      "fields": [
+        "price",
         "start"
       ]
     },
@@ -34,6 +84,66 @@
       "title": "Megan Mullally and her band, Nancy And Beth",
       "date": "2027-01-30",
       "venue": "Largo at the Coronet",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Derrick Carter, Colette, Wally Callerio & Dayhota at Jungle Hollywood",
+      "date": "2027-01-30",
+      "venue": "Jungle Hollywood",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "NACHTURNAL EVENTS PRESENTS \" THE OFFICIAL AFTER PARTY FOR BONDAGE BALL\"",
+      "date": "2027-01-30",
+      "venue": "DTLA",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "The Untouchables",
+      "date": "2027-01-30",
+      "venue": "The Venice West",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "David Moscoe & Company",
+      "date": "2027-01-30",
+      "venue": "The Dresden (Los Feliz)",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "El Paso:  WA$TED x TRINITY present  ROOLER @ 11:11 [18+]",
+      "date": "2027-01-30",
+      "venue": "11:11",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Coco & Friends: DERRICK DOES DISCO!",
+      "date": "2027-01-30",
+      "venue": "Jungle Hollywood",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "New Order vs Pet Shop Boys Night | Club Decades",
+      "date": "2027-01-29",
+      "venue": "Boardner's by La Belle",
       "fields": [
         "start"
       ]
@@ -43,167 +153,66 @@
       "date": "2027-01-29",
       "venue": "Largo at the Coronet",
       "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "New Year's Eve at Dynasty Typewriter! w/ Jared Goldstein, Megan Gailey, Guy Branum, Felicia Folkes, Biniam Bizuneh, Luke Mones + More!",
-      "date": "2026-12-31",
-      "venue": "Dynasty Typewriter",
-      "fields": [
         "price"
       ]
     },
     {
-      "title": "Casa de Onda New Year's Eve Party, Costa Mesa",
+      "title": "BRAT RAVE | Club Decades",
+      "date": "2027-01-29",
+      "venue": "Boardner\u2019s by La Belle",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Pink Fuzz",
+      "date": "2027-01-29",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "WA$TED x TRINITY: ROOLER @ Thunder Studio [18+]",
+      "date": "2027-01-29",
+      "venue": "Thunder Studios",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Set with Satori Live and Unders in LA",
+      "date": "2027-01-29",
+      "venue": "Secret Location LA",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Habibi Nights Presents: The Sultan\u2019s Gala | New Year\u2019s Eve | Los Angele",
       "date": "2026-12-31",
-      "venue": "1870 Harbor Blvd (Costa Mesa)",
+      "venue": "TBD",
       "fields": [
         "start"
       ]
     },
     {
-      "title": "Moet & Chandon's Baccarat: A New Year's Eve Soiree - Mariane Welter, L3XI, Christy Lawrence",
+      "title": "SETxSafra New Years Open 2 Close: Ali Farahani b2b Shan Nash, Goldcap +B3B",
       "date": "2026-12-31",
-      "venue": "Say Yes",
+      "venue": "Secret Location LA",
       "fields": [
+        "price",
         "start"
       ]
     },
     {
-      "title": "Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan",
-      "date": "2027-01-02",
-      "venue": "The Venice West",
+      "title": "Daft Disko New Year's Eve: A French Touch & Disco House Party",
+      "date": "2026-12-31",
+      "venue": "Moroccan Lounge (Los Angeles)",
       "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Moojo",
-      "date": "2027-01-02",
-      "venue": "Sound Nightclub (Los Angeles)",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "An Intimate Evening of Spanish Guitar with Diego Garc\u00eda \"Twanguero\"",
-      "date": "2027-03-13",
-      "venue": "McCabe's Guitar Shop",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Minimal Effort: Sven V\u00e4th Extended Set",
-      "date": "2027-03-13",
-      "venue": "ORIGIN",
-      "fields": [
-        "start",
-        "lineup"
-      ]
-    },
-    {
-      "title": "Watkins Family Hour",
-      "date": "2027-03-05",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Pete Holmes: Living At Largo",
-      "date": "2027-01-06",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Jeff Parker ETA IVtet",
-      "date": "2027-01-07",
-      "venue": "Sid The Cat Auditorium",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "Gary Gulman's 7th Hour",
-      "date": "2027-01-09",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Happy Wife Happy Life LIVE!",
-      "date": "2027-01-09",
-      "venue": "Dynasty Typewriter",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Molly Miller Trio",
-      "date": "2027-01-10",
-      "venue": "McCabe's Guitar Shop",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Gary Gulman's 7th Hour",
-      "date": "2027-01-10",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Dinosaur Improv w/ Paul Scheer",
-      "date": "2027-01-16",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "JT Presents: Porcelain, Saint Luna, & Lockwood",
-      "date": "2027-01-16",
-      "venue": "The Venice West",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "Nocturna: Per Hammar, Truncate, Madeline, Swan Drama, Max Gor, Semko (Live), Adam Rose, Yanaiv, Capes B2B Adult Hits, Nanaceba B2B Stepushin, Hazy B2B H.U.D.L, Komlev, Dvvid, Rubbermiro, Blind Mutation, Vortic",
-      "date": "2027-01-15",
-      "venue": "TBA - DTLA",
-      "fields": [
-        "lineup"
-      ]
-    },
-    {
-      "title": "Exhibition Opening | First Communion by AJ Paez",
-      "date": "2027-01-15",
-      "venue": "Junior High",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "All Star Show Celebration for Together California's Foster-Care Village",
-      "date": "2027-01-15",
-      "venue": "Largo at the Coronet",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "LINDA PERRY (Rescheduled from 12/1 to 1/13)",
-      "date": "2027-01-13",
-      "venue": "Largo at the Coronet",
-      "fields": [
+        "price",
         "start"
       ]
     }

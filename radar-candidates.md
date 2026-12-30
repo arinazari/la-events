@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/29/2026 deterministically (no API). 190 candidates. Signals: big-venue 154, festival 32, tracked 5._
+_Generated 12/30/2026 deterministically (no API). 189 candidates. Signals: big-venue 153, festival 32, tracked 5._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -225,7 +225,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Tue 2/2 | 2 | Christine D'Clario - La Novia Tour  | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/christine-dclario-la-novia-tour-inglewood-california-02-02-2027/event/0A006179983A3029) |
 | Thu 2/4 | 2 | WayV | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1695099/wayv-tickets) |
 | Sun 2/7 | 2 | WWE/AAA Presents: AAA LIVE TOUR | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1724277/wwe-aaa-presents-aaa-live-tour-tickets) |
 | Thu 2/11 | 2 | La Arrolladora Banda El Limon (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
