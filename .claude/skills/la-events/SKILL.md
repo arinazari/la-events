@@ -52,7 +52,7 @@ weekend," "next two weeks"), use that.
 expire → score — and writes `data/catalog.json` (durable, score-free) plus `data/candidates.json`
 (the scored, ranked, upcoming top-N). **Don't fetch / dedupe /
 score these by hand anymore.** It covers the single-endpoint structured fetchers: Ticketmaster
-(`TM_API_KEY`), Resident Advisor, 19hz, Goldenvoice, Vidiots (Filmbot), Posh (`POSH_TOKEN`),
+(`TM_API_KEY`), Resident Advisor, 19hz, Goldenvoice, Vidiots (Filmbot), Posh,
 Eventbrite (curated organizers), DICE, Beatport (beatportal.com — ticketed listing still
 empty for LA, but its "RSVP Now" article sweep catches Beatport Live's free LA drops). It **degrades gracefully** — any fetcher that errors / times
 out / is missing its key is listed in the printed run report (carry that into the footer), never
@@ -371,7 +371,7 @@ Free events, films, and markets are never checked — no resale market exists fo
 - `scripts/fetch_19hz.py` — 19hz dance-calendar table scraper
 - `scripts/fetch_goldenvoice.py` — Goldenvoice/AEG Azure-blob feed (LA-metro filtered)
 - `scripts/fetch_filmbot.py` — Nightjar/Filmbot cinema REST API (`--site`; Vidiots default)
-- `scripts/fetch_posh.py` — Posh authenticated tRPC explore (needs `POSH_TOKEN`)
+- `scripts/fetch_posh.py` — Posh tRPC explore (no key; `POSH_TOKEN` is an optional fallback)
 - `scripts/fetch_eventbrite.py` — curated-organizer crawler + `--harvest` / `--scan-catalog`
 - `scripts/fetch_beatport.py` — Beatport Tickets/Live via beatportal.com (geo-filtered listing → JSON-LD + "RSVP Now" free-party article drops)
 - `scripts/fetch_jsonld.py` — generic schema.org/Event scraper (curl fallback)

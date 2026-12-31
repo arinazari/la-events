@@ -1,41 +1,36 @@
 #!/usr/bin/env python3
-"""Fetch LA events from Posh (posh.vip) via its authenticated tRPC API.
+"""Fetch LA events from Posh (posh.vip) via its web tRPC API.
 
-Posh has no anonymous LA feed — the explore search is an authenticated tRPC call. This
-replicates the logged-in browser request:
+This replicates the browser's explore request:
 
     GET https://posh.vip/api/web/v2/trpc/events.fetchMarketplaceEvents?input=<json>
-    header: x-jwt-token: <POSH_TOKEN>
 
 `input` mirrors the explore filters: sort (Trending), when (Today|This Week|This Month|
 Right Now), location preset (Los Angeles + lat/long), limit, clientTimezone. Posh marketplace
 surfaces a lot of warehouse/afterhours/party events with TBA "revealed after approval"
 locations — squarely on-profile — plus the promoter (groupName/groupUrl) on every event.
 
-AUTH: needs a Posh session JWT in the POSH_TOKEN env var. The token is ~30-day-lived; Posh
-mints it at OTP login and lets it lapse — there is no refresh endpoint (verified against the
-web client), so it must be re-captured by hand roughly monthly. When it expires this degrades
-to an empty result AND exits non-zero, so run_digest files Posh under `failed` and the digest
-footer flags it ("Coverage gaps: posh (POSH_TOKEN expired — re-capture it)"). It never blocks
-the digest — run_digest catches each fetcher's failure per-source. Re-capture from a logged-in
-browser's network tab (events.fetchMarketplaceEvents request, x-jwt-token header), update
-POSH_TOKEN, and the flag clears on the next run.
+AUTH: none needed. Verified 2026-12-30: the call answers anonymously with the full LA feed. It
+only rejects a BAD token — sending an expired JWT returns "Error authenticating." while sending
+none succeeds, so a lapsed POSH_TOKEN alone was enough to keep Posh dark. We therefore ask
+anonymously first and touch POSH_TOKEN (optional) in just two cases: Posh starts requiring
+login again, or Cloudflare challenges us and we need the relay below. The token is a session
+JWT (x-jwt-token header on a logged-in posh.vip explore request), ~30-day-lived, no refresh.
+Any failure degrades to an empty result AND exits non-zero, so run_digest files Posh under
+`failed` with the reason; it never blocks the digest.
 
-NOT-AUTH: posh.vip sits behind Cloudflare, which issues a *managed challenge* (HTTP 403 +
-`cf-mitigated: challenge`, "Just a moment..." interstitial) to datacenter egress — the cloud
+NOT-AUTH: posh.vip sits behind Cloudflare, which at times issues a *managed challenge* (HTTP 403
++ `cf-mitigated: challenge`, "Just a moment..." interstitial) to datacenter egress — the cloud
 sessions the daily routine runs in, and GitHub Actions. That 403 never reaches Posh's auth
-layer, so it says nothing about the token: it fires identically with no token at all, and
-posh.vip's plain homepage 403s too. This used to be reported as "POSH_TOKEN expired", which
-sent Ari chasing a token that was already valid (2026-07-16 → 07-24: re-captured twice, neither
-helped, because the token was never the problem). Challenge detection therefore runs BEFORE the
-401/403 auth branch and gets its own footer line. A token verified good by hand from a
-residential IP + this flag in the digest = an egress problem, not a credential one.
+layer, so it says nothing about the token. It was once reported as "POSH_TOKEN expired", which
+sent Ari chasing a token that was already valid (2026-07-16 → 07-24). Challenge detection
+therefore runs BEFORE the 401/403 auth branch and gets its own footer line.
 
-RELAY: when the direct request is challenged, this retries once through the concierge Worker's
-/posh route (backend/concierge-worker.js): Worker subrequests egress from Cloudflare's own
+RELAY: when the direct request is challenged and POSH_TOKEN is set, this retries once through
+the concierge Worker's /posh route (backend/concierge-worker.js): Worker subrequests egress from Cloudflare's own
 network, which the bot wall treats differently than datacenter IPs. The relay authenticates by
 requiring this same POSH_TOKEN (it must equal the Worker's POSH_TOKEN secret), so no extra
-secret exists anywhere — but the ~monthly re-capture must update the Worker copy too
+secret exists anywhere — but a re-captured token must update the Worker copy too
 (`npx wrangler secret put POSH_TOKEN`); a drifted copy surfaces as its own "sync the Worker
 secret" footer line, never as token expiry. Override the relay URL with POSH_PROXY_URL;
 set POSH_PROXY_URL="" to disable the fallback entirely.
@@ -46,7 +41,6 @@ expires — do not "normalize" it to a date and conclude the token lapsed. The m
 is the custom `expires` (ms, ~30d after `issued`).
 
 Usage:
-    export POSH_TOKEN=...    # session JWT
     python fetch_posh.py --days 10 [--when "This Month"] [--sort Trending] [-o events_posh.json]
 """
 
@@ -76,10 +70,16 @@ TBA_HINTS = ("revealed", "after approval", "tba", "secret", "upon rsvp")
 PROXY_DEFAULT = "https://la-events-concierge.arinazari.workers.dev/posh"
 
 
+def buyable(t):
+    """A tier someone can actually get now — not sold out, closed, hidden or disabled."""
+    return (not any(t.get(k) for k in ("priceHidden", "closed", "isHidden", "disabled"))
+            and t.get("isAvailable") is not False)
+
+
 def min_price(tickets):
-    prices = [t.get("price") for t in (tickets or [])
-              if isinstance(t, dict) and not t.get("priceHidden") and t.get("price") is not None]
-    prices = [p for p in prices if isinstance(p, (int, float))]
+    # Only buyable tiers: a gone "free RSVP" tier must not label a $25 party "free".
+    prices = [t["price"] for t in (tickets or [])
+              if isinstance(t, dict) and buyable(t) and isinstance(t.get("price"), (int, float))]
     if not prices:
         return None
     lo = min(prices)
@@ -128,9 +128,10 @@ def normalize(ev):
     }
 
 
-def fetch(base: str, when: str, sort: str, limit: int, token: str):
+def fetch(base: str, when: str, sort: str, limit: int, token: str = None):
     """One request attempt against `base` — the real API or the Worker relay, which speaks the
-    same protocol (?input= in, raw tRPC body out, x-jwt-token auth). Returns (headers, raw_body).
+    same protocol (?input= in, raw tRPC body out, x-jwt-token auth). No token = no auth header
+    (anonymous). Returns (headers, raw_body).
     Raises Challenged when Cloudflare blocked it at the edge; other HTTPErrors re-raise with the
     already-read body attached as e._body (urlopen bodies are single-read)."""
     payload = {
@@ -146,7 +147,7 @@ def fetch(base: str, when: str, sort: str, limit: int, token: str):
     }
     url = f"{base}?input={urllib.parse.quote(json.dumps(payload))}"
     req = Request(url, headers={
-        "x-jwt-token": token,
+        **({"x-jwt-token": token} if token else {}),
         "content-type": "application/json",
         "accept": "*/*",
         "user-agent": UA,
@@ -170,7 +171,9 @@ def fetch(base: str, when: str, sort: str, limit: int, token: str):
 
 # Surfaced verbatim in the digest footer's "Coverage gaps" line (run_digest takes the LAST
 # stderr line as the failure reason). Keep it concise + actionable — the how-to is in the
-# module docstring. Posh has no token refresh, so expiry is an expected ~monthly re-capture.
+# module docstring. Both auth messages only occur if Posh stops answering anonymous requests
+# (LOGIN_MSG) or on the token-authenticated relay path (EXPIRED_MSG).
+LOGIN_MSG = "Posh now requires login — set a fresh POSH_TOKEN"
 EXPIRED_MSG = "POSH_TOKEN expired — re-capture it"
 # Posh returns auth failures as 200-with-error-body, not HTTP 401 — an expired/invalid token
 # comes back as {"error": {"message": "Error authenticating."}}. Match that (and related
@@ -202,6 +205,29 @@ class Challenged(Exception):
 # the body strings cover edges that render the page without setting the header.
 _CHALLENGE_HINTS = ("just a moment", "__cf_chl", "cf-browser-verification", "cf_chl_opt",
                     "attention required", "enable javascript and cookies")
+
+
+def is_auth_error(raw: str) -> bool:
+    """True for Posh's 200-with-error-body auth rejection (see _AUTH_HINTS)."""
+    try:
+        err = json.loads(raw).get("error")
+    except (ValueError, AttributeError):
+        return False
+    return bool(err) and any(k in (err.get("message") or "").lower() for k in _AUTH_HINTS)
+
+
+def fetch_direct(when: str, sort: str, limit: int, token: str = None):
+    """Direct request: anonymous first, then with POSH_TOKEN only if Posh demands a login."""
+    try:
+        headers, raw = fetch(BASE, when, sort, limit)
+    except HTTPError as e:
+        if e.code not in (401, 403) or not token:
+            raise
+    else:
+        if not (token and is_auth_error(raw)):
+            return headers, raw
+    print("  posh: anonymous request refused -> retrying with POSH_TOKEN", file=sys.stderr)
+    return fetch(BASE, when, sort, limit, token)
 
 
 def is_cf_challenge(headers, body: str) -> bool:
@@ -236,22 +262,19 @@ def main() -> int:
     ap.add_argument("-o", "--out", default="events_posh.json")
     args = ap.parse_args()
 
-    token = os.environ.get("POSH_TOKEN")
-    if not token:
-        print("ERROR: set POSH_TOKEN (session JWT from a logged-in posh.vip request)", file=sys.stderr)
-        return 1
-
+    token = os.environ.get("POSH_TOKEN")  # optional — see AUTH
+    auth_msg = EXPIRED_MSG if token else LOGIN_MSG
     proxy = os.environ.get("POSH_PROXY_URL", PROXY_DEFAULT).strip()
     used_relay = False
     try:
         try:
-            headers, raw = fetch(BASE, args.when, args.sort, args.limit, token)
+            headers, raw = fetch_direct(args.when, args.sort, args.limit, token)
         except Challenged as direct:
             # Cloudflare blocked the direct request. Challenge detection runs BEFORE the 401/403
             # auth branch below — the challenge IS a 403, and reading it as auth is exactly the
             # bug that burned two pointless token re-captures (see NOT-AUTH). Retry through the
             # Worker relay (see RELAY), whose Cloudflare-network egress the bot wall may accept.
-            if not proxy:
+            if not proxy or not token:  # the relay authenticates callers by POSH_TOKEN
                 return degrade(args.out, CHALLENGE_MSG, detail=f"direct: {direct}")
             print("  posh: direct fetch challenged by Cloudflare -> retrying via Worker relay",
                   file=sys.stderr)
@@ -269,8 +292,8 @@ def main() -> int:
         if used_relay and not relay_state:  # relay error without the marker = pre-route build
             return degrade(args.out, RELAY_MISSING_MSG,
                            detail=f"relay HTTP {e.code} without x-posh-relay marker: {body[:160]}")
-        if e.code in (401, 403):  # expired/invalid session JWT — the ~monthly re-capture
-            return degrade(args.out, EXPIRED_MSG, detail=f"auth {e.code}: {body[:200]}")
+        if e.code in (401, 403):
+            return degrade(args.out, auth_msg, detail=f"auth {e.code}: {body[:200]}")
         return degrade(args.out, f"Posh fetch failed: HTTP {e.code}", detail=body[:200])
     except Exception as e:  # noqa: BLE001  — network/parse/etc: a coverage gap, not a block
         return degrade(args.out, f"Posh fetch failed: {str(e).splitlines()[0][:120]}")
@@ -283,8 +306,8 @@ def main() -> int:
 
     if isinstance(data, dict) and data.get("error"):
         msg = (data["error"].get("message") or "").strip()
-        if any(k in msg.lower() for k in _AUTH_HINTS):  # auth error returned 200-with-body
-            return degrade(args.out, EXPIRED_MSG, detail=f"tRPC error: {msg[:160]}")
+        if is_auth_error(raw):  # auth error returned 200-with-body
+            return degrade(args.out, auth_msg, detail=f"tRPC error: {msg[:160]}")
         return degrade(args.out, f"Posh API error: {msg[:120]}")
 
     events = data.get("result", {}).get("data", {}).get("events", [])

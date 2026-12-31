@@ -739,7 +739,7 @@ deterministically for now.
   Squarespace: Junior High/Vibrato/The Smell; ICS: Maui Sugar Mill). Heterogeneous own-site rooms
   (McCabe's, Dresden, Harvelle's, Sam First, Alva's, Venice West…) → `method: webfetch`. IG-only
   (1642, Gold Line, General Lee's) → `method: manual`.
-- Posh auth: `POSH_TOKEN` = session JWT, ~30-day life; re-capture on 401. Durable refresh = future.
+- Posh auth: none needed (anonymous since 2026-12-30); `POSH_TOKEN` is an optional fallback.
 
 ### Open source work (route through `source-scout` / Discover)
 **Fetcher field-extraction tightening** (from the live smoke test — `run_digest` wiring + normalize
@@ -763,7 +763,7 @@ were validated; these are per-fetcher *under-extraction*, not normalize bugs):
 - [ ] Rep cinema holdouts: New Bev (Veezi token), American Cinematheque (no public API)
 - [ ] Eastside comedy (Largo / Dynasty Typewriter / UCB) via per-site APIs (Filmbot playbook)
 - [ ] Eventbrite — retry open browse if the AWS WAF CAPTCHA lifts / via headless
-- [ ] Posh — durable token refresh (avoid 30-day manual re-capture)
+- [x] Posh — no more 30-day re-capture: the API answers anonymously (2026-12-30)
 
 ---
 

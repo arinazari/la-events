@@ -13,7 +13,6 @@ Usage:
 
 import argparse
 import json
-import math
 import os
 import re
 import sys
@@ -34,7 +33,6 @@ from lib.pipeline import score_pool, today_la  # noqa: E402
 from lib.assemble import assemble, event_lane, top_picks, TOP_PICKS_N  # noqa: E402
 from lib import editor as ED  # noqa: E402
 from lib import catalog_meta as CM  # noqa: E402
-from posh_token_status import evaluate as posh_evaluate  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -720,34 +718,7 @@ def _radar_md(rows: list, limit: int = 18) -> list:
     return out
 
 
-# ── Posh-token expiry banner (proactive half of assisted re-auth) ───────────────────────
-# Posh has no token refresh, so POSH_TOKEN lapses ~monthly. When it's within the warn window
-# (or already dead) the consolidated digest carries a banner so Ari re-auths before coverage
-# silently drops — the routine is deliberately no-email, so this in-digest notice IS the nudge.
-# Reuses posh_token_status.evaluate (expiry logic lives in one place). Fires only when the token
-# is PRESENT — an unconfigured token shows nothing, so ad-hoc/local renders don't false-alarm.
-def posh_notice():
-    token = os.environ.get("POSH_TOKEN")
-    if not token:
-        return None
-    status, days, _exp, _msg = posh_evaluate(token, datetime.now(timezone.utc), 5)
-    return {"status": status, "days": days} if status in ("warn", "expired") else None
-
-
-def _warn_days(days) -> int:
-    return max(1, math.ceil(days)) if days is not None else 0
-
-
-def _posh_banner_md(notice: dict) -> str:
-    if notice["status"] == "warn":
-        d = _warn_days(notice["days"])
-        return (f"> ⚠️ **Posh token expires in {d} day{'s' if d != 1 else ''} — re-auth soon.** "
-                "Re-capture the `x-jwt-token` from a logged-in posh.vip request, update `POSH_TOKEN`.")
-    return ("> ⚠️ **Posh token expired — re-capture it.** Posh events are missing from this digest "
-            "until you refresh `POSH_TOKEN` (the `x-jwt-token` on a logged-in posh.vip request).")
-
-
-def render_consolidated_md(today_iso: str, sections: list, radar: list, doc: dict, notice=None,
+def render_consolidated_md(today_iso: str, sections: list, radar: list, doc: dict,
                            dont_miss: list = None, around: list = None, order: list = None,
                            weekends: list = None, dm_keys: frozenset = frozenset(),
                            tonight: list = None, changes: list = None,
@@ -764,8 +735,7 @@ def render_consolidated_md(today_iso: str, sections: list, radar: list, doc: dic
 
     `dm_keys` = the Don't-miss picks' event keys: their blurbs run once (in the shelf), and the
     day body shows them starred but note-free instead of repeating the same paragraph verbatim.
-    Ops warnings (the Posh-token banner) live in the FOOTER with the other operational notes —
-    the top of the doc is editorial, the bottom is ops."""
+    Operational notes live in the FOOTER — the top of the doc is editorial, the bottom is ops."""
     out = [f"# LA Events — {today_iso[:10]}",
            "*Your week ahead, the weekends after, and what's on the radar — "
            "ranked for your taste · ⭐ = top pick*",
@@ -815,8 +785,6 @@ def render_consolidated_md(today_iso: str, sections: list, radar: list, doc: dic
             out.extend(_watchlist_md(watchlist or []))
             out.append("")
     notes = _footer_notes(doc)
-    if notice:
-        notes = [_posh_banner_md(notice)] + notes
     if notes:
         out.append("---")
         out.extend(notes)
@@ -949,11 +917,10 @@ def main() -> int:
         dont_miss = _dont_miss_md(enr1 + enr2, picked=dm_events)
         dm_keys = frozenset(event_key(e) for e in dm_events)
         around = _around_md(around_rows, slate_keys)
-        notice = posh_notice()  # proactive Posh-token banner (no-email nudge), if warn/expired
         tonight = _tonight_md(enr1, doc["today"])
         changes = _changes_md(enr1 + enr2)
         Path(args.md).write_text(render_consolidated_md(
-            doc["today"], sections, radar, doc, notice,
+            doc["today"], sections, radar, doc,
             dont_miss=dont_miss, around=around, order=prefs.get("sections"),
             weekends=weekends, dm_keys=dm_keys, tonight=tonight, changes=changes,
             watchlist=watchlist, marquee=marquee))

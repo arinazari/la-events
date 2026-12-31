@@ -790,19 +790,18 @@ sources:
     method: api
     url: https://posh.vip/api/web/v2/trpc/events.fetchMarketplaceEvents
     priority: 1
-    status: flaky
+    status: active
     notes: >
       Nightlife/party platform, strong LA afterhours + warehouse coverage (incl. TBA
-      "revealed after RSVP" locations) and the promoter on every event. Authenticated tRPC API:
-      scripts/fetch_posh.py replicates the logged-in explore search (sort=Trending,
-      when=Today|This Week|This Month|Right Now, location preset LA). AUTH: needs POSH_TOKEN
-      env var = a Posh session JWT (~30-day lifespan). Capture from a logged-in browser's
-      network tab (events.fetchMarketplaceEvents request → x-jwt-token header). When it 401s,
-      it's expired — re-capture and update POSH_TOKEN. Broad feed (some watch-party/webinar
+      "revealed after RSVP" locations) and the promoter on every event. Web tRPC API:
+      scripts/fetch_posh.py replicates the browser's explore search (sort=Trending,
+      when=Today|This Week|This Month|Right Now, location preset LA). AUTH: none needed —
+      the API answers anonymously (verified 2026-12-30) and only rejects an expired token, so the
+      fetcher asks without one. POSH_TOKEN (session JWT) is an optional fallback; no monthly
+      re-capture. Broad feed (some watch-party/webinar
       noise) — lean on taste.yaml ranking. Overlaps RA/19hz on afterhours — dedupe expected.
-      Marked flaky 2026-09-21: POSH_TOKEN has been expired 36+ days AND (as of 2026-09-21) both
-      fetch routes (direct + Worker relay) are now also blocked by Cloudflare — a fresh token
-      alone may not fix it; check the Worker relay too before re-capturing.
+      Was flaky 2026-09-21 → 12-30 (expired token, plus Cloudflare challenges on both routes in
+      September). Challenges depend on the runner's IP and can recur: an egress problem, not auth.
 
   # ── Discovered 2026-06-16 — live-music bar/restaurant/listening lane ──────
   # Vetted via Discover web research (4 parallel passes). The DICE-backed venues

@@ -52,8 +52,9 @@ not on a schedule.
   the same model.
 - **Effort:** subagents inherit the session's reasoning effort unless pinned. `why-writer` runs at
   **`effort: low`** (a one-line why doesn't need deep thinking — a 27-why batch used to take ~8
-  min), `event-editor` at **`medium`** (Sonnet 5 at medium ≈ Sonnet 4.6 at high). Research
-  (`scene-researcher`) keeps the default; effort doesn't apply to Haiku.
+  min), `event-editor` at **`medium`** (the recommended starting level for Sonnet 5.6), and
+  `blurb-writer` at **`low`** (Haiku 5.5 honors effort, unlike 4.5). Research
+  (`scene-researcher`) keeps the default.
 - **Editor hand-off:** `scripts/editor_batches.py` writes one self-contained batch file per
   `event-editor` agent; the agent writes its verdicts to that batch's `results_path` and replies
   with one line, so verdict JSON never passes through (or gets re-typed by) the orchestrator.

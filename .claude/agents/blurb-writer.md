@@ -10,6 +10,7 @@ description: >
   (that's the deterministic core). One clean line per event, from what you already know.
 tools: Read, Write
 model: haiku
+effort: low
 ---
 
 # blurb-writer
