@@ -85,7 +85,9 @@ The page opens on the **Front page** — an editorial home rendered from the fee
 away in the header switch; the choice persists per device (`la-view` in localStorage). A feed
 without `front_page` (e.g. the bundled sample) opens straight in Explore and hides the switch.
 Events carry a stable `key` (server `event_key`) — the front-page join id, and the anchor for
-future feedback reactions.
+future feedback reactions. The `RANK · MATCH` header's funnel filters by *your* stars (✓ only
+starred → ✕ hide starred → off), reading the same `myStar` state as the + chip; keeping only
+stars also turns off the rank view's one-row-per-program collapse, so every starred night lists.
 
 ## The chat: Concierge (LLM) ⇄ Fast filter
 

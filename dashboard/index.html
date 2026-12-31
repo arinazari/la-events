@@ -554,7 +554,7 @@
            tap its funnel for that column's menu (full-width dropdown, sub-columns wrap) -->
       <sc-if value="{{ isMobileCards }}" hint-placeholder-val="{{ false }}">
         <div style="position:sticky; top:0; z-index:3; background:#efeee9; box-shadow:0 1px 0 #d9d7cf; border-radius:3px; margin-bottom:12px;">
-          <div class="lchips" style="display:flex; align-items:center; justify-content:space-between; gap:7px; overflow-x:auto; padding:10px 9px;">
+          <div class="lchips" style="display:flex; align-items:center; justify-content:space-between; gap:5px; overflow-x:auto; padding:10px 8px;">
             <span style="flex:none; display:inline-flex; align-items:center; gap:4px; white-space:nowrap;">
               <span onClick="{{ sortDateCol }}" style="cursor:pointer; font:600 9px/1 ui-monospace,Menlo,monospace; letter-spacing:0.03em; color:#76746b;">DATE <span style="color:#2b5cd9;">{{ arrowDate }}</span></span>
               <span onClick="{{ openDateF }}" title="Dates — a preset or a custom range" style="cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:2px; padding:4px 2px; color: {{ dateIcon }};"><span style="height:1.4px; width:11px; background:currentColor;"></span><span style="height:1.4px; width:7px; background:currentColor;"></span><span style="height:1.4px; width:3px; background:currentColor;"></span></span>
@@ -568,7 +568,10 @@
               <span onClick="{{ sortCatCol }}" style="cursor:pointer; font:600 9px/1 ui-monospace,Menlo,monospace; letter-spacing:0.03em; color:#76746b;">CAT/VIBE <span style="color:#2b5cd9;">{{ arrowCat }}</span></span>
               <span onClick="{{ openCatF }}" title="Category / genre / vibe / setting — tap a value to keep · again to hide · again to clear" style="cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:2px; padding:4px 2px; color: {{ catIcon }};"><span style="height:1.4px; width:11px; background:currentColor;"></span><span style="height:1.4px; width:7px; background:currentColor;"></span><span style="height:1.4px; width:3px; background:currentColor;"></span></span>
             </span>
-            <span style="flex:none; white-space:nowrap; font:600 9px/1 ui-monospace,Menlo,monospace; letter-spacing:0.03em;"><span onClick="{{ sortRankCol }}" style="cursor:pointer; color: {{ rankHeadColor }};">RANK <span style="color:#2b5cd9;">{{ arrowRank }}</span></span><span style="color:#d2d0c7;">·</span> <span onClick="{{ sortScoreCol }}" style="cursor:pointer; color: {{ scoreHeadColor }};">MATCH <span style="color:#2b5cd9;">{{ arrowScore }}</span></span></span>
+            <span style="flex:none; display:inline-flex; align-items:center; gap:4px; white-space:nowrap;">
+              <span style="white-space:nowrap; font:600 9px/1 ui-monospace,Menlo,monospace; letter-spacing:0.03em;"><span onClick="{{ sortRankCol }}" style="cursor:pointer; color: {{ rankHeadColor }};">RANK <span style="color:#2b5cd9;">{{ arrowRank }}</span></span><span style="color:#d2d0c7;">·</span> <span onClick="{{ sortScoreCol }}" style="cursor:pointer; color: {{ scoreHeadColor }};">MATCH <span style="color:#2b5cd9;">{{ arrowScore }}</span></span></span>
+              <span onClick="{{ openMineF }}" title="Your stars — tap a value to keep · again to hide · again to clear" style="cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:2px; padding:4px 2px; color: {{ mineIcon }};"><span style="height:1.4px; width:11px; background:currentColor;"></span><span style="height:1.4px; width:7px; background:currentColor;"></span><span style="height:1.4px; width:3px; background:currentColor;"></span></span>
+            </span>
             <span style="flex:none; display:inline-flex; align-items:center; gap:4px; white-space:nowrap;">
               <span onClick="{{ sortSourceCol }}" style="cursor:pointer; font:600 9px/1 ui-monospace,Menlo,monospace; letter-spacing:0.03em; color:#76746b;">SRC <span style="color:#2b5cd9;">{{ arrowSource }}</span></span>
               <span onClick="{{ openSourceF }}" title="Source — tap a value to keep · again to hide · again to clear" style="cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:2px; padding:4px 2px; color: {{ sourceIcon }};"><span style="height:1.4px; width:11px; background:currentColor;"></span><span style="height:1.4px; width:7px; background:currentColor;"></span><span style="height:1.4px; width:3px; background:currentColor;"></span></span>
@@ -622,6 +625,22 @@
                     <sc-if value="{{ fc.hasSel }}" hint-placeholder-val="{{ false }}"><span onClick="{{ fc.onClear }}" style="cursor:pointer; font:500 8.5px/1 ui-monospace,Menlo,monospace; color:#2b5cd9;">clear</span></sc-if>
                   </div>
                   <sc-for list="{{ fc.items }}" as="o" hint-placeholder-count="8">
+                    <div onClick="{{ o.onClick }}" title="tap: ✓ only these → ✕ hide → off" style="display:flex; align-items:center; gap:8px; padding:7px 7px; margin:1px 0; border-radius:5px; cursor:pointer; font: {{ o.weight }} 12px/1.3 ui-monospace,Menlo,monospace; color: {{ o.color }}; background: {{ o.bg }};"><span style="font-size:11px; color: {{ o.boxColor }};">{{ o.box }}</span><span style="text-decoration: {{ o.deco }};">{{ o.label }}</span></div>
+                  </sc-for>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ mineOpen }}" hint-placeholder-val="{{ false }}">
+            <span onClick="{{ closeFilterMenu }}" style="position:fixed; inset:0; z-index:50; cursor:default;"></span>
+            <div style="position:absolute; top:100%; left:0; right:0; z-index:51; display:flex; flex-wrap:wrap; background:#fff; border:1px solid #c9c7bd; border-radius:0 0 6px 6px; box-shadow:0 12px 30px rgba(0,0,0,0.18); padding:8px 6px;">
+              <sc-for list="{{ mineFCols }}" as="fc" hint-placeholder-count="1">
+                <div class="fcol" style="flex:1 1 150px; min-width:140px; max-height:32vh; overflow-y:auto; padding:0 9px 6px;">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:2px 6px 7px; border-bottom:1px solid #eceae2; margin-bottom:5px;">
+                    <span style="font:600 8.5px/1 ui-monospace,Menlo,monospace; letter-spacing:0.1em; color:#a7a59b;">{{ fc.label }}</span>
+                    <sc-if value="{{ fc.hasSel }}" hint-placeholder-val="{{ false }}"><span onClick="{{ fc.onClear }}" style="cursor:pointer; font:500 8.5px/1 ui-monospace,Menlo,monospace; color:#2b5cd9;">clear</span></sc-if>
+                  </div>
+                  <sc-for list="{{ fc.items }}" as="o" hint-placeholder-count="1">
                     <div onClick="{{ o.onClick }}" title="tap: ✓ only these → ✕ hide → off" style="display:flex; align-items:center; gap:8px; padding:7px 7px; margin:1px 0; border-radius:5px; cursor:pointer; font: {{ o.weight }} 12px/1.3 ui-monospace,Menlo,monospace; color: {{ o.color }}; background: {{ o.bg }};"><span style="font-size:11px; color: {{ o.boxColor }};">{{ o.box }}</span><span style="text-decoration: {{ o.deco }};">{{ o.label }}</span></div>
                   </sc-for>
                 </div>
@@ -742,7 +761,28 @@
                   </div>
                 </sc-if>
               </th>
-              <th style="text-align:left; padding:9px 12px; font:600 10px/1 ui-monospace,Menlo,monospace; letter-spacing:0.06em; color:#76746b; white-space:nowrap; user-select:none; width:150px;"><span onClick="{{ sortRankCol }}" title="The editor's final running order — sort by it" style="cursor:pointer; color: {{ rankHeadColor }};" style-hover="color:#2b5cd9;">RANK <span style="color:#2b5cd9;">{{ arrowRank }}</span></span><span style="color:#d2d0c7;"> · </span><span onClick="{{ sortScoreCol }}" title="The transparent taste-match — sort by it" style="cursor:pointer; color: {{ scoreHeadColor }};" style-hover="color:#2b5cd9;">MATCH <span style="color:#2b5cd9;">{{ arrowScore }}</span></span></th>
+              <th style="text-align:left; padding:9px 12px; font:600 10px/1 ui-monospace,Menlo,monospace; letter-spacing:0.06em; color:#76746b; white-space:nowrap; user-select:none; width:150px; position:relative;">
+                <span style="display:inline-flex; align-items:center; gap:6px;">
+                  <span><span onClick="{{ sortRankCol }}" title="The editor's final running order — sort by it" style="cursor:pointer; color: {{ rankHeadColor }};" style-hover="color:#2b5cd9;">RANK <span style="color:#2b5cd9;">{{ arrowRank }}</span></span><span style="color:#d2d0c7;"> · </span><span onClick="{{ sortScoreCol }}" title="The transparent taste-match — sort by it" style="cursor:pointer; color: {{ scoreHeadColor }};" style-hover="color:#2b5cd9;">MATCH <span style="color:#2b5cd9;">{{ arrowScore }}</span></span></span>
+                  <span onClick="{{ openMineF }}" title="Your stars — click a value to keep · again to hide · again to clear" style="cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:2px; padding:2px 1px; color: {{ mineIcon }};" style-hover="color:#2b5cd9;"><span style="height:1.4px; width:11px; background:currentColor;"></span><span style="height:1.4px; width:7px; background:currentColor;"></span><span style="height:1.4px; width:3px; background:currentColor;"></span></span>
+                </span>
+                <sc-if value="{{ mineOpen }}" hint-placeholder-val="{{ false }}">
+                  <span onClick="{{ closeFilterMenu }}" style="position:fixed; inset:0; z-index:50; cursor:default;"></span>
+                  <div style="position:absolute; top:30px; right:12px; z-index:51; display:flex; align-items:stretch; width:max-content; max-width:92vw; background:#fff; border:1px solid #c9c7bd; border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,0.14); padding:8px 4px;">
+                    <sc-for list="{{ mineFCols }}" as="fc" hint-placeholder-count="1">
+                      <div class="fcol" style="flex:0 0 auto; width: {{ fc.w }}; max-height:300px; overflow-y:auto; padding:0 9px; border-left: {{ fc.bl }};">
+                        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:2px 6px 7px; border-bottom:1px solid #eceae2; margin-bottom:5px;">
+                          <span style="font:600 8.5px/1 ui-monospace,Menlo,monospace; letter-spacing:0.1em; color:#a7a59b;">{{ fc.label }}</span>
+                          <sc-if value="{{ fc.hasSel }}" hint-placeholder-val="{{ false }}"><span onClick="{{ fc.onClear }}" style="cursor:pointer; font:500 8.5px/1 ui-monospace,Menlo,monospace; color:#2b5cd9;" style-hover="text-decoration:underline;">clear</span></sc-if>
+                        </div>
+                        <sc-for list="{{ fc.items }}" as="o" hint-placeholder-count="1">
+                          <div onClick="{{ o.onClick }}" title="click: ✓ only these → ✕ hide → off" style="display:flex; align-items:center; gap:8px; padding:5px 7px; margin:1px 0; border-radius:5px; cursor:pointer; font: {{ o.weight }} 11px/1.3 ui-monospace,Menlo,monospace; color: {{ o.color }}; background: {{ o.bg }};" style-hover="background:#f1efe7;"><span style="font-size:10px; color: {{ o.boxColor }};">{{ o.box }}</span><span style="text-decoration: {{ o.deco }};">{{ o.label }}</span></div>
+                        </sc-for>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </th>
               <th style="text-align:left; padding:9px 12px; font:600 10px/1 ui-monospace,Menlo,monospace; letter-spacing:0.06em; color:#76746b; white-space:nowrap; user-select:none; width:104px; position:relative;">
                 <span style="display:inline-flex; align-items:center; gap:6px;">
                   <span onClick="{{ sortSourceCol }}" style="cursor:pointer;" style-hover="color:#2b5cd9;">SOURCE <span style="color:#2b5cd9;">{{ arrowSource }}</span></span>
@@ -815,7 +855,7 @@
       </table>
       </sc-if>
       <sc-if value="{{ exploreClipped }}" hint-placeholder-val="{{ false }}"><div style="padding:12px 0; text-align:center; font:500 10.5px/1.5 ui-monospace,Menlo,monospace; color:#a7a59b;">{{ exploreClipped }}</div></sc-if>
-      <sc-if value="{{ exploreEmpty }}" hint-placeholder-val="{{ false }}"><div style="padding:40px 0; text-align:center; font:500 12px/1.5 ui-monospace,Menlo,monospace; color:#a7a59b;">No events match “{{ searchVal }}”.</div></sc-if>
+      <sc-if value="{{ exploreEmpty }}" hint-placeholder-val="{{ false }}"><div style="padding:100px 0 40px; text-align:center; font:500 12px/1.5 ui-monospace,Menlo,monospace; color:#a7a59b;">{{ exploreEmptyMsg }}</div></sc-if>
     </div>
     </sc-if>
 
@@ -1760,7 +1800,7 @@ class Component extends DCLogic {
     digestModalOpen:false, spotifyStatus:null, spotifyName:'',
     calModalOpen:false, calSource:'picks', calStatus:'', calCfg:null,
     openFilter:null, exFrom:'', exTo:'',
-    exFilters:{ cat:[], xcat:[], genre:[], xgenre:[], vibe:[], xvibe:[], setting:[], xsetting:[], hood:[], xhood:[], region:[], xregion:[], source:[], xsource:[] },
+    exFilters:{ cat:[], xcat:[], genre:[], xgenre:[], vibe:[], xvibe:[], setting:[], xsetting:[], hood:[], xhood:[], region:[], xregion:[], source:[], xsource:[], mine:[], xmine:[] },
     guideOpen:false, guideTab:'how', welcomeOpen:false, welcomeStep:0, nudgeOpen:false, nudgeMore:false, digestMenuOpen:false, digestEmailOpen:false, digestPast:null, digestEmail:'', spotifyModalOpen:false,
     priceLive:null, priceLiveFor:null, priceLiveStatus:null };
 
@@ -2927,6 +2967,7 @@ class Component extends DCLogic {
       try { localStorage.setItem('la-profile', JSON.stringify(prof)); } catch (e) {}
       this.setState({ profile:prof, loggedIn:true, settingsOpen:false });
       this.setReactions({});   // chips/less are per-person — server stars for this profile ride the feed
+      this.exClearAxis('mine');   // the stars filter is about whoever was signed in
       this.setSeen({});        // "Saw this" is per-person too — a fresh profile starts unhidden
       this.BACKEND_TOKEN = this.readConn(prof).token || '';   // connection is per-profile
       this.setState({ backendStatus:null, backendVer:null, chatFiltered:null, chatFilterLabel:'' }, () => { if (this.BACKEND_URL) this.pingBackend(); });
@@ -2936,7 +2977,7 @@ class Component extends DCLogic {
       this.showToast('Signed in — taste profile + ranking loaded', null);
     } catch (e) { this.showToast('Could not load that profile', null); }
   };
-  doLogout = () => { try { localStorage.removeItem('la-profile'); } catch (e) {} this.setReactions({}); this.setSeen({}); this.BACKEND_TOKEN = this.readConn(null).token || ''; this.setState({ profile:null, loggedIn:false, settingsOpen:false, username:'', spotifyStatus:null, spotifyName:'', backendStatus:null, backendVer:null, chatFiltered:null, chatFilterLabel:'' }, () => { if (this.BACKEND_URL) this.pingBackend(); }); this.loadFeedFor(null); this.loadDigest(); this.syncStars(); this.showToast('Signed out — back to the house feed', null); };
+  doLogout = () => { try { localStorage.removeItem('la-profile'); } catch (e) {} this.setReactions({}); this.setSeen({}); this.exClearAxis('mine'); this.BACKEND_TOKEN = this.readConn(null).token || ''; this.setState({ profile:null, loggedIn:false, settingsOpen:false, username:'', spotifyStatus:null, spotifyName:'', backendStatus:null, backendVer:null, chatFiltered:null, chatFilterLabel:'' }, () => { if (this.BACKEND_URL) this.pingBackend(); }); this.loadFeedFor(null); this.loadDigest(); this.syncStars(); this.showToast('Signed out — back to the house feed', null); };
   // ---------- pipeline jobs: per-profile Update + owner Refresh, persisted across reloads ----------
   workerUrl(path) { try { return new URL(path, this.BACKEND_URL).href; } catch (e) { return ''; } }
   checkCatalogFreshness() { return this.loadMeta(); }
@@ -3471,10 +3512,10 @@ class Component extends DCLogic {
 
   // ---------- Explore faceted filters ----------
   // The filters live IN the columns (the original explore design) — a funnel per header opens
-  // an anchored menu of that column's values (hood+region; cat+genre+vibe+setting; source;
-  // dates). Desktop anchors them to the table headers; mobile mirrors the same headers as a
-  // sticky strip over the card list, with full-width dropdowns. One state, two anchorings.
-  EX_AXES = ['cat','genre','vibe','setting','hood','region','source'];
+  // an anchored menu of that column's values (hood+region; cat+genre+vibe+setting; my stars
+  // under rank/match; source; dates). Desktop anchors them to the table headers; mobile mirrors the same
+  // headers as a sticky strip over the card list, with full-width dropdowns. One state, two anchorings.
+  EX_AXES = ['cat','genre','vibe','setting','hood','region','source','mine'];
   openFilterMenu = (col) => this.setState(s => ({ openFilter: s.openFilter === col ? null : col }));
   closeFilterMenu = () => this.setState({ openFilter:null });
   exClearAxis = (ax) => this.setState(s => { const nf = { ...s.exFilters }; nf[ax] = []; nf['x'+ax] = []; return { exFilters:nf }; });
@@ -3488,7 +3529,7 @@ class Component extends DCLogic {
     const nf = { ...f }; nf[axis] = inc; nf['x'+axis] = exc;
     this.setState({ exFilters: nf });
   }
-  exReset = () => this.setState({ exFilters:{ cat:[], xcat:[], genre:[], xgenre:[], vibe:[], xvibe:[], setting:[], xsetting:[], hood:[], xhood:[], region:[], xregion:[], source:[], xsource:[] }, exFrom:'', exTo:'', exploreSearch:'', chatFiltered:null, chatFilterLabel:'' });
+  exReset = () => this.setState({ exFilters:{ cat:[], xcat:[], genre:[], xgenre:[], vibe:[], xvibe:[], setting:[], xsetting:[], hood:[], xhood:[], region:[], xregion:[], source:[], xsource:[], mine:[], xmine:[] }, exFrom:'', exTo:'', exploreSearch:'', chatFiltered:null, chatFilterLabel:'' });
   exActiveCount() {
     const f = this.state.exFilters;
     let n = this.EX_AXES.reduce((a, ax) => a + f[ax].length + f['x'+ax].length, 0);
@@ -3513,6 +3554,7 @@ class Component extends DCLogic {
     if (axis === 'setting') return e.settings;
     if (axis === 'hood') return [e.hood];
     if (axis === 'region') return e.regions;
+    if (axis === 'mine') return this.myStar(e) ? ['starred'] : [];   // the effective star — live taps + server
     return [e.source];
   }
   exPass(e) {
@@ -3554,7 +3596,7 @@ class Component extends DCLogic {
     "",
     "- The **front page** opens on your window — *tonight · this weekend · next 3 weeks · plan ahead* — with the lead pick, a shortlist beside it, and the marquees split into that window's days, weeks, or months. Tap any card for details + tickets.",
     "- **Explore** (top right) is the full table. **Sort** by tapping the `DATE`, `EVENT`, `NEIGHBORHOOD`, `CATEGORY`, `RANK`, `MATCH` or `SOURCE` headers.",
-    "- **Filter from the columns**: the little funnel in a header opens that column's menu — `DATE` holds the presets + a custom range, `NEIGHBORHOOD` also carries region, `CATEGORY / VIBE` carries category, genre, vibe and setting side by side, `SOURCE` stands alone. Click a value once to **✓ keep** only matches, again to **✕ hide** it, once more to clear; a blue funnel means that column is filtering. On a phone the same headers ride a strip pinned above the list — tap a label to sort, tap its funnel for the menu.",
+    "- **Filter from the columns**: the little funnel in a header opens that column's menu — `DATE` holds the presets + a custom range, `NEIGHBORHOOD` also carries region, `CATEGORY / VIBE` carries category, genre, vibe and setting side by side, `RANK · MATCH` carries **★ Starred** (the events you've starred), `SOURCE` stands alone. Click a value once to **✓ keep** only matches, again to **✕ hide** it, once more to clear; a blue funnel means that column is filtering. On a phone the same headers ride a strip pinned above the list — tap a label to sort, tap its funnel for the menu.",
     "- **Tap any tag** on a card (like *techno* or *warehouse*) to jump into Explore filtered to exactly that tag.",
     "- **Search** everything from the box in the header.",
     "",
@@ -3605,6 +3647,10 @@ class Component extends DCLogic {
     "# What's new",
     "",
     "Recent upgrades to the site. See **how it works** (Settings → About) any time for the full tour.",
+    "",
+    "## December 2026",
+    "",
+    "- **Filter Explore by your stars.** The `RANK · MATCH` header has its own funnel now: click **★ Starred** once to **✓ keep** only events you've starred, again to **✕ hide** them, once more to clear. It stacks with every other filter, and it's on the phone strip too.",
     "",
     "## September 2026",
     "",
@@ -4181,10 +4227,17 @@ class Component extends DCLogic {
         : sk==='source' ? strSort(e => e.source)
         : sk==='match' ? ((x,y) => y.score-x.score || (x.iso<y.iso?-1:x.iso>y.iso?1:0) || x.title.localeCompare(y.title))
         : ((x,y) => lessE(x)-lessE(y) || this.rankCmp(x,y));   // rank — the editor's final running order
-      if (sk === 'rank') rows = this.collapseSeries(rows);   // a ranking shows each program once
+      // a ranking shows each program once — except when listing my stars, where every starred night counts
+      const onlyMine = this.state.exFilters.mine.length > 0;
+      if (sk === 'rank' && !onlyMine) {
+        // one ranked row stands for the whole program, so hiding my stars hides programs I've starred any night of
+        if (this.state.exFilters.xmine.length) { const starred = new Set(upcoming.filter(e => e.seriesKey && this.myStar(e)).map(e => e.seriesKey)); rows = rows.filter(e => !starred.has(e.seriesKey)); }
+        rows = this.collapseSeries(rows);
+      }
       rows.sort(dir === 1 ? base : (x,y) => -base(x,y));
       const EX_CAP = 1200;
-      out.exploreRows = rows.slice(0, EX_CAP).map((e) => ({ ...this.cardFor(e),
+      const ownDate = (e) => { const d = this.fmt(e.iso, e.time); return { dateShort:d.wd+' '+d.md, t:d.t }; };   // the starred night, not the run's span
+      out.exploreRows = rows.slice(0, EX_CAP).map((e) => ({ ...this.cardFor(e), ...(onlyMine ? ownDate(e) : {}),
         hasRank: e.rank != null, rankNum: (e.rank != null ? String(e.rank) : '—'),
         rankColor: (e.rank != null ? '#161512' : '#cfcdc4'),
         rankTitle: (e.verdict ? (String(e.verdict.tier || '').toUpperCase() + (e.verdict.why ? ' — ' + e.verdict.why : '')) : (e.rank != null ? "the editor's final running order" : 'not ranked by the editor — falls back to score')) }));
@@ -4204,6 +4257,9 @@ class Component extends DCLogic {
       out.exHasActive = nAct > 0 || !!q || !!this.state.chatFiltered;
       out.hasChatFilter = !!this.state.chatFiltered; out.chatFilterLabel = this.state.chatFilterLabel; out.clearChatFilter = this.clearChatFilter;
       out.exResetFn = this.exReset;
+      out.exploreEmptyMsg = q ? 'No events match “' + this.state.exploreSearch.trim() + '”' + (nAct ? ' with these filters.' : '.')
+        : (onlyMine && nAct === 1 && !this.state.chatFiltered) ? 'No starred events to show — open any event and tap + to star it.'
+        : 'No events match these filters.';
 
       // ---- column-header filter menus (the original explore design) ----
       // One set of menus, two anchorings: the desktop table headers and the mobile strip.
@@ -4247,16 +4303,19 @@ class Component extends DCLogic {
         fcol('SETTING', 'setting', tagAxis('setting', e => e.settings || []), pretty, '138px'),
       ];
       out.sourceFCols = [fcol('SOURCE', 'source', uniqV(upcoming.map(e => e.source).filter(Boolean)).sort((a,b) => a.localeCompare(b)), null, '170px', true)];
+      out.mineFCols = [fcol('YOUR STARS', 'mine', ['starred'], () => '★ Starred', '150px', true)];
       const openF = this.state.openFilter;
-      out.dateOpen = openF==='date'; out.hoodOpen = openF==='hood'; out.catOpen = openF==='cat'; out.sourceOpen = openF==='source';
+      out.dateOpen = openF==='date'; out.hoodOpen = openF==='hood'; out.catOpen = openF==='cat'; out.sourceOpen = openF==='source'; out.mineOpen = openF==='mine';
       out.openDateF = () => this.openFilterMenu('date'); out.openHoodF = () => this.openFilterMenu('hood');
       out.openCatF = () => this.openFilterMenu('cat'); out.openSourceF = () => this.openFilterMenu('source');
+      out.openMineF = () => this.openFilterMenu('mine');
       out.closeFilterMenu = this.closeFilterMenu;
       const dateOn = !!(this.state.exFrom || this.state.exTo);
       out.dateIcon = dateOn ? '#2b5cd9' : '#bdbbb1';
       out.hoodIcon = (nsel('hood') + nsel('region')) ? '#2b5cd9' : '#bdbbb1';
       out.catIcon = (nsel('cat') + nsel('genre') + nsel('vibe') + nsel('setting')) ? '#2b5cd9' : '#bdbbb1';
       out.sourceIcon = nsel('source') ? '#2b5cd9' : '#bdbbb1';
+      out.mineIcon = nsel('mine') ? '#2b5cd9' : '#bdbbb1';
       out.dateHasSel = dateOn; out.clearDates = () => this.setState({ exFrom:'', exTo:'' });
       out.dateMenu = [
         ['All dates', 'all', rng('','')],
