@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/30/2026 deterministically (no API). 189 candidates. Signals: big-venue 153, festival 32, tracked 5._
+_Generated 12/31/2026 deterministically (no API). 191 candidates. Signals: big-venue 154, festival 33, tracked 5, editorial 1._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -9,6 +9,7 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
+| Fri 2/26 | 4 | 58th California International Antiquarian Book Fair | Downtown Los Angeles (venue per li | editorial, festival | [link](https://laist.com/events/58th-california-international-antiquarian-book-fair) |
 | Sat 2/27 | 8 | Skyline Festival 2027 | Ace * Mission Studios | festival, tracked:Chris Lorenzo,DJ Minx | [link](https://on.fgtix.com/trk/nlBW) |
 | Sat 2/27 | 9 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
 | Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
@@ -56,7 +57,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 5/8 | 2 | Kristin Key: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/kristin-key-curveball-comedy-festival-palm-springs-california-05-08-2027/event/0A00656D9C228E82) |
 | Fri 5/14 | 2 | Tig Notaro: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/tig-notaro-curveball-comedy-festival-palm-springs-california-05-14-2027/event/0A00656BF723526D) |
 | Sat 5/15 | 2 | Joel Kim Booster: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/joel-kim-booster-curveball-comedy-festival-palm-springs-california-05-15-2027/event/0A00656BF14347F6) |
-| Sat 5/15 | 2 | Bob The Drag Queen: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/bob-the-drag-queen-curveball-comedy-palm-springs-california-05-15-2027/event/0A00656BD28E0EC3) |
 | Sat 5/22 | 2 | Pacific Festival Ballet presents The Secret Garden | Fred Kavli Theatre- B of A Perform | festival | [link](https://www.ticketmaster.com/pacific-festival-ballet-presents-the-secret-thousand-oaks-california-05-22-2027/event/0B00651CE97684EB) |
 
 ## February 2027
@@ -85,6 +85,12 @@ _Review → fold keepers into `festivals.yaml`._
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
 | Sun 3/7 | 0 | Happy Daps Fest - 2 Day Pass | The Observatory | festival | [link](https://www.ticketmaster.com/happy-daps-fest-day-2-santa-ana-california-03-07-2027/event/09006564DFBF10C7) |
+
+## May 2027
+
+| Date | Sc | Event | Venue | Why | Link |
+|---|---|---|---|---|---|
+| Sat 5/15 | 0 | Bob The Drag Queen: Curveball Comedy Festival | Plaza Theatre | festival | [link](https://www.ticketmaster.com/bob-the-drag-queen-curveball-comedy-palm-springs-california-05-15-2027/event/0A00656BD28E0EC3) |
 
 ## June 2027
 
@@ -167,6 +173,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 3/6 | 3 | Babyface - Ages 21+ | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAkAZ-) |
 | Sat 3/13 | 3 | Bigbang 2027 World Tour | SoFi Stadium | big-venue | [link](https://www.ticketmaster.com/bigbang-inglewood-california-03-13-2027/event/0A00655ED2B19A8C) |
 | Sat 3/20 | 3 | Grupo Cañaveral & Los Hermanos Flores | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/grupo-canaveral-los-hermanos-flores-inglewood-california-03-20-2027/event/0A006532A1D27C43) |
+| Sat 3/20 | 3 | Kem - Ages 21+ | Yaamava Resort & Casino at San Man | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 3/26 | 3 | Keith Sweat (21 and Over) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Fri 3/26 | 3 | Ramon Ayala " Historia De Un Final" | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/ramon-ayala-historia-de-un-final-ontario-california-03-26-2027/event/0900647FAF9A9CF5) |
 | Fri 3/26 | 3 | Ella Langley - The Dandelion Tour | Kia Forum | big-venue | [link](https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41) |

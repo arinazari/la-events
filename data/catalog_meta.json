@@ -1,25 +1,43 @@
 {
-  "version": "26b601fc58c5",
-  "content_version": "428feee7338b",
-  "count": 3344,
-  "fetched_at": "2026-12-31T06:13:57+00:00",
-  "added": 82,
-  "updated": 73,
+  "version": "f672a118d350",
+  "content_version": "3c78b465fc17",
+  "count": 3335,
+  "fetched_at": "2026-12-31T13:15:59+00:00",
+  "added": 52,
+  "updated": 92,
   "changes": [
     {
-      "title": "THINK:X Performing Another Brick In The Stairway - A Pink Floyd/ Led Zeppelin Experience",
-      "date": "2026-12-30",
-      "venue": "The Mint",
+      "title": "Slow Coast",
+      "date": "2027-01-30",
+      "venue": "Permanent Records Roadhouse",
       "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Astral Break (ft HEAVEN'S GATE)",
+      "date": "2027-01-30",
+      "venue": "TBA",
+      "fields": [
+        "price",
         "start"
       ]
     },
     {
-      "title": "If You Know You Know: New Year Countdown To 2027 - Alex Pastor, Annika Wolfe B2B Alkmst, Clarissa Jacks, Miria, & Connor Mikami",
-      "date": "2026-12-31",
-      "venue": "TBA - IYKYK ",
+      "title": "CSW - Patrick Holland and Vlada All Night",
+      "date": "2027-01-30",
+      "venue": "TBA - Downtown",
       "fields": [
-        "lineup"
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Pink Fuzz",
+      "date": "2027-01-29",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "status"
       ]
     },
     {
@@ -38,6 +56,14 @@
       "fields": [
         "price",
         "start"
+      ]
+    },
+    {
+      "title": "WHITE PARTY Tulum 2027 \u00b7 Bora Uzer \u00b7 NYE at Ahau by SET & David Graziano",
+      "date": "2026-12-31",
+      "venue": "Ahau Tulum",
+      "fields": [
+        "status"
       ]
     },
     {
@@ -77,20 +103,19 @@
       ]
     },
     {
-      "title": "Townhouse Presents A New Year's Eve Special",
+      "title": "Detour LA NYE 27",
       "date": "2026-12-31",
-      "venue": "Del Monte Speakeasy",
+      "venue": "Detour Los Angeles",
       "fields": [
-        "price"
+        "status"
       ]
     },
     {
-      "title": "Shaded, Cowboy Mushy, Streapy",
+      "title": "Adults Only NYE 27",
       "date": "2026-12-31",
-      "venue": "Mar Vista (Los Angeles)",
+      "venue": "Detour Los Angeles",
       "fields": [
-        "price",
-        "start"
+        "status"
       ]
     },
     {
@@ -100,6 +125,14 @@
       "fields": [
         "price",
         "start"
+      ]
+    },
+    {
+      "title": "NYE Karaoke Night",
+      "date": "2026-12-31",
+      "venue": "Permanent Records Roadhouse",
+      "fields": [
+        "status"
       ]
     },
     {
@@ -121,6 +154,14 @@
       ]
     },
     {
+      "title": "The Great Gatsby Party: NEW YEARS EVE 2027 @ Hotel Ziggy",
+      "date": "2026-12-31",
+      "venue": "Hotel Ziggy",
+      "fields": [
+        "price"
+      ]
+    },
+    {
       "title": "Massive NYE 2027: Butch, Krazie-K, Plavka, Mark Lewis, Danny B, J. Sin, Pip Malone, Durty Sanch, Jako",
       "date": "2026-12-31",
       "venue": "1640 N Cahuenga Blvd",
@@ -129,19 +170,12 @@
       ]
     },
     {
-      "title": "Meet Me at Midnight",
+      "title": "Daft Disko: NEW YEARS EVE [Vancouver] - LIM TIX STILL AVAIL. LINK IN COPY!",
       "date": "2026-12-31",
-      "venue": "The Auld Fella - Wilshire",
+      "venue": "Hollywood Theatre",
       "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "9PM SHARP \u2022 The R&B New Years Eve Celebration",
-      "date": "2026-12-31",
-      "venue": "2338 E 8th St",
-      "fields": [
-        "price"
+        "price",
+        "status"
       ]
     },
     {
@@ -150,47 +184,6 @@
       "venue": "Club Lagos",
       "fields": [
         "price"
-      ]
-    },
-    {
-      "title": "NYE 2027 Underground Block Party At Dirty Laundry And Madame Siam",
-      "date": "2026-12-31",
-      "venue": "Dirty laundry",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "The Freddie Gibbs New Years Special!",
-      "date": "2026-12-31",
-      "venue": "Kung Fu Kitty",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "All White New Years Eve Mansion Party",
-      "date": "2026-12-31",
-      "venue": "454 S Holt Ave",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "The Last Rodeo - NYE 2027",
-      "date": "2026-12-31",
-      "venue": "Eastwood",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "New Year\u2019s Eve Fest",
-      "date": "2026-12-31",
-      "venue": "Downtown Los Angeles",
-      "fields": [
-        "price",
-        "start"
       ]
     },
     {
@@ -210,11 +203,20 @@
       ]
     },
     {
-      "title": "WETHEDREAMENT PRESENTS: NYE 2000\u2019S PARTY",
+      "title": "TeckMEout NYE Afterhours!",
       "date": "2026-12-31",
-      "venue": "5921 S Main St",
+      "venue": "TBA",
       "fields": [
         "price"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Breakbot & Irfane",
+      "date": "2027-01-01",
+      "venue": "ORIGIN",
+      "fields": [
+        "price",
+        "start"
       ]
     }
   ]
