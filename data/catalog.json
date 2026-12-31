@@ -384,7 +384,7 @@
   {
     "title": "THINK:X Performing Another Brick In The Stairway - A Pink Floyd/ Led Zeppelin Experience",
     "date": "2026-12-30",
-    "start": "19:00",
+    "start": "19:30",
     "venue": "The Mint",
     "neighborhood": "Mid-City",
     "category": "music",
@@ -423,7 +423,7 @@
     },
     "updated_at": "2026-12-30",
     "changed_fields": [
-      "price"
+      "start"
     ]
   },
   {
@@ -1943,6 +1943,170 @@
       ],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "title": "DOUBLE DOWN WEDNESDAYS: Tzunami Pari x Dames N Games",
+    "date": "2026-12-30",
+    "start": "20:00",
+    "venue": "Dames & Games",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/rooftop-reggaeton-wednesdays-2026-12-31-20-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "First Class Society LA",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b1986378ef9b8d0a72d0a70",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Kota’s Birthday",
+    "date": "2026-12-30",
+    "start": "21:30",
+    "venue": "TBA (drops after RSVP/approval)",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/kotas-birthday"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "TTFU",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b0fbc41bdaf4d1701822670",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tba-location",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Hollywood Wild N Out Wednesdays",
+    "date": "2026-12-30",
+    "start": "22:00",
+    "venue": "The Sunset Rooftop",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/handburner-wild-n-out-wednesdays-2026-12-31-12-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "First Class Society LA",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6ad7fbcd280ceebeff7dbad4",
+    "price": "$8.19",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "rooftop"
+      ],
+      "scale": null,
+      "vibe": [
+        "sunset"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "AFM WEDNESDAY",
+    "date": "2026-12-30",
+    "start": "23:45",
+    "venue": "tba",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/after-midnight-face2face"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Ledisko Nights",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b35891f18e0c968f99613f4",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tba-location",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -8880,9 +9044,9 @@
     "genre": "techno, house",
     "lineup": [
       "Alex Pastor",
-      "Annika Wolfe",
-      "ALKMST",
       "Clarissa Jacks",
+      "Mikeb",
+      "Chemtrail Johnny",
       "Connor Mikami"
     ],
     "links": [
@@ -8922,7 +9086,7 @@
       "region": null,
       "near_home": false
     },
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-30",
     "changed_fields": [
       "lineup"
     ]
@@ -9221,7 +9385,7 @@
   {
     "title": "SETxSafra New Years Open 2 Close: Ali Farahani b2b Shan Nash, Goldcap +B3B",
     "date": "2026-12-31",
-    "start": "22:00",
+    "start": "10pm-6am",
     "venue": "Secret Location LA",
     "neighborhood": "Los Angeles",
     "category": "general",
@@ -9249,7 +9413,7 @@
     "organizers": null,
     "detail": "Eight hours in a Los Angeles warehouse. Three artists, their own sets, then all three back 3 back into 2027.",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195317959%2F423411194433%2F1%2Foriginal.20261007-210855?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=41dbce75a52940709ec81cbcf3965a59",
-    "price": "$33.59",
+    "price": "$34.50-91.95",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-10-08",
@@ -9265,6 +9429,7 @@
       ],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b"
       ],
       "region": null,
@@ -9547,7 +9712,7 @@
   {
     "title": "Daft Disko New Year's Eve: A French Touch & Disco House Party",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "9pm-12am",
     "venue": "Moroccan Lounge (Los Angeles)",
     "neighborhood": "Arts District",
     "category": "electronic",
@@ -9577,7 +9742,7 @@
     ],
     "organizers": "Orlove",
     "detail": "Orlove by Night Presents: Daft Disko: New Year's Eve A French Touch & Disco House Party A New Years Eve party inspired by the music of: Daft Punk? Stardust? Breakbot? Justice? Cassius? Uffie? Giorgio Moroder? Chic? Yuksek? Modjo? Phoenix? Mr. Oizo? Modjo? Purple Disco Machine? Soulwax? Etienne De Crecy? Kavinsky? Fred Falke? Boston Bun? Le Knight Club? Armand Van Helden? DJ Falcon? Vitalic? Alex…",
-    "price": "$19.25",
+    "price": "$19.25-25.67",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-10-25",
@@ -10328,7 +10493,7 @@
   {
     "title": "ABSTRACT NYE: LOS ANGELES. ft. KOZLOV + EVISSIMAX [L.A. DEBUT]",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "9pm-4am",
     "venue": "1720",
     "neighborhood": "Arts District",
     "category": "electronic",
@@ -10364,7 +10529,7 @@
     ],
     "organizers": "Orlove",
     "detail": "The biggest hard techno lineup in Los Angeles this New Year's Eve!",
-    "price": "$25.67",
+    "price": "$23 pre",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-11-17",
@@ -10378,7 +10543,9 @@
         "warehouse"
       ],
       "scale": "room",
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -10440,7 +10607,7 @@
   {
     "title": "Fully Tented-NYE- Nandu B2B Nico Morano, Sama, Eli Nissan @ Cielo du Sol",
     "date": "2026-12-31",
-    "start": "18:00",
+    "start": "6pm-2am",
     "venue": "Cielo Farms (Malibu)",
     "neighborhood": "Malibu",
     "category": "electronic",
@@ -10470,7 +10637,7 @@
     ],
     "organizers": null,
     "detail": "CIELO DU SOL – NEW YEAR’S EVE 2027\n\nCelebrate the arrival of 2027 at Cielo Du Sol, set in the beautiful Malibu vineyards at Cielo Farms.",
-    "price": "$89",
+    "price": "$113.30+",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-11-18",
@@ -10879,7 +11046,7 @@
     "id": "https://www.eventbrite.com/e/los-angeles-new-years-eve-w-geo-globe-theatre-18-tickets-2005077959151",
     "title": "Los Angeles: NEW YEARS EVE w/ GEO @ Globe Theatre [18+]",
     "date": "2026-12-31",
-    "start": "20:00",
+    "start": "8pm-10pm",
     "end": "2026-12-31T22:00:00-08:00",
     "venue": "Globe Theatre Los Angeles",
     "neighborhood": "Los Angeles",
@@ -10922,7 +11089,7 @@
     "genre": "hardstyle, hard dance",
     "ra_pick": false,
     "afterhours": false,
-    "price": "free",
+    "price": "free b4 9:30pm / $10-36",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -11026,7 +11193,7 @@
   {
     "title": "The Final Illusion Night Of 2026: Ca$a Dola, Ghost87, Bandabear, Tgummy, Millusion",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "9pm-1am",
     "venue": "Banana Bay Restaurant",
     "neighborhood": "Rowland Heights",
     "category": "general",
@@ -11045,7 +11212,7 @@
     "organizers": "The Illusion Night",
     "detail": "THE FINAL ILLUSION NIGHT OF 2026 We’ve spent our Thursdays together at Banana Bay, and the last one lands on New Year’s Eve. If you’",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198758221%2F624665813843%2F1%2Foriginal.20261126-205136?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.2&s=5c3a905246ad25925b006ef816f6e40d",
-    "price": "free",
+    "price": "free w/rsvp / free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-27",
@@ -11058,7 +11225,8 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "far",
       "near_home": false
@@ -11183,7 +11351,7 @@
     "organizers": null,
     "detail": null,
     "image": "https://dice-media.imgix.net/attachments/2026-11-30/1e484f58-eeb0-4749-a3df-f275ab364d33.jpg?rect=0%2C0%2C2000%2C2000",
-    "price": "$29.36",
+    "price": "$35.02",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-01",
@@ -11200,7 +11368,11 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Hood Rave: DJ Chad, Spinorita, Bae Bae, DJ Kita, Bloodhound, Sonic Warfare, Messtizo, Weepingwillowtree X Webmistress",
@@ -11519,7 +11691,7 @@
   {
     "title": "Shaded, Cowboy Mushy, Streapy",
     "date": "2026-12-31",
-    "start": "8pm-2:30am",
+    "start": "20:00",
     "venue": "Mar Vista (Los Angeles)",
     "neighborhood": "Los Feliz",
     "category": "electronic",
@@ -11532,11 +11704,12 @@
       }
     ],
     "sources": [
-      "19hz"
+      "19hz",
+      "posh"
     ],
     "organizers": "Third Eye Lover",
     "detail": null,
-    "price": "$33+",
+    "price": "$34.55",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-06",
@@ -11552,7 +11725,13 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
-    }
+    },
+    "image": "https://images.posh.vip/originals/6b31d76a26a129d41ba4eff4",
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "Firme",
@@ -12125,7 +12304,7 @@
     ]
   },
   {
-    "title": "No Tomorrow",
+    "title": "NO TOMORROW : NEW YEARS EVE UNDERGROUND RAVE",
     "date": "2026-12-31",
     "start": "21:00",
     "venue": "District 7",
@@ -12142,14 +12321,19 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2605755"
+      },
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/no-tomorrow-new-years-eve-underground-rave"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "posh"
     ],
-    "organizers": null,
+    "organizers": "We Love Kandy",
     "detail": null,
-    "price": null,
+    "price": "$10",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-10",
@@ -12168,7 +12352,8 @@
     "updated_at": "2026-12-22",
     "changed_fields": [
       "lineup"
-    ]
+    ],
+    "image": "https://images.posh.vip/originals/6b06513d9d0e8edb3d1a89b2"
   },
   {
     "title": "Disco Decadance: Lobita, Moniquea, Reg Xelle, Dirtie Blonde",
@@ -12336,7 +12521,7 @@
   {
     "title": "Casa de Onda New Year's Eve Party, Costa Mesa",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "9pm",
     "venue": "1870 Harbor Blvd (Costa Mesa)",
     "neighborhood": "Costa Mesa",
     "category": "electronic",
@@ -12354,7 +12539,7 @@
     ],
     "organizers": null,
     "detail": "Inside at Casa de Onda. Open bar, $20 cover online. Two bottles included with every dance floor and VIP booth. Free RSVPs are sold out. 21+.",
-    "price": "free",
+    "price": "free b4 9:30pm / $10 pre / $30+",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-12",
@@ -13042,7 +13227,7 @@
   {
     "title": "Moet & Chandon's Baccarat: A New Year's Eve Soiree - Mariane Welter, L3XI, Christy Lawrence",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "9pm-2am",
     "venue": "Say Yes",
     "neighborhood": "Los Angeles",
     "category": "electronic",
@@ -13069,7 +13254,7 @@
     ],
     "organizers": "Affinity_Nightlife",
     "detail": "Ring in 2027 with Wonderland Magazine & Moët at Baccarat, a glamorous Hollywood New Year's Eve soiree featuring music, fashion & champagne.",
-    "price": "$37.5",
+    "price": "$29+",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-17",
@@ -13704,7 +13889,7 @@
     "id": "https://www.eventbrite.com/e/com-truise-at-the-hollywood-roosevelt-nye-tickets-2007320163645",
     "title": "COM TRUISE at The Hollywood Roosevelt NYE",
     "date": "2026-12-31",
-    "start": "22:00",
+    "start": "10pm-2am",
     "end": "2027-01-01T02:00:00-08:00",
     "venue": "The Hollywood Roosevelt hotel",
     "neighborhood": "Hollywood",
@@ -13745,7 +13930,7 @@
     "genre": "synthpop, downtempo, electro, IDM",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$59.02",
+    "price": "$59.02-69.57",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -14173,7 +14358,7 @@
   {
     "title": "Massive NYE 2027: Butch, Krazie-K, Plavka, Mark Lewis, Danny B, J. Sin, Pip Malone, Durty Sanch, Jako",
     "date": "2026-12-31",
-    "start": "2026-12-31",
+    "start": "20:00",
     "venue": "1640 N Cahuenga Blvd",
     "neighborhood": "Los Angeles",
     "category": "general",
@@ -14234,18 +14419,17 @@
     },
     "updated_at": "2026-12-30",
     "changed_fields": [
-      "price",
       "start"
     ]
   },
   {
-    "title": "2027 NYE RAVE - FREE PARTY - SPOON PRESENTS x 亞洲聯合INVITES",
+    "title": "Banyi (live), Baja Alex (live), Ceshi, Chen, Dragon Wu (live), mabaton, MOODSWING, PVTY KERRY, Sol",
     "date": "2026-12-31",
-    "start": "20:00",
+    "start": "8pm-3am",
     "venue": "TBA - See Our Instagram Post",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "dub, techno",
     "lineup": [
       "mabaton",
       "MOODSWING"
@@ -14257,24 +14441,27 @@
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Spoon",
     "detail": null,
-    "price": null,
+    "price": "free",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "techno",
+        "dub"
       ],
       "setting": [],
       "scale": null,
       "vibe": [
-        "tba-location"
+        "tba-location",
+        "free"
       ],
       "region": null,
       "near_home": false
@@ -15188,38 +15375,44 @@
     }
   },
   {
-    "title": "ZERO:OUT NYE - A Mansion Experience",
+    "title": "Zero:Out Nye A Mansion Experience: Pedro aka Michelangelo, DJ Lexi",
     "date": "2026-12-31",
-    "start": "20:00",
+    "start": "8pm-4am",
     "venue": "TBA - Private Mansion, Woodland Hills",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, hip-hop",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2618297"
+      },
+      {
+        "source": "19hz",
+        "url": "https://www.eventbrite.com/e/2007795152349"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Kynne Group",
     "detail": null,
-    "price": null,
+    "price": "$100+",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-28",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house"
       ],
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": null,
@@ -15512,7 +15705,7 @@
     "organizers": "Oh Whims",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b207b3fff13d98c05566bef",
-    "price": "free",
+    "price": "$10.01",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -15524,12 +15717,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "PUBLIC West Hollywood New Year's Eve",
@@ -15788,7 +15983,7 @@
     "organizers": "Please & Thank You",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b205c7418791c1e1c018dc9",
-    "price": "free",
+    "price": "$35",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -15800,12 +15995,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "THE SMITHS’ NYE CELEBRATION",
@@ -15828,7 +16025,7 @@
     "organizers": "THE SMITHS'",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b185773910be2466fefea19",
-    "price": "free",
+    "price": "$12.74",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -15840,12 +16037,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "NYE 2027 Underground Block Party At Dirty Laundry And Madame Siam",
@@ -15868,7 +16067,7 @@
     "organizers": "Ledisko Nights",
     "detail": null,
     "image": "https://images.posh.vip/originals/6afb9bdb5a6e66f5a998c283",
-    "price": "free",
+    "price": "$17.28",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -15881,12 +16080,15 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "block-party",
-        "free"
+        "block-party"
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "AFTERS 12-31 ( THURSDAY )",
@@ -16030,7 +16232,7 @@
     "organizers": "Kung Fu Kitty",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b2c50195f01da570cfc5303",
-    "price": "$44.55",
+    "price": "$67.28",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -16045,7 +16247,11 @@
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Nye : Rooftop Party",
@@ -16111,7 +16317,7 @@
     "organizers": "Iamkingbell",
     "detail": null,
     "image": "https://images.posh.vip/originals/6afa78435c2bdd67da94db73",
-    "price": "$25",
+    "price": "$30",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -16126,10 +16332,14 @@
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
-    "title": "18+ NYE PARTY DTLA - 2 STAGES!",
+    "title": "18+ FREE NYE PARTY DTLA - 2 STAGES!",
     "date": "2026-12-31",
     "start": "21:00",
     "venue": "TBA (drops after RSVP/approval)",
@@ -16274,7 +16484,7 @@
     "organizers": "Spin Off",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b29e99aa9ba9e5e986fa3de",
-    "price": "$15",
+    "price": "$20",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -16289,7 +16499,11 @@
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Dear 2027 | New Year’s Eve Celebration",
@@ -16334,7 +16548,7 @@
   {
     "title": "New Year’s Eve Fest",
     "date": "2026-12-31",
-    "start": "21:00",
+    "start": "22:00",
     "venue": "Downtown Los Angeles",
     "neighborhood": "DTLA",
     "category": "party",
@@ -16344,6 +16558,10 @@
       {
         "source": "posh",
         "url": "https://posh.vip/e/new-years-eve-fest"
+      },
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/new-years-eve-58"
       }
     ],
     "sources": [
@@ -16352,9 +16570,9 @@
     "organizers": "BayToLa entertainment",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b32ea8b6c2effdafd780f01",
-    "price": "$10",
+    "price": "$17.28",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-30",
     "last_seen": "2026-12-30",
     "tags": {
@@ -16367,7 +16585,12 @@
       "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "a Frank Ocean New Year's eve in Los Angeles",
@@ -16594,7 +16817,7 @@
     "organizers": "Lab MxR",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b26e05c75c30da2d4a0e52b",
-    "price": "$19.1",
+    "price": "$32.74",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -16611,7 +16834,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "NYE2027 ( Los Angeles, California)",
@@ -16634,7 +16861,7 @@
     "organizers": "Events by secret society",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b2dce98ea23aa47b1fa01ba",
-    "price": "free",
+    "price": "$12.39",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -16646,12 +16873,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "NYE At The Velvet",
@@ -16714,7 +16943,7 @@
     "organizers": "WeTheDream Ent",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b2df275dfd4c32f11676f5d",
-    "price": "free",
+    "price": "$15",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -16726,12 +16955,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Nye at Sila warehouse",
@@ -16901,7 +17132,10 @@
       "region": "dtla",
       "near_home": true
     },
-    "status": "unlisted"
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "status"
+    ]
   },
   {
     "title": "New Year's Eve Midnight Kiss Singles Night - Ages 40-60 - Los Angeles, CA",
@@ -16948,7 +17182,10 @@
       "region": "dtla",
       "near_home": true
     },
-    "status": "unlisted"
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "status"
+    ]
   },
   {
     "title": "Galerie New Years Eve Party",
@@ -16971,7 +17208,7 @@
     "organizers": "Galerie",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b26f19543646b83e23cda18",
-    "price": "$67.28",
+    "price": "$100",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -16988,7 +17225,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "SXTCY presents New Year’s Eve ft. ANOLUXX",
@@ -16997,7 +17238,7 @@
     "venue": "Secret Location",
     "neighborhood": null,
     "category": "party",
-    "genre": null,
+    "genre": "big room hard techno",
     "lineup": [
       "ANOLUXX"
     ],
@@ -17008,12 +17249,13 @@
       }
     ],
     "sources": [
-      "posh"
+      "posh",
+      "19hz"
     ],
     "organizers": "SXTCY LA",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b32dd14b0602a8dd7e7a04d",
-    "price": "$15",
+    "price": "$20",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -17021,14 +17263,19 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "hard-techno",
+        "edm"
       ],
       "setting": [],
       "scale": null,
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "AMORE — End of Year Party | NYE 2027",
@@ -17116,7 +17363,7 @@
     "venue": "TBA",
     "neighborhood": null,
     "category": "party",
-    "genre": null,
+    "genre": "tech house, techno",
     "lineup": [],
     "links": [
       {
@@ -17125,7 +17372,8 @@
       }
     ],
     "sources": [
-      "posh"
+      "posh",
+      "19hz"
     ],
     "organizers": "TeckMeOut",
     "detail": null,
@@ -17138,7 +17386,8 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "techno"
       ],
       "setting": [],
       "scale": null,
@@ -17231,7 +17480,7 @@
   },
   {
     "title": "Teed (Totally Enormous Extinct Dinosaurs)",
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "start": "10pm-3am",
     "venue": "The Spotlight (Los Angeles)",
     "neighborhood": null,
@@ -17249,7 +17498,7 @@
     ],
     "organizers": null,
     "detail": null,
-    "price": "$74 (3-night weekend pass)",
+    "price": "$74",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-06",
@@ -17264,10 +17513,360 @@
       "vibe": [],
       "region": null,
       "near_home": false
-    },
-    "editorial_mentions": [
-      "Discover LA"
-    ]
+    }
+  },
+  {
+    "title": "Venetian Masquerade: Henry Pope, Patricio, Bl Suede, Barz, Mac Hil, Summer Almeida, Sequin Tiger, Le Fronk, Nick2Nite, Miko Mals",
+    "date": "2026-12-31",
+    "start": "8pm-3am",
+    "venue": "1285 Electric Ave Venice (Los Angeles)",
+    "neighborhood": "Venice",
+    "category": "electronic",
+    "genre": "trap, glitch-hop, house, disco, leftfield",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://luma.com/nye.masquerade"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "Genius Loci",
+    "detail": null,
+    "price": "$55+",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house",
+        "disco"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Enter The Golden Era",
+    "date": "2026-12-31",
+    "start": "9pm-2am",
+    "venue": "The Reserve 650 S Spring St (Los Angeles)",
+    "neighborhood": null,
+    "category": "electronic",
+    "genre": "hip-hop, reggaeton, R&B",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://thereservedtla.com/new-years-eve/the-golden-era?utm_source=listings&utm_medium=referral&utm_campaign=nye2026"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "EMC Group",
+    "detail": null,
+    "price": "$40-200",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Majick, Karlim, Rezly, Chinesealien, Thalestriss",
+    "date": "2026-12-31",
+    "start": "11:45pm-5am",
+    "venue": "TBA (DTLA/Los Angeles)",
+    "neighborhood": "DTLA",
+    "category": "electronic",
+    "genre": "hard techno, hard dance",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://posh.vip/e/new-years-eve-weekend-3-day-hard-techno-festival"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "Climax, RaveLA",
+    "detail": null,
+    "price": "$15-65",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "hard-techno",
+        "hard-dance"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "tba-location"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "NEW YEARS SOIRÉE",
+    "date": "2026-12-31",
+    "start": "19:00",
+    "venue": "TBA (drops after RSVP/approval)",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/new-years-soire"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "E’Layjiah’s Events",
+    "detail": null,
+    "image": "https://images.unsplash.com/photo-1763584926319-df13fed1238d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzODA5ODJ8MHwxfHNlYXJjaHwzfHxkaXNjb3xlbnwwfHx8fDE3OTg2MDM5MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tba-location",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Perreo de Gala in Long Beach",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "venue": "Pure Ultra Lounge",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/perreo-de-gala-in-long-beach"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "the 13th Company",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b33460a67e539d845e71e57",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "BETTER AT NIGHT: NYE 27",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "venue": "1606 W Sunset Blvd",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/better-at-night-nye-27"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Tacklebox Radio",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b331e215996ba0e9efdb0ca",
+    "price": "$23.65",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "sunset"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "THE COUNTDOWN NEW YEARS EVE 2027 w/ MIKE SHERM @ LIT LA NIGHTCLUB",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "venue": "LIT LA NIGHTCLUB",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/the-countdown-nye2027"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Supreme Hollywood Group",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b3386a49b61631bd133113a",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "NEW YEARS EVE: WRESTLING & TECHNO",
+    "date": "2026-12-31",
+    "start": "23:00",
+    "venue": "LOS ANGELES, CALIFORNIA",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/ratedr-wrestling-techno"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "HEAVEN OR VEGAS",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6af537e9f6f3511b6e6289ae",
+    "price": "$15",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "techno"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "NYE 2027 Bottle Service - 2000's World",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "venue": "Catch One",
+    "neighborhood": "Mid-City",
+    "category": "music",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "dice",
+        "url": "https://dice.fm/event/6b354e5a36c3300001247c6f"
+      }
+    ],
+    "sources": [
+      "dice"
+    ],
+    "organizers": null,
+    "detail": null,
+    "image": "https://dice-media.imgix.net/attachments/2026-12-30/2acaeceb-29da-4f22-ad22-7dd3288b6515.jpg?rect=0%2C0%2C1080%2C1080",
+    "price": "$40.00",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "club"
+      ],
+      "scale": "room",
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
   },
   {
     "title": "The Book of Mormon (Touring)",
@@ -17880,7 +18479,7 @@
   {
     "title": "ORIGIN Presents Breakbot & Irfane",
     "date": "2027-01-01",
-    "start": "22:00",
+    "start": "10pm-3am",
     "venue": "ORIGIN",
     "neighborhood": "Los Angeles",
     "category": "electronic",
@@ -17910,7 +18509,7 @@
     ],
     "organizers": null,
     "detail": "Join Breakbot & Irfane for disco, funk and house in the Arts District.",
-    "price": "$35.37",
+    "price": "$35+",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-10-31",
@@ -19488,11 +20087,11 @@
   {
     "title": "Just Like That w/DJ Adam Lucky (The Numero Group)",
     "date": "2027-01-01",
-    "start": "21:30",
+    "start": "9:30pm-1am",
     "venue": "Apotheke",
     "neighborhood": "Chinatown",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, disco",
     "lineup": [],
     "links": [
       {
@@ -19501,11 +20100,12 @@
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-24",
@@ -19513,14 +20113,22 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "disco"
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "Beats, Bloodies, and Brunch 8",
@@ -19775,13 +20383,13 @@
     }
   },
   {
-    "title": "Toxic Haus",
+    "title": "Toxic Haus: Pauli Cakes Vs Monib, S0 Cyb3R Vs Pretty R1Cky, Lola Vs Bl4Ze, Favoritegirl Vs Riot Robin, Spinetruck Vs T3Kno, DJ Advent Vs DJ Kushy",
     "date": "2027-01-01",
-    "start": "22:00",
+    "start": "10pm-4am",
     "venue": "TBA - Text 818-724-7836 for location ",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "latin club, hard bounce, club, hard dance, hardcore",
     "lineup": [
       "Pauli Cakes",
       "Monib",
@@ -19794,14 +20402,19 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2617360"
+      },
+      {
+        "source": "19hz",
+        "url": "https://www.instagram.com/toxic.haus/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "$11.15-22.25",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-26",
@@ -19809,11 +20422,12 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "hard-dance"
       ],
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": null,
@@ -20543,7 +21157,7 @@
     "venue": "Los Angeles",
     "neighborhood": null,
     "category": "party",
-    "genre": null,
+    "genre": "tech house, latin house, progressive house, indie dance",
     "lineup": [
       "RCKSLVR",
       "Novacane",
@@ -20557,7 +21171,8 @@
       }
     ],
     "sources": [
-      "posh"
+      "posh",
+      "19hz"
     ],
     "organizers": "AFTERPARTY",
     "detail": null,
@@ -20570,7 +21185,8 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "progressive"
       ],
       "setting": [],
       "scale": null,
@@ -20614,6 +21230,408 @@
         "free"
       ],
       "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Waxthieves",
+    "date": "2027-01-01",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620453"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Morning Afters",
+    "date": "2027-01-01",
+    "start": "03:00",
+    "venue": "TBA (Los Angeles)",
+    "neighborhood": null,
+    "category": "electronic",
+    "genre": "house, hip-hop",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://www.instagram.com/under_groundla"
+      },
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/morning-afters"
+      }
+    ],
+    "sources": [
+      "19hz",
+      "posh"
+    ],
+    "organizers": "LORDs of Underground",
+    "detail": null,
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "image": "https://images.posh.vip/originals/6b354b6c84de4b759ab4192a",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "tba-location",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Justin Martin & Facu Baez",
+    "date": "2027-01-01",
+    "start": "9pm-2am",
+    "venue": "Community Lounge (Costa Mesa)",
+    "neighborhood": "Costa Mesa",
+    "category": "electronic",
+    "genre": "tech house, funky house",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://shotgun.live/en/events/loco-disco-nyd-justin-martin-facu-baez"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "Loco Disco",
+    "detail": null,
+    "price": "$22-40",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "tech-house",
+        "disco"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Sweet Talk Fridays | R&B Classics & Throwbacks in Chinatown",
+    "date": "2027-01-01",
+    "start": "21:00",
+    "venue": "Songbird Cafe",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/sweet-talk-rb-slow-jams-throwbacks-2027-1-2-10-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "SWEET TALK LA",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b32983869c59f8dd1cace2c",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "First Dance, LA",
+    "date": "2027-01-01",
+    "start": "21:00",
+    "venue": "Club Lagos",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/first-dance-la"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Duke Concept",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b22dc0470f6aac65d6e8ac1",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "TIME OF OUR LIVES",
+    "date": "2027-01-01",
+    "start": "21:00",
+    "venue": "Somewhere Special Los Angeles",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/time-of-our-lives-1"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "PARALYSIS",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b35ce8c389a1267cb138d2c",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Pisos Sobre Mesas: New Year Edition",
+    "date": "2027-01-01",
+    "start": "21:00",
+    "venue": "The Association",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/pisos-sobre-mesas-new-year-edition"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Calle 8",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b3580495afaa1841f3ff3e3",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "WETHEDREAMENT PRESENTS: RATCHET CITY COLLEGE FUNCTION",
+    "date": "2027-01-01",
+    "start": "22:00",
+    "venue": "Los Angeles",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/wethedreament-presents-ratchet-city-college-function"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "WeTheDream Ent",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b35b8cc6bc83f45a042b523",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Calle 8: Sin Control New Year Edition",
+    "date": "2027-01-01",
+    "start": "22:00",
+    "venue": "West Eight Los Angeles",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [
+      "Calle Ocho Instagram"
+    ],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/calle-8-hip-hop-reggaeton-party-1"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Calle 8",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b358159b4abb9319cc9f68d",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "SXTCY x KKULA present DRAKK, HELLBOUND!, ÖTAK, & More",
+    "date": "2027-01-01",
+    "start": "23:00",
+    "venue": "Secret Location",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/sxtcy-x-kkula-present-drakk-hellbound-tak-more"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "SXTCY LA",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b2d75739bac8f4119e7dd68",
+    "price": "$22.5",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
       "near_home": false
     }
   },
@@ -21460,7 +22478,7 @@
     ],
     "organizers": null,
     "detail": null,
-    "price": "$30.60",
+    "price": "$30.6",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-11-18",
@@ -21479,7 +22497,7 @@
       "region": "hollywood",
       "near_home": false
     },
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "changed_fields": [
       "price"
     ],
@@ -21590,7 +22608,7 @@
     "id": "https://www.eventbrite.com/e/second-wind-lee-burridge-ry-x-dj-set-jamiie-tickets-2004923639577",
     "title": "Second Wind:  Lee Burridge, RY X (DJ Set), JAMIIE",
     "date": "2027-01-02",
-    "start": "18:00",
+    "start": "6pm-3am",
     "end": "2027-01-03T03:00:00-08:00",
     "venue": "ORIGIN",
     "neighborhood": "Los Angeles",
@@ -21650,7 +22668,7 @@
     "genre": "house, progressive house, deep house",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$62.67",
+    "price": "$49+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -22152,7 +23170,7 @@
   {
     "title": "Wild West Furry Rave",
     "date": "2027-01-02",
-    "start": "19:00",
+    "start": "7pm-2am",
     "venue": "The Compound By Dirt Dog (Commerce)",
     "neighborhood": "Commerce",
     "category": "electronic",
@@ -22170,7 +23188,7 @@
     ],
     "organizers": "Maw_Events",
     "detail": "MAW is hosting its yearly Western Rave! Fursuit, Cosplay, dance all night, shop local artists, themed music, and amazing food & drinks !!",
-    "price": "$10.48",
+    "price": "$10.48-76.86",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-12",
@@ -23049,11 +24067,11 @@
   {
     "title": "Ashley Younniä + Stefan Ways",
     "date": "2027-01-02",
-    "start": "18:00",
+    "start": "6pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house",
     "lineup": [
       "Ashley Younniä"
     ],
@@ -23061,29 +24079,41 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616438"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "free b4 9pm / $10",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house"
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -23173,7 +24203,7 @@
     "id": "https://www.eventbrite.com/e/wated-x-trinity-lady-faith-along-w-the-purge-catwalk-club-la-18-tickets-2005951153900",
     "title": "WA$TED x TRINITY: LADY FAITH along w/ THE PURGE @ Catwalk Club LA [18+]",
     "date": "2027-01-02",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-03T02:00:00-08:00",
     "venue": "The Catwalk Club",
     "neighborhood": "Los Angeles",
@@ -23195,7 +24225,6 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "free",
         "18+"
       ],
       "region": null,
@@ -23220,7 +24249,7 @@
     "genre": "hardstyle",
     "ra_pick": false,
     "afterhours": true,
-    "price": "free",
+    "price": "$13.74-25",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -23230,11 +24259,11 @@
   {
     "title": "Tenhouse Loft presents: YokoO (4-Hour Sunrise Set)",
     "date": "2027-01-02",
-    "start": "23:59",
+    "start": "11:59pm-10am",
     "venue": "TBA - DTLA",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "progressive house, tech house, playa tech",
     "lineup": [
       "YokoO",
       "Ray Kash",
@@ -23248,11 +24277,12 @@
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Offrecord, Tenhouse Loft",
     "detail": null,
-    "price": null,
+    "price": "$23-57.45",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-27",
@@ -23260,16 +24290,23 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "progressive"
       ],
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "tba-location"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "2026 SEAHAWKS V RAMS LIVE STREAMING TV CHANNEL",
@@ -23644,7 +24681,7 @@
     "id": "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2008045634548",
     "title": "Afro Jungle Saturdays",
     "date": "2027-01-02",
-    "start": "22:00",
+    "start": "10pm-2am",
     "end": "2027-01-03T02:00:00-08:00",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
@@ -23659,8 +24696,10 @@
     "first_seen": "2026-12-29",
     "last_seen": "2026-12-30",
     "tags": {
-      "type": "other",
-      "genre": [],
+      "type": "club",
+      "genre": [
+        "dnb"
+      ],
       "setting": [
         "club"
       ],
@@ -23676,14 +24715,15 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
     "lineup": [],
-    "organizers": null,
-    "genre": null,
+    "organizers": "Jungle Hollywood",
+    "genre": "afrobeats",
     "ra_pick": false,
-    "afterhours": false,
-    "price": "$566.5",
+    "afterhours": true,
+    "price": "21+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -24185,7 +25225,7 @@
     "venue": "Los Angeles",
     "neighborhood": null,
     "category": "party",
-    "genre": null,
+    "genre": "tech house, minimal, indie dance",
     "lineup": [],
     "links": [
       {
@@ -24194,9 +25234,10 @@
       }
     ],
     "sources": [
-      "posh"
+      "posh",
+      "19hz"
     ],
-    "organizers": "AFTERPARTY",
+    "organizers": "Utopia X Reunite",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b2cecdd43ef11aa08523f32",
     "price": "free",
@@ -24207,7 +25248,8 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [],
       "scale": null,
@@ -24355,6 +25397,207 @@
       ],
       "region": "hollywood",
       "near_home": false
+    }
+  },
+  {
+    "title": "The Hustle - Disco Party",
+    "date": "2027-01-02",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620457"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "disco"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Morning Afters",
+    "date": "2027-01-02",
+    "start": "6am-2pm",
+    "venue": "TBA (Los Angeles)",
+    "neighborhood": null,
+    "category": "electronic",
+    "genre": "house, hip-hop",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://www.instagram.com/under_groundla"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "under_groundla",
+    "detail": null,
+    "price": "$10 pwyc",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "tba-location"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Brunch Beauties: The Preview",
+    "date": "2027-01-02",
+    "start": "11:00",
+    "venue": "Eugene's Restaurant",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/brunchbeautiesthepreview"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Black Gurl Brunch Club",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b359a436bc83f45a02bb63a",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "day-party",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Alfred Sworth Bday Hang",
+    "date": "2027-01-02",
+    "start": "18:00",
+    "venue": "Benny Boy Brewery",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/alfred-sworth-bday-hang"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Events by Alfred",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b351748772e5b167d800e5d",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "AFTERS 01-02 ( SATURDAY ) ",
+    "date": "2027-01-02",
+    "start": "23:00",
+    "venue": "129 E 3rd St",
+    "neighborhood": "DTLA",
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/afters-0102-saturday-"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "NIGHTSHIFT",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b25f424ee9ead2de48be9b9",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -28257,11 +29500,11 @@
   {
     "title": "RAVEDAD + Deesco + frēdem",
     "date": "2027-01-03",
-    "start": "14:00",
+    "start": "2pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "latincore, UK garage, club, Miami bass, house, R&B",
     "lineup": [
       "RAVEDAD",
       "deesco"
@@ -28270,22 +29513,28 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616440"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
     "price": null,
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "garage"
       ],
       "setting": [],
       "scale": null,
@@ -28294,7 +29543,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "start"
+    ]
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -28805,7 +30058,7 @@
     "venue": "2270 Jesse St",
     "neighborhood": null,
     "category": "party",
-    "genre": null,
+    "genre": "tech house, minimal, indie dance",
     "lineup": [],
     "links": [
       {
@@ -28814,9 +30067,10 @@
       }
     ],
     "sources": [
-      "posh"
+      "posh",
+      "19hz"
     ],
-    "organizers": "AFTERPARTY",
+    "organizers": "Utopia X Reunite",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b2cf0ae1287f2df2758881b",
     "price": "free",
@@ -28827,7 +30081,8 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [],
       "scale": null,
@@ -28871,6 +30126,126 @@
         "free"
       ],
       "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Morning Afters",
+    "date": "2027-01-03",
+    "start": "6am-2pm",
+    "venue": "TBA (Los Angeles)",
+    "neighborhood": null,
+    "category": "electronic",
+    "genre": "house, hip-hop",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://www.instagram.com/under_groundla"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "under_groundla",
+    "detail": null,
+    "price": "$10 pwyc",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "afterhours",
+        "tba-location"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Sunday;Supper",
+    "date": "2027-01-03",
+    "start": "18:00",
+    "venue": "Good Clean Fun",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/sundaysupper-2027-1-4-6-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Chaz Maull",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b108ccbd549942ac4dc295b",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "DJ Madeline O’Moore",
+    "date": "2027-01-03",
+    "start": "17:00",
+    "venue": "Sid The Cat Auditorium",
+    "neighborhood": "South Pasadena",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "dice",
+        "url": "https://dice.fm/event/6b35a68836c3300001cddf6c"
+      }
+    ],
+    "sources": [
+      "dice"
+    ],
+    "organizers": null,
+    "detail": null,
+    "image": "https://dice-media.imgix.net/attachments/2026-12-31/a7a177e5-81b9-4cba-ac41-116780974b92.jpg?rect=0%2C563%2C4575%2C4575",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "valley",
       "near_home": false
     }
   },
@@ -29433,7 +30808,7 @@
     "id": "https://www.eventbrite.com/e/clinic-x-local-frequencies-tickets-2006227352016",
     "title": "Clinic X Local Frequencies: Denyc, Ahumada, Aaldana B2B My Ty, Top Floor, 2Oohs, Amortal, Keyz B2B K1K1",
     "date": "2027-01-06",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-07T02:00:00-08:00",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
@@ -29459,7 +30834,8 @@
       "scale": null,
       "vibe": [
         "b2b",
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
@@ -29479,7 +30855,7 @@
     "genre": "house, tech house",
     "ra_pick": false,
     "afterhours": true,
-    "price": "free",
+    "price": "free w/rsvp b4 11pm / $25+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -29613,13 +30989,13 @@
     "afterhours": false
   },
   {
-    "title": "FILTHY ANIMAL",
+    "title": "Filthy Animal - Chad Beisner",
     "date": "2027-01-06",
-    "start": "19:00",
+    "start": "7pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house",
     "lineup": [
       "Chad Beisner"
     ],
@@ -29627,22 +31003,27 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616442"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "$5",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house"
       ],
       "setting": [],
       "scale": null,
@@ -29654,12 +31035,14 @@
   {
     "title": "Taco Bell Presents - $3 Luxe Fest Ft. Levity & The Luxe Value Menu",
     "date": "2027-01-06",
-    "start": "7pm-10pm",
+    "start": "19:00",
     "venue": "El Rey Theatre (Los Angeles)",
     "neighborhood": "Mid-Wilshire",
     "category": "electronic",
     "genre": "dubstep, bass music",
-    "lineup": [],
+    "lineup": [
+      "Artist Spotlight: Levity"
+    ],
     "links": [
       {
         "source": "19hz",
@@ -29667,9 +31050,10 @@
       }
     ],
     "sources": [
-      "19hz"
+      "19hz",
+      "posh"
     ],
-    "organizers": null,
+    "organizers": "Taco Bell",
     "detail": null,
     "price": "21+",
     "ra_pick": false,
@@ -29689,7 +31073,13 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
-    }
+    },
+    "image": "https://images.posh.vip/originals/6b28a5d46404e219e6b20e56",
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "start",
+      "lineup"
+    ]
   },
   {
     "title": "Noise Etc presents…      The Bead Eels    Ellie Shannon ‍  ‍ (NYC)    tearyeyes ",
@@ -29855,24 +31245,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-06",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619733"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -29880,18 +31275,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "Off Record and 14th Door present Mesmé (all night long)",
@@ -30018,6 +31421,54 @@
       ],
       "region": null,
       "near_home": false
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-06",
+    "start": "20:15",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4533?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "2pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4566?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "8:15pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
     }
   },
   {
@@ -31465,11 +32916,11 @@
   {
     "title": "Derek Monteiro",
     "date": "2027-01-07",
-    "start": "22:00",
+    "start": "10pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house",
     "lineup": [
       "Derek Monteiro"
     ],
@@ -31477,10 +32928,15 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616444"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
@@ -31492,14 +32948,18 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house"
       ],
       "setting": [],
       "scale": null,
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "start"
+    ]
   },
   {
     "title": "Taco Bell Presents - $3 Luxe Fest Ft. Roz & The Luxe Value Menu",
@@ -31543,11 +33003,11 @@
   {
     "title": "BASS CREW, WHERE YOU AT?!   Thursday, January 7 — BASSLAND is back at",
     "date": "2027-01-07",
-    "start": "21:00",
+    "start": "9pm-12am",
     "venue": "Banana Bay Restaurant",
     "neighborhood": "Rowland Heights",
     "category": "general",
-    "genre": null,
+    "genre": "dubstep, bass music",
     "lineup": [],
     "links": [
       {
@@ -31556,29 +33016,35 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "The Illusion Night",
     "detail": "BASS CREW, WHERE YOU AT?! \n\nThursday, January 7 — BASSLAND is back at Banana Bay! , Rowland Heights, let’s hear that room ROAR! ️",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200329145%2F624665813843%2F1%2Foriginal.20261223-204018?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.508&fp-y=0.021&s=c2acf5d4f4ab7ca771fb4821503cb0f7",
-    "price": "free",
+    "price": "free w/rsvp / free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
-      "type": "other",
-      "genre": [],
+      "type": "club",
+      "genre": [
+        "dubstep",
+        "bass"
+      ],
       "setting": [],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "far",
       "near_home": false
     },
     "updated_at": "2026-12-30",
     "changed_fields": [
+      "price",
       "start"
     ]
   },
@@ -31825,24 +33291,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-07",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619738"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -31850,18 +33321,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -32069,6 +33548,177 @@
       ],
       "region": null,
       "near_home": false
+    }
+  },
+  {
+    "title": "Jan. 7th Art Night After",
+    "date": "2027-01-07",
+    "start": "21:00",
+    "venue": "Florentín Rooftop Bar",
+    "neighborhood": "Los Angeles",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620437"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "rooftop"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Revolution 909 Lite",
+    "date": "2027-01-07",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620460"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-07",
+    "start": "20:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4562?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "3pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4565?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7:30pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4535?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "8pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Tumbado Thursday",
+    "date": "2027-01-07",
+    "start": "21:00",
+    "venue": "La Cita Bar",
+    "neighborhood": "DTLA",
+    "category": "party",
+    "genre": null,
+    "lineup": [
+      "Calle Ocho's Instagram"
+    ],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/tumbado-thursday-4"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Calle 8",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b3578a476a19a0a88f9c8ea",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": "dtla",
+      "near_home": true
     }
   },
   {
@@ -33406,11 +35056,10 @@
     "genre": "hard techno, hard dance",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$25.38",
+    "price": "$25",
     "updated_at": "2026-12-30",
     "changed_fields": [
-      "price",
-      "start"
+      "price"
     ]
   },
   {
@@ -34249,7 +35898,7 @@
     "id": "https://www.eventbrite.com/e/nachturnal-events-presents-hexx-tickets-2006906409094",
     "title": "NACHTURNAL EVENTS PRESENTS \" HEXX\"",
     "date": "2027-01-09",
-    "start": "23:00",
+    "start": "11pm-5am",
     "end": "2027-01-10T05:00:00-08:00",
     "venue": "DTLA",
     "neighborhood": "DTLA",
@@ -34271,7 +35920,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": "dtla",
       "near_home": true
     },
@@ -34290,7 +35941,7 @@
     "genre": "industrial, witch house, dark electro, darkwave, post-punk, goth rock, EBM",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$33.85",
+    "price": "$33.85-44.52",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -35011,11 +36662,11 @@
   {
     "title": "Jen DM + ts GO!",
     "date": "2027-01-09",
-    "start": "18:00",
+    "start": "6pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, hip-hop, club, disco, new wave",
     "lineup": [
       "ts GO!"
     ],
@@ -35023,29 +36674,42 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616447"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "free b4 9pm / $10",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "disco"
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "YOST SATURDAYS",
@@ -35095,11 +36759,11 @@
   {
     "title": "Ruben Karapetyan and Friends",
     "date": "2027-01-09",
-    "start": "10:00",
+    "start": "10pm-5am",
     "venue": "Community Berlin",
     "neighborhood": "Los Angeles",
     "category": "general",
-    "genre": null,
+    "genre": "progressive house",
     "lineup": [],
     "links": [
       {
@@ -35108,14 +36772,15 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Soundwave",
     "detail": "An intimate night of deep, hypnotic progressive house and pure underground energy at Community Berlin.",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200323262%2F2103917153763%2F1%2Foriginal.20261223-183558?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.503&fp-y=0.757&s=0e32da275e5b348d99b4af16b1f7865c",
     "price": "$37.05",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
@@ -35126,7 +36791,9 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "afterhours"
+      ],
       "region": null,
       "near_home": false
     },
@@ -35735,24 +37402,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-09",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619752"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -35760,18 +37432,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "Cartoon Club",
@@ -36138,6 +37818,376 @@
       "scale": "bar",
       "vibe": [],
       "region": "westside",
+      "near_home": false
+    }
+  },
+  {
+    "title": "VAP1D presents: P1NK NOISE",
+    "date": "2027-01-09",
+    "start": "21:00",
+    "venue": "The Airliner",
+    "neighborhood": "Lincoln Heights",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [
+      "MISS BRICKS",
+      "VAP1D",
+      "BHAOUNCEOUT"
+    ],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620611"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Egyptian Lover Vinylistics Beard & Stache",
+    "date": "2027-01-09",
+    "start": "9pm-2am",
+    "venue": "EOS Lounge",
+    "neighborhood": "Los Angeles",
+    "category": "electronic",
+    "genre": "hip-hop, electro",
+    "lineup": [
+      "Egyptian Lover"
+    ],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2594139"
+      }
+    ],
+    "sources": [
+      "ra",
+      "19hz"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": "$23",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electro"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Paradisco",
+    "date": "2027-01-09",
+    "start": "22:00",
+    "venue": "Kiss Kiss Bang Bang",
+    "neighborhood": "Koreatown",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620434"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-09",
+    "start": "19:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4569?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "2pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4571?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Free Intro to Salsa and Bachata Lessons!",
+    "date": "2027-01-09",
+    "start": "17:00",
+    "venue": "Dancer University",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/free-intro-to-salsa-and-bachata-lessons-2027-1-10-0-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Dancer University",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6a771fbdcdd8607952efd9d4",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Westcoast Buchona’s 1 Year Anniversary",
+    "date": "2027-01-09",
+    "start": "18:00",
+    "venue": "The Goddess Mercado Bazaar",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/westcoast-buchonas-1-year-anniversary-1"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Westcoast Buchona",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b32fe3dc09eb60dae45a134",
+    "price": "$8.19",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "NICK-NICK \n*the return to Harvard & Stone*",
+    "date": "2027-01-09",
+    "start": "19:30",
+    "venue": "Harvard and Stone",
+    "neighborhood": "East Hollywood",
+    "category": "party",
+    "genre": null,
+    "lineup": [
+      "Nick-Nick"
+    ],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/nicknick-the-return-to-harvard-stone"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Midway Concerts",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b2733de5317ef82c9cddbb0",
+    "price": "$12.74",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "ANIME LA 2027 UNOFFICAL AFTERPARTY",
+    "date": "2027-01-09",
+    "start": "20:00",
+    "venue": "JackRabbit Boxing Academy",
+    "neighborhood": "Hollywood",
+    "category": "party",
+    "genre": null,
+    "lineup": [
+      "Josh Byron",
+      "Adapted Lands",
+      "DJMACHINEGOD"
+    ],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/gacha-fightclub-001"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "GACHA FIGHTCLUB",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b050e0764cbe0a090f35f03",
+    "price": "$12.74",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "What friends are for (vip status!) Jan 9",
+    "date": "2027-01-09",
+    "start": "20:00",
+    "venue": "TBA (drops after RSVP/approval)",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/what-friends-are-for-vip-status-jan-9"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Inner Circle",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b35c82a957248a66db33d51",
+    "price": "$544.55",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tba-location"
+      ],
+      "region": null,
       "near_home": false
     }
   },
@@ -37509,11 +39559,11 @@
   {
     "title": "TEKFOR + Miracles + Shane Thomas",
     "date": "2027-01-10",
-    "start": "14:00",
+    "start": "2pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, club music, breaks",
     "lineup": [
       "Shane Thomas",
       "Miracles"
@@ -37522,22 +39572,28 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616451"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
     "price": null,
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "breakbeat"
       ],
       "setting": [],
       "scale": null,
@@ -37546,7 +39602,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "start"
+    ]
   },
   {
     "title": "Afters",
@@ -37839,24 +39899,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-10",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619754"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -37864,18 +39929,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "East of Eden",
@@ -37959,6 +40032,54 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-10",
+    "start": "19:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4570?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "2pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4572?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
     }
   },
   {
@@ -39270,7 +41391,7 @@
     "organizers": null,
     "detail": null,
     "image": "https://dice-media.imgix.net/attachments/2026-11-04/d01acae4-2193-4ccd-a4ce-7b8d7e74fefa.jpg?rect=0%2C0%2C1152%2C1152",
-    "price": "$65.05",
+    "price": "$62.99",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-11-23",
@@ -39286,7 +41407,7 @@
       "region": "eastside",
       "near_home": true
     },
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-30",
     "changed_fields": [
       "price"
     ]
@@ -39515,7 +41636,7 @@
   {
     "title": "ORIGIN Presents Reborn Project with Armen Miran & Hraach",
     "date": "2027-01-16",
-    "start": "22:00",
+    "start": "10pm-3am",
     "venue": "ORIGIN",
     "neighborhood": "Los Angeles",
     "category": "electronic",
@@ -39541,7 +41662,7 @@
     ],
     "organizers": "Origin",
     "detail": "Join Reborn Project for a night of deep and organic house in the LA Arts District.",
-    "price": "$35.37",
+    "price": "$35.37-94.32",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-01",
@@ -41289,11 +43410,11 @@
   {
     "title": "INCOGNITO presents Mob Tactics (UK), Nightstalker b2b S-Doobie, MC Dino",
     "date": "2027-01-16",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "TBA - Los Angeles",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "drum and bass, jungle",
     "lineup": [
       "Mob Tactics"
     ],
@@ -41301,14 +43422,19 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616964"
+      },
+      {
+        "source": "19hz",
+        "url": "https://iluvincognito.com/events/usa/ca/los-angeles/2027-jan-16-mob-tactics/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Incognito",
     "detail": null,
-    "price": null,
+    "price": "$15-40",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-25",
@@ -41316,17 +43442,23 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "dnb"
       ],
       "setting": [],
       "scale": null,
       "vibe": [
+        "afterhours",
         "b2b",
         "tba-location"
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "SMOKESTACK LIGHTNING (formerly BLOWIN SMOKE)",
@@ -41538,13 +43670,13 @@
     "price": null
   },
   {
-    "title": "Integrate",
+    "title": "Integrate: Aali Rehman, Rn Ismo, Laff",
     "date": "2027-01-16",
-    "start": "21:00",
+    "start": "9pm-2am",
     "venue": "Library Bar Dtla",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [
       "Aali Rehman",
       "RN ISMO"
@@ -41556,23 +43688,27 @@
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "free",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-29",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [],
       "scale": null,
-      "vibe": [],
+      "vibe": [
+        "free"
+      ],
       "region": "dtla",
       "near_home": true
     }
@@ -41781,6 +43917,131 @@
         "day-party"
       ],
       "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Omnidisc Showcase - Danny Daze, Shokh, Sans Nom (Underground Souls)",
+    "date": "2027-01-16",
+    "start": "9pm-2am",
+    "venue": "EOS Lounge",
+    "neighborhood": "Los Angeles",
+    "category": "electronic",
+    "genre": "techno, electro",
+    "lineup": [
+      "Danny Daze",
+      "Shokh"
+    ],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2594136"
+      },
+      {
+        "source": "19hz",
+        "url": "https://dice.fm/event/nylk93-omnidisc-showcase-danny-daze-shokh-16th-jan-eos-lounge-santa-barbara-tickets"
+      }
+    ],
+    "sources": [
+      "ra",
+      "19hz"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": "$11.50+",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "techno",
+        "electro"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "The Hustle - Disco Party",
+    "date": "2027-01-16",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620468"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "disco"
+      ],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Genesi",
+    "date": "2027-01-16",
+    "start": "10pm-3am",
+    "venue": "Sound Nightclub (Los Angeles)",
+    "neighborhood": "Hollywood",
+    "category": "electronic",
+    "genre": "progressive house, tech house",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://dice.fm/event/m2x3n9-genesi-16th-jan-sound-nightclub-los-angeles-tickets"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": "$36.26",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "tech-house",
+        "progressive"
+      ],
+      "setting": [
+        "club"
+      ],
+      "scale": "room",
+      "vibe": [],
+      "region": "hollywood",
       "near_home": false
     }
   },
@@ -43165,7 +45426,7 @@
   {
     "title": "ORIGIN Presents HotLap",
     "date": "2027-01-15",
-    "start": "22:00",
+    "start": "10pm-3am",
     "venue": "613 Imperial St",
     "neighborhood": "Los Angeles",
     "category": "general",
@@ -43191,7 +45452,7 @@
     "organizers": "Origin",
     "detail": "Join HotLap for a blend of Afrohouse, minimal, melodic house, and techno in the LA Arts District.",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199018759%2F139732991620%2F1%2Foriginal.20261201-212712?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=20b5024bc76b9e00293f0ace50c16e98",
-    "price": "$35.37",
+    "price": "$35.37-94.32",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-02",
@@ -43530,7 +45791,7 @@
     "id": "https://www.eventbrite.com/e/wated-x-sxtcy-dead-x-the-circle-oc-18-tickets-2006704275507",
     "title": "WA$TED x SXTCY: DEAD X @ The Circle OC [18+]",
     "date": "2027-01-15",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-16T02:00:00-08:00",
     "venue": "The Circle OC",
     "neighborhood": "Huntington Beach",
@@ -43574,7 +45835,7 @@
     "genre": "hardstyle, rawstyle",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$20.05",
+    "price": "$20.05-30.71",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -44079,7 +46340,7 @@
     ],
     "organizers": null,
     "detail": null,
-    "price": "$16 pre",
+    "price": "$10-25",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-21",
@@ -44098,7 +46359,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Malive",
@@ -44413,13 +46678,13 @@
     }
   },
   {
-    "title": "THE ONE HUNDRED",
+    "title": "The One Hundred: Juliet Mendoza, SAMO",
     "date": "2027-01-15",
-    "start": "22:00",
+    "start": "10pm-2am",
     "venue": "The Airliner",
     "neighborhood": "Lincoln Heights",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, deep house, techno",
     "lineup": [
       "Juliet Mendoza"
     ],
@@ -44430,11 +46695,12 @@
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Yes Yes YaLl, The Airliner",
     "detail": null,
-    "price": null,
+    "price": "$11.50",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-23",
@@ -44442,7 +46708,9 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "deep-house",
+        "techno"
       ],
       "setting": [
         "bar"
@@ -44884,7 +47152,7 @@
     "id": "https://www.eventbrite.com/e/chapter-fridays-tickets-2008045674668",
     "title": "Chapter Fridays",
     "date": "2027-01-15",
-    "start": "22:00",
+    "start": "10pm-2am",
     "end": "2027-01-16T02:00:00-08:00",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
@@ -44899,17 +47167,18 @@
     "first_seen": "2026-12-29",
     "last_seen": "2026-12-30",
     "tags": {
-      "type": "live-music",
+      "type": "club",
       "genre": [
-        "hip-hop",
-        "latin"
+        "house",
+        "dnb"
       ],
       "setting": [
         "club"
       ],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
@@ -44921,19 +47190,58 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
     "lineup": [],
-    "organizers": null,
-    "genre": null,
+    "organizers": "Jungle Hollywood",
+    "genre": "hip-hop, reggaeton, top 40, house",
     "ra_pick": false,
-    "afterhours": false,
-    "price": "free",
+    "afterhours": true,
+    "price": "free w/rsvp b4 11pm / $25+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
       "start"
     ]
+  },
+  {
+    "title": "Bun Shop: Mark Kanemura",
+    "date": "2027-01-15",
+    "start": "9pm-2am",
+    "venue": "The Bullet Bar (North Hollywood/Los Angeles)",
+    "neighborhood": "North Hollywood",
+    "category": "electronic",
+    "genre": "house, circuit house, EDM",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://humpevents.com/bunshop"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "Hump Events",
+    "detail": null,
+    "price": "$10+",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "house",
+        "edm"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
   },
   {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
@@ -45973,6 +48281,90 @@
     }
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-12",
+    "start": "14:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4539?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "2pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film",
+        "matinee"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "DJ Stephanie Rangel",
+    "date": "2027-01-12",
+    "start": "17:00",
+    "venue": "Sid The Cat Auditorium",
+    "neighborhood": "South Pasadena",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "dice",
+        "url": "https://dice.fm/event/6b35ab523ebd3a00016d32e0"
+      }
+    ],
+    "sources": [
+      "dice"
+    ],
+    "organizers": null,
+    "detail": null,
+    "image": "https://dice-media.imgix.net/attachments/2026-08-28/9bec7f0b-e1c1-43df-a40c-97513ab6cc79.jpg?rect=0%2C148%2C4575%2C4575",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
     "title": "SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour",
     "date": "2027-01-13",
     "start": "19:00",
@@ -46489,7 +48881,7 @@
     "id": "https://www.eventbrite.com/e/clinic-ft-amore-tickets-2006345812334",
     "title": "Clinic ft. AMORE",
     "date": "2027-01-13",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-14T02:00:00-08:00",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
@@ -46513,7 +48905,8 @@
       ],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
@@ -46533,7 +48926,7 @@
     "genre": "tech house",
     "ra_pick": false,
     "afterhours": true,
-    "price": "free",
+    "price": "free w/rsvp b4 11pm / $20+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -46760,13 +49153,13 @@
     "afterhours": false
   },
   {
-    "title": "FILTHY ANIMAL",
+    "title": "Filthy Animal: Dick Ensalada",
     "date": "2027-01-13",
-    "start": "19:00",
+    "start": "7pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, disco, club",
     "lineup": [
       "Dick Ensalada"
     ],
@@ -46774,22 +49167,28 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616453"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "$5",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "disco"
       ],
       "setting": [],
       "scale": null,
@@ -47903,7 +50302,11 @@
     "neighborhood": "Long Beach",
     "category": "electronic",
     "genre": "techno",
-    "lineup": [],
+    "lineup": [
+      "Chris Miranda",
+      "GRYDER",
+      "ziah"
+    ],
     "links": [
       {
         "source": "ra",
@@ -47934,10 +50337,9 @@
       "region": "south-bay",
       "near_home": false
     },
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-30",
     "changed_fields": [
-      "price",
-      "start"
+      "lineup"
     ]
   },
   {
@@ -48172,13 +50574,13 @@
     }
   },
   {
-    "title": "Tech-House",
+    "title": "Tovie Love, Car Car, Sryitsme, Ca$a Dola",
     "date": "2027-01-14",
-    "start": "21:00",
+    "start": "9pm-12am",
     "venue": "ฺBanana Bay",
     "neighborhood": "Rowland Heights",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house",
     "lineup": [],
     "links": [
       {
@@ -48187,12 +50589,13 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "The Illusion Night",
     "detail": "ROWLAND HEIGHTS, meet us on the dance floor!  Thursday, January 14, we’re bringing TECH-HOUSE to Banana Bay. Tovie Love sets the groove",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200329426%2F624665813843%2F1%2Foriginal.20261223-204537?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.039&s=a2a4de41729b616114b12c08a86f6426",
-    "price": "free",
+    "price": "free w/rsvp / free",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-24",
@@ -48205,7 +50608,8 @@
       "setting": [],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "far",
       "near_home": false
@@ -48460,7 +50864,7 @@
     }
   },
   {
-    "title": "WST CMPLX w/ Jade Antenna & DJ Jacob Han",
+    "title": "WST CMPLX w/ \"Brit\" & DJ Headphone Hottie",
     "date": "2027-01-14",
     "start": "20:00",
     "venue": "Del Monte Speakeasy",
@@ -48538,6 +50942,129 @@
       "vibe": [],
       "region": "hollywood",
       "near_home": false
+    }
+  },
+  {
+    "title": "ULTRAVIOLET",
+    "date": "2027-01-14",
+    "start": "10pm-2am",
+    "venue": "1720",
+    "neighborhood": "Arts District",
+    "category": "electronic",
+    "genre": "tech house, deep tech, hard groove",
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620400"
+      }
+    ],
+    "sources": [
+      "ra",
+      "19hz"
+    ],
+    "organizers": "UltraViolet",
+    "detail": null,
+    "price": "free w/rsvp b4 11pm / $5-15",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "tech-house"
+      ],
+      "setting": [
+        "warehouse"
+      ],
+      "scale": "room",
+      "vibe": [
+        "free",
+        "free-rsvp"
+      ],
+      "region": "dtla",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Cater 2 U feat. DJ PR95 + DJ Vapid Hoe",
+    "date": "2027-01-14",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620464"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-14",
+    "start": "20:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4543?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "8pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
     }
   },
   {
@@ -50045,11 +52572,11 @@
   {
     "title": "Colours 87",
     "date": "2027-01-17",
-    "start": "14:00",
+    "start": "2pm-6pm",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "synthpop, italo disco, synthwave",
     "lineup": [
       "COLOURS 87"
     ],
@@ -50057,10 +52584,15 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616455"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
@@ -50072,7 +52604,7 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "disco"
       ],
       "setting": [],
       "scale": null,
@@ -50081,7 +52613,11 @@
       ],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "start"
+    ]
   },
   {
     "title": "Afters",
@@ -50924,7 +53460,7 @@
     "id": "https://www.eventbrite.com/e/clinic-ft-normalize-tickets-2006345928682",
     "title": "Clinic ft. NORMALIZE",
     "date": "2027-01-20",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-21T02:00:00-08:00",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
@@ -50948,7 +53484,8 @@
       ],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
@@ -50968,7 +53505,7 @@
     "genre": "house, tech house",
     "ra_pick": false,
     "afterhours": true,
-    "price": "free",
+    "price": "free w/rsvp b4 11pm / $24+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -51193,13 +53730,13 @@
     "afterhours": false
   },
   {
-    "title": "FILTHY ANIMAL",
+    "title": "Filthy Animal: Bonne-V",
     "date": "2027-01-20",
-    "start": "19:00",
+    "start": "7pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "house, disco, techno",
     "lineup": [
       "BONNE-V"
     ],
@@ -51207,22 +53744,29 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616459"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "21+",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "house",
+        "techno",
+        "disco"
       ],
       "setting": [],
       "scale": null,
@@ -51499,6 +54043,45 @@
       ],
       "region": "valley",
       "near_home": false
+    }
+  },
+  {
+    "title": "Dustin James + maamsir",
+    "date": "2027-01-20",
+    "start": "23:00",
+    "venue": "Gold Diggers",
+    "neighborhood": "East Hollywood",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [
+      "maamsir"
+    ],
+    "links": [
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620469"
+      }
+    ],
+    "sources": [
+      "ra"
+    ],
+    "organizers": null,
+    "detail": null,
+    "price": null,
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "live-music",
+      "genre": [],
+      "setting": [
+        "bar"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
     }
   },
   {
@@ -53068,11 +55651,11 @@
   {
     "title": "The Residency - Vol. 56 - “Evolution” - Mystical Joyride x ITAI",
     "date": "2027-01-21",
-    "start": "20:00",
+    "start": "8pm-11pm",
     "venue": "Zula Den",
     "neighborhood": "Los Angeles",
     "category": "general",
-    "genre": null,
+    "genre": "house",
     "lineup": [],
     "links": [
       {
@@ -53081,19 +55664,22 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Itai & Friends",
     "detail": "Thursday - January 21st @ The Zula Den - Mystical Joyride x ITAI for a LIVE, improvised music & dance experience.",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200360934%2F1372215194213%2F1%2Foriginal.20261224-171628?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9ac43da415eff26b7a23208cd622b5e2",
-    "price": "$33.77",
+    "price": "$33.77-40.16",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-30",
     "tags": {
-      "type": "other",
-      "genre": [],
+      "type": "club",
+      "genre": [
+        "house"
+      ],
       "setting": [],
       "scale": null,
       "vibe": [
@@ -53104,6 +55690,7 @@
     },
     "updated_at": "2026-12-30",
     "changed_fields": [
+      "price",
       "start"
     ]
   },
@@ -72271,24 +74858,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-05",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619732"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -72296,18 +74888,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -72509,6 +75109,132 @@
       ],
       "region": "dtla",
       "near_home": true
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-05",
+    "start": "19:30",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4561?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "3pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4564?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7:30pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "J5:The Night Tape",
+    "date": "2027-01-05",
+    "start": "21:00",
+    "venue": "Los Angeles",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/j5the-night-tape"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "WekontrolthetraffεΚ",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b271180e1f9f6a261e10345",
+    "price": "$13.64",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "DJ Discovery Kid",
+    "date": "2027-01-05",
+    "start": "17:00",
+    "venue": "Sid The Cat Auditorium",
+    "neighborhood": "South Pasadena",
+    "category": "electronic",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "dice",
+        "url": "https://dice.fm/event/6b35a7de6aeed70001b5143a"
+      }
+    ],
+    "sources": [
+      "dice"
+    ],
+    "organizers": null,
+    "detail": null,
+    "image": "https://dice-media.imgix.net/attachments/2026-12-31/4d160d6f-1d81-4b93-a739-b46b227650a6.jpg?rect=0%2C563%2C4575%2C4575",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [
+        "diy"
+      ],
+      "scale": "bar",
+      "vibe": [],
+      "region": "valley",
+      "near_home": false
     }
   },
   {
@@ -73244,7 +75970,7 @@
     "id": "https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432",
     "title": "WA$TED x TRINITY: STAN CHRIST @ 1720 Warehouse [18+]",
     "date": "2027-01-08",
-    "start": "21:00",
+    "start": "9pm-2am",
     "end": "2027-01-09T02:00:00-08:00",
     "venue": "1720",
     "neighborhood": "Arts District",
@@ -73293,7 +76019,7 @@
     "genre": "hard techno, hardcore",
     "ra_pick": false,
     "afterhours": true,
-    "price": "$14.72",
+    "price": "$14 b4 1030 / $17-28+",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -73305,7 +76031,7 @@
     "id": "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949",
     "title": "MUZIQUE Fridays / Kiss Kiss Bang Bang w/ SPECIAL GUEST DJS",
     "date": "2027-01-08",
-    "start": "22:00",
+    "start": "10pm-2am",
     "end": "2027-01-09",
     "venue": "Kiss Kiss Bang Bang",
     "neighborhood": "Koreatown",
@@ -73330,7 +76056,8 @@
       ],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
@@ -73350,7 +76077,7 @@
     "genre": "disco, house, nu-disco",
     "ra_pick": false,
     "afterhours": true,
-    "price": "free",
+    "price": "free w/rsvp",
     "updated_at": "2026-12-30",
     "changed_fields": [
       "price",
@@ -74653,11 +77380,11 @@
   {
     "title": "Ly Tran",
     "date": "2027-01-08",
-    "start": "22:00",
+    "start": "10pm-2am",
     "venue": "ANIMAL LA",
     "neighborhood": "Los Angeles",
     "category": "electronic",
-    "genre": null,
+    "genre": "trance, Eurodance, bounce",
     "lineup": [
       "Ly Tran"
     ],
@@ -74665,14 +77392,19 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2616446"
+      },
+      {
+        "source": "19hz",
+        "url": "https://animal.la/#schedule"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
     "organizers": null,
     "detail": null,
-    "price": null,
+    "price": "$10",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-24",
@@ -74680,23 +77412,28 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "trance"
       ],
       "setting": [],
       "scale": null,
       "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "Chapter Fridays",
     "date": "2027-01-08",
-    "start": "22:00",
+    "start": "10pm-2am",
     "venue": "Jungle Hollywood",
     "neighborhood": "Hollywood",
     "category": "general",
-    "genre": null,
+    "genre": "hip-hop, reggaeton, top 40, house",
     "lineup": [],
     "links": [
       {
@@ -74705,34 +77442,37 @@
       }
     ],
     "sources": [
-      "eventbrite"
+      "eventbrite",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Jungle Hollywood",
     "detail": "(Hip Hop, Top 40, Reggaeton, Electronic Music)  | FREE w/RSVP B4 11PM | Online closes 9:30PM",
     "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200335511%2F473461263511%2F1%2Foriginal.20261223-230150?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9b2a7ea2514cf203f455bfe13786e452",
-    "price": "free",
+    "price": "free w/rsvp b4 11pm / $25+",
     "ra_pick": false,
-    "afterhours": false,
+    "afterhours": true,
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-30",
     "tags": {
-      "type": "live-music",
+      "type": "club",
       "genre": [
-        "hip-hop",
-        "latin"
+        "house",
+        "dnb"
       ],
       "setting": [
         "club"
       ],
       "scale": null,
       "vibe": [
-        "free"
+        "free",
+        "free-rsvp"
       ],
       "region": "hollywood",
       "near_home": false
     },
     "updated_at": "2026-12-30",
     "changed_fields": [
+      "price",
       "start"
     ]
   },
@@ -74822,13 +77562,13 @@
     }
   },
   {
-    "title": "BAJO w. Special Guest Sonido Tupinamba",
+    "title": "Bajo w/ Sonido Tupinamba, Jeremy Sole, Captain Planet",
     "date": "2027-01-08",
     "start": "21:00",
     "venue": "The Airliner",
     "neighborhood": "Lincoln Heights",
     "category": "electronic",
-    "genre": null,
+    "genre": "disco, afro house, latin house",
     "lineup": [
       "Sonido Tupinamba",
       "Jeremy Sole",
@@ -74838,14 +77578,19 @@
       {
         "source": "ra",
         "url": "https://ra.co/events/2617843"
+      },
+      {
+        "source": "ra",
+        "url": "https://ra.co/events/2620414"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Captain Planet, The Airliner",
     "detail": null,
-    "price": null,
+    "price": "$11.50-17.25",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-27",
@@ -74853,7 +77598,8 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "afro-house",
+        "disco"
       ],
       "setting": [
         "bar"
@@ -75263,24 +78009,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-08",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619750"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -75288,18 +78039,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "The Long Goodbye",
@@ -75447,7 +78206,7 @@
     "organizers": "Groovy Jew",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b3474a16556c175fba38ffa",
-    "price": "$34.55",
+    "price": "$39.1",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -75462,7 +78221,11 @@
       "vibe": [],
       "region": "westside",
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "Hoop HER VIP Pride Night",
@@ -75566,7 +78329,7 @@
     "organizers": "UncensoRED Entertainment",
     "detail": null,
     "image": "https://images.posh.vip/originals/6b1755445017d5633ce04980",
-    "price": "free",
+    "price": "$8.31",
     "ra_pick": false,
     "afterhours": false,
     "first_seen": "2026-12-30",
@@ -75578,12 +78341,14 @@
       ],
       "setting": [],
       "scale": null,
-      "vibe": [
-        "free"
-      ],
+      "vibe": [],
       "region": null,
       "near_home": false
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price"
+    ]
   },
   {
     "title": "TRINITY presents Stan Christ",
@@ -75780,6 +78545,301 @@
       "vibe": [],
       "region": "eastside",
       "near_home": true
+    }
+  },
+  {
+    "title": "Casmalia w/ Soundtech",
+    "date": "2027-01-08",
+    "start": "9pm-2am",
+    "venue": "Community Lounge (Costa Mesa)",
+    "neighborhood": "Costa Mesa",
+    "category": "electronic",
+    "genre": "tech house, bass house",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://shotgun.live/en/events/loco-disco-casmalia-w-soundtech"
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "Loco Disco",
+    "detail": null,
+    "price": "free w/rsvp b4 11pm / $10-20",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "tech-house",
+        "disco"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free",
+        "free-rsvp"
+      ],
+      "region": "far",
+      "near_home": false
+    }
+  },
+  {
+    "title": "Undr Warehouse",
+    "date": "2027-01-08",
+    "start": "9pm-2am",
+    "venue": "TBA (Glendale)",
+    "neighborhood": "Glendale",
+    "category": "electronic",
+    "genre": "electro, hyperpop, EDM",
+    "lineup": [],
+    "links": [
+      {
+        "source": "19hz",
+        "url": "https://www.instagram.com/p/DhhNFEMFLBy/?avpt=MWxqbmt5NGZlbmN0cQ=="
+      }
+    ],
+    "sources": [
+      "19hz"
+    ],
+    "organizers": "UNDR CHURCH",
+    "detail": null,
+    "price": "$15-25 pre",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electro",
+        "edm"
+      ],
+      "setting": [
+        "warehouse"
+      ],
+      "scale": null,
+      "vibe": [
+        "tba-location"
+      ],
+      "region": "valley",
+      "near_home": false
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-08",
+    "start": "20:00",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4567?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "3pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4568?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7:30pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4537?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "8pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Yes Chef No. 5\nft. Eat Alter\nwith Chef Jeremy",
+    "date": "2027-01-08",
+    "start": "19:00",
+    "venue": "Silver Lake",
+    "neighborhood": "Silver Lake",
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/yes-chef-no-5ft-eat-alterwith-chef-jeremy"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Jewish Silver Lake",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b2993947ec1f7fd46a9c66a",
+    "price": "$50",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "Sweet Talk Fridays | R&B Classics & Throwbacks in Chinatown",
+    "date": "2027-01-08",
+    "start": "21:00",
+    "venue": "Songbird Cafe",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/sweet-talk-rb-slow-jams-throwbacks-2027-1-9-10-0"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "SWEET TALK LA",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b047a318da1f1abd2759f30",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Pisos Sobre Mesas Latin Night",
+    "date": "2027-01-08",
+    "start": "21:00",
+    "venue": "The Association",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/pisos-sobre-mesas-latin-night-1"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Calle 8",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b357bd68f4bd0a3a12e8760",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "free"
+      ],
+      "region": null,
+      "near_home": false
+    }
+  },
+  {
+    "title": "Girls Love R&B In This Club Vol 2: Sade Tribute [1.8]",
+    "date": "2027-01-08",
+    "start": "22:00",
+    "venue": "The Continental Club",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/love-in-this-club-18-girls-love-rb-vol-2-sade-tribute"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "The Lifestyle Group",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b2ffd0fe444df1d94ef2f0c",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tribute",
+        "free"
+      ],
+      "region": null,
+      "near_home": false
     }
   },
   {
@@ -139761,24 +142821,29 @@
   {
     "title": "NIGHTSHIFT AFTER HOURS",
     "date": "2027-01-04",
-    "start": "23:00",
+    "start": "11pm-5am",
     "venue": "The Lexington",
     "neighborhood": "DTLA",
     "category": "electronic",
-    "genre": null,
+    "genre": "tech house, minimal",
     "lineup": [],
     "links": [
       {
         "source": "ra",
         "url": "https://ra.co/events/2619730"
+      },
+      {
+        "source": "19hz",
+        "url": "https://blindtiger.la/"
       }
     ],
     "sources": [
-      "ra"
+      "ra",
+      "19hz"
     ],
-    "organizers": null,
+    "organizers": "Blind Tiger",
     "detail": null,
-    "price": null,
+    "price": "free w/rsvp b4 1 / $23",
     "ra_pick": false,
     "afterhours": true,
     "first_seen": "2026-12-30",
@@ -139786,18 +142851,26 @@
     "tags": {
       "type": "club",
       "genre": [
-        "electronic"
+        "tech-house",
+        "minimal"
       ],
       "setting": [
         "bar"
       ],
       "scale": "bar",
       "vibe": [
-        "afterhours"
+        "afterhours",
+        "free",
+        "free-rsvp"
       ],
       "region": "dtla",
       "near_home": true
-    }
+    },
+    "updated_at": "2026-12-30",
+    "changed_fields": [
+      "price",
+      "start"
+    ]
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -139908,6 +142981,95 @@
       "scale": null,
       "vibe": [],
       "region": "hollywood",
+      "near_home": false
+    }
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2027-01-04",
+    "start": "19:30",
+    "venue": "Vista Theater",
+    "neighborhood": "Los Feliz",
+    "category": "film",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4560?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "3pm"
+      },
+      {
+        "source": "vista",
+        "url": "https://ticketing.uswest.veezi.com/purchase/4563?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+        "label": "7:30pm"
+      }
+    ],
+    "sources": [
+      "vista"
+    ],
+    "organizers": null,
+    "detail": "35MM",
+    "image": "https://ticketing.uswest.veezi.com/Media/Poster?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww&code=0000003536&v=20261102142740",
+    "price": null,
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "film",
+      "genre": [
+        "rep/arthouse"
+      ],
+      "setting": [
+        "cinema"
+      ],
+      "scale": null,
+      "vibe": [
+        "analog-film"
+      ],
+      "region": "eastside",
+      "near_home": true
+    }
+  },
+  {
+    "title": "THE SET THEORY PHOTOSHOOT",
+    "date": "2027-01-04",
+    "start": "17:00",
+    "venue": "TBA (drops after RSVP/approval)",
+    "neighborhood": null,
+    "category": "party",
+    "genre": null,
+    "lineup": [],
+    "links": [
+      {
+        "source": "posh",
+        "url": "https://posh.vip/e/the-set-theory-photoshoot-1"
+      }
+    ],
+    "sources": [
+      "posh"
+    ],
+    "organizers": "Iconique Visions",
+    "detail": null,
+    "image": "https://images.posh.vip/originals/6b2c4ba019c0444145a1e282",
+    "price": "free",
+    "ra_pick": false,
+    "afterhours": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "tags": {
+      "type": "club",
+      "genre": [
+        "electronic"
+      ],
+      "setting": [],
+      "scale": null,
+      "vibe": [
+        "tba-location",
+        "free"
+      ],
+      "region": null,
       "near_home": false
     }
   },
