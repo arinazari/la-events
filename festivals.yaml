@@ -4,7 +4,7 @@
 # climbing, low stock, selling out, sold out, or a lineup just dropped). Items marked
 # status: dormant / annual_watch stay here and do NOT go in the digest until they're timely.
 # Keep it taste-aligned (house/techno/European/groove + a few must-knows). Refresh status with
-# a quick live web lookup per run. Last refreshed: 2026-08-27
+# a quick live web lookup per run. Last refreshed: 2027-01-01 (Coachella only)
 #
 # Fields:
 #   name, location, when (dates or typical window), status (announced|on_sale|lineup_pending|
@@ -57,13 +57,13 @@ festivals:
     location: Empire Polo Club, Indio CA
     scope: travel
     when: 2027-04-09..11 and 2027-04-16..18
-    status: lineup_pending
+    status: on_sale
     tickets: https://www.coachella.com/
     why: >
-      Advance GA already sold out (~$549–599); official lineup not yet announced. Industry
-      trades (Hits Daily Double) rumor Tame Impala + Dua Lipa headlining with Fred again..
-      in the "Returning to the Desert" slot — unconfirmed, ~7 months out.
-    refresh: lineup announcement date (typically Jan) + any resale/waitlist
+      Lineup is out: Dua Lipa, Tame Impala and SZA headline, with Daddy Yankee and a Madonna
+      booking on the bill. GA sold out at the Nov 13 on-sale; GA + Shuttle ($779) and VIP (from
+      $1,349) were still available in early December. Otherwise it's the waitlist or resale.
+    refresh: remaining GA + Shuttle / VIP stock, waitlist, resale floors
 
   - name: GALA Festival (London) — 2027 edition
     location: Peckham Rye Park, South London

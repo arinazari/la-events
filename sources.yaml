@@ -828,7 +828,7 @@ sources:
     method: squarespace
     url: https://www.thecircleoc.com/upcoming-events
     priority: 2
-    status: active
+    status: flaky   # FLAKY 2027-01-01 - 429 rate-limited on 12/31 and 1/1; last good listings are carried over.
     notes: >
       OC nightclub (8901 Warner Ave) — house/techno/bass raves + traveling productions (Blade Rave,
       Velocity, BLOOLAH, RIDDIM TINGS). Squarespace events feed nests under "upcoming" (fetch_squarespace
@@ -871,7 +871,7 @@ sources:
     method: webfetch
     url: https://www.mccabes.com/concerts-landing/
     priority: 2
-    status: active
+    status: flaky   # FLAKY 2027-01-01 - calendar page has returned 401 to every fetch since 12/30; last good listings 12/29 are carried over.
     notes: Santa Monica. Folk/acoustic/Americana listening room. WooCommerce; no JSON-LD.
   - name: Harvelle's (Santa Monica)
     category: live_music

@@ -3,7 +3,7 @@
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
 | [2027-01-01](2027-01-01.md) | 20 | Eddie C (Open to Close) at Bar Franca |
-| [2027-01-08](2027-01-08.md) | 17 | Sasha & John Digweed |
+| [2027-01-08](2027-01-08.md) | 18 | Sasha & John Digweed |
 | [2027-01-15](2027-01-15.md) | 18 | Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G |
 | [2027-01-22](2027-01-22.md) | 17 | Afters @ Tooneyverse |
 | [2027-01-29](2027-01-29.md) | 19 | Certified Groovers: Move D, Jeniluv & Ian Llorens |
@@ -17,4 +17,4 @@
 | [2027-03-26](2027-03-26.md) | 14 | Midnight Lovers: Konstantin - All Night Long |
 | [2027-04-02](2027-04-02.md) | 19 | Lia Juno |
 | [2027-04-09](2027-04-09.md) | 19 | Ravenscoon, Jaenga, Jon Cass |
-| [2027-04-16](2027-04-16.md) | 16 | Unknown Perception Campout 2027: David Castellani, Hypoxia, Ignez, John Tejada, Justine Perry, Rene Wise, Sandrien, Wata Igarashi, Aztekan, Christopher Mohn, Dean Paul, DNA, 92Jelani, Rosie Love, S.I. |
+| [2027-04-16](2027-04-16.md) | 16 | Unknown Perception Campout 2027: David Castellani, Hypoxia, Ignez, John Tejada, Justine Perry, Rene Wise, Sandrien, Wata Igarashi, Aztekan, Christopher Mohn, Dean Paul, DNA, 92Jelani, Rosie Love, S.I.M |

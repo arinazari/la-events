@@ -1,75 +1,62 @@
-# LA Events — 2026-12-31
+# LA Events — 2027-01-01
 *Your week ahead, the weekends after, and what's on the radar — ranked for your taste · ⭐ = top pick*
-*Updated Thu 12/31 · 52 new · 92 updated since the last pull · 🆕 new · ↻ updated*
+*Updated Fri 1/1 · 53 new · 78 updated since the last pull · 🆕 new · ↻ updated*
 
-<!-- take: The rain picked the plan: pick one downtown room tonight, then save your legs for a clear Saturday with Dixon, Maceo Plex and Mano Le Tough. -->
-New Year's Eve is wet, and the forecast has another two to three inches of rain overnight and the same again on New Year's Day before Saturday turns sunny. Grand Park's countdown is canceled and the Rose Parade is off for Friday, with organizers hoping for Saturday and promising an update at noon today. If you can only do one party tonight, make it Category at the Belasco: you starred it, it has a real roof and a real address, and Heidi Lawden plays back-to-back with Masha Mar. The Midnight Lovers all-nighter you also starred runs to 7am, so it's the backup or the second stop. Then rest on Friday, because Saturday has Dixon, Maceo Plex and Mano Le Tough on one bill.
+<!-- take: Ride out the storm with Eddie C tonight, because Saturday clears up and brings Dixon, Maceo Plex and Mano Le Tough with it. -->
+The storm peaks today: another one to two inches of rain, gusts around 30 mph and a flood watch into early Saturday. Then Saturday turns sunny, and that's when the weekend opens up, with the postponed Rose Parade at 8am and Dixon, Maceo Plex and Mano Le Tough that night. If you can only do one thing today, make it Eddie C open-to-close at Bar Franca: free, downtown and indoors. The Venice rooftop has the bigger bill, but check with the promoter before you drive across town for it. Next week is quieter until Friday, when Sasha and Digweed play Reframe.
 
 ## Tonight & tomorrow
 
-Tonight, get to the Belasco early and stay put; tomorrow, skip the rooftop unless the promoter confirms it, and take Eddie C's free open-to-close set indoors instead.
+Tonight it's Eddie C at Bar Franca, and don't rush there on flooded roads; tomorrow, put the money and the energy into Dixon, Maceo Plex and Mano Le Tough.
 
-- `Today 8pm-3am` ⭐ **[Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate](https://ra.co/events/2582316)** — Belasco Theater, DTLA · big room · $37-172 · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=f03660cbcfd0) — *Heidi Lawden b2b Masha Mar with Juliet Mendoza, Carry Nation and Chris Cruse on the same bill: the NYE anchor, five minutes of name-checking your own rotation in one DTLA room.*
-- `Today 11:30pm` **[CERTIFIED GROOVERS NYE [72 HOURS NONSTOP]](https://ra.co/events/2540078)** — TBA - Downtown Los Angeles, DTLA · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=5ce22f954871) — *The after-midnight move: a 72-hour TBA marathon stacked with Lawden, Masha Mar, Mendoza, Xica Soul and Lovefingers, so you can leave it until the Belasco winds down.*
-- `Today 4pm` **[Countdown NYE 2026](https://ra.co/events/2523929)** — NOS Event Center, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=535f6e34e59c) — *Insomniac NYE mega-bill leans bass and big-room. The Gordo, Walker & Royce, Archie Hamilton and Ranger Trucco names give house heads some reason to go, but it's a 4pm-start festival slog.*
-- `Tomorrow 9pm-2am` ⭐ **[Eddie C (Open to Close) at Bar Franca](https://ra.co/events/2605689)** — Bar Franca, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=b6073ed82b5d) — *Eddie C open-to-close, free, at a DTLA listening bar. A tracked slo-mo disco heavyweight playing a whole night in a room that suits him is rare, and it's the one to build New Year's Day around.*
-- `Tomorrow 4pm-10pm` ⭐ **[New Year's Day: Julie McKnight, Danny Moggs, Freaky Deaky, Glenice Venice, Heidi Lawden, JoelAtTheDisco, Jon Besant b2b Jimmy Bell, Outlier, Sensitive Geezer](https://www.instagram.com/secretservicelbc/p/DgwDLkgINLf/)** — Kassi Rooftop Venice Beach (Los Angeles), Venice · day party · $17-40 · [card ↗](https://arinazari.github.io/la-events/?e=77bacea674b7) — *Kassi rooftop New Year's Day with a deep house/disco bill: Heidi Lawden (core rotation), Julie McKnight, and a Jon Besant b2b. Sunset-rooftop groove is the best fit in this batch.*
-- `Tomorrow 10pm-3am` **[Teed (Totally Enormous Extinct Dinosaurs)](https://dice.fm/event/nyl528-spotlight-new-years-weekend-pass-31st-dec-the-spotlight-los-angeles-tickets)** — The Spotlight (Los Angeles) · big room · $74 · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=fb6e727ff84c) — *Orlando Higginbottom is in your core rotation and this is the stronger New Year's Day pick; expect warm, songful house more than peak-time club tools.*
+- `Today 9pm-2am` ⭐ **[Eddie C (Open to Close) at Bar Franca](https://ra.co/events/2605689)** — Bar Franca, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=b6073ed82b5d) — *Eddie C open-to-close, free, at a DTLA listening bar. A tracked slo-mo disco heavyweight playing a whole night in a room that suits him is rare, and it's the one to build New Year's Day around.*
+- `Today 4pm-10pm` ⭐ **[New Year's Day: Julie McKnight, Danny Moggs, Freaky Deaky, Glenice Venice, Heidi Lawden, JoelAtTheDisco, Jon Besant b2b Jimmy Bell, Outlier, Sensitive Geezer](https://www.instagram.com/secretservicelbc/p/DgwDLkgINLf/)** — Kassi Rooftop Venice Beach (Los Angeles), Venice · day party · $17-40 · [card ↗](https://arinazari.github.io/la-events/?e=77bacea674b7) — *Kassi rooftop New Year's Day with a deep house/disco bill: Heidi Lawden (core rotation), Julie McKnight, and a Jon Besant b2b. Sunset-rooftop groove is the best fit in this batch.*
+- `Today 10pm-3am` **[Teed (Totally Enormous Extinct Dinosaurs)](https://dice.fm/event/nyl528-spotlight-new-years-weekend-pass-31st-dec-the-spotlight-los-angeles-tickets)** — The Spotlight (Los Angeles) · big room · $74 · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=fb6e727ff84c) — *Orlando Higginbottom is in your core rotation and this is the stronger New Year's Day pick; expect warm, songful house more than peak-time club tools.*
+- `Tomorrow 9pm` ⭐ **[Dixon / Maceo Plex / Mano Le Tough](https://ra.co/events/2589101)** — East End Studios - Mission Campus, Los Angeles · big room · $70+ · [card ↗](https://arinazari.github.io/la-events/?e=99dde906e651) — *Dixon, Maceo Plex and Mano Le Tough in one warehouse night: Innervisions melodic/deep on a tracked headliner, the one to build the weekend around.*
+- `Tomorrow 9pm-2am` **[Club Tularosa (Disco Balearic Set) - Bar Franca](https://ra.co/events/2607418)** — Bar Franca, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=65f2a9f04166) — *Club Tularosa, La Nuit alumni signed to Me Me Me, playing disco and Balearic for free in a small DTLA bar. Easy, good Saturday.*
+- `Tomorrow 10pm-2:30am` **[Green Velvet](https://dice.fm/event/avk86v-green-velvet-2nd-jan-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles), Los Angeles · $68+ · [card ↗](https://arinazari.github.io/la-events/?e=c19634f4319b) — *Green Velvet is one of the originators of hard-groove Chicago house, and this Framework night is the first Saturday of the year worth paying $68 for.*
 
 ## Don't miss
 
-- `Thu 12/31` **[Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate](https://ra.co/events/2582316)** — Belasco Theater, DTLA · $37-172 · [card ↗](https://arinazari.github.io/la-events/?e=f03660cbcfd0)  
-  Lawden back-to-back with Masha Mar, plus The Carry Nation and Juliet Mendoza, across two floors of an old theatre. Prices run from $37 to $172, so check which tier you're buying. <!-- tier3:why f03660cbcfd0 -->
-- `Thu 12/31` **[CERTIFIED GROOVERS NYE [72 HOURS NONSTOP]](https://ra.co/events/2540078)** — TBA - Downtown Los Angeles, DTLA · *📍 location TBA — watch for the drop* · [card ↗](https://arinazari.github.io/la-events/?e=5ce22f954871)  
-  It runs for 72 hours, so there's no need to choose it over the Belasco. The address is still TBA; ask whether it's fully covered before you head out in this rain. <!-- tier3:why 5ce22f954871 -->
 - `Fri 1/1` **[Eddie C (Open to Close) at Bar Franca](https://ra.co/events/2605689)** — Bar Franca, DTLA · free · *free — just RSVP* · [card ↗](https://arinazari.github.io/la-events/?e=b6073ed82b5d)  
-  Slow-burn disco from one selector, all night, for free. This is the easy New Year's Day answer, and it's indoors. <!-- tier3:why b6073ed82b5d -->
-- `Fri 1/1` **[Waxthieves](https://ra.co/events/2620453)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=c20a162469dd)  
-  An 11pm New Year's Day set at Gold Diggers, a short ride from home. The listing has no lineup or description, so treat it as a nightcap rather than a plan. <!-- tier3:why c20a162469dd -->
+  One selector, one small room, five hours, no cover. Slow-burn disco needs that kind of time, and you get a dry seat on the wettest night of the week. <!-- tier3:why b6073ed82b5d -->
+- `Fri 1/1` **[New Year's Day: Julie McKnight, Danny Moggs, Freaky Deaky, Glenice Venice, Heidi Lawden, JoelAtTheDisco, Jon Besant b2b Jimmy Bell, Outlier, Sensitive Geezer](https://www.instagram.com/secretservicelbc/p/DgwDLkgINLf/)** — Kassi Rooftop Venice Beach (Los Angeles), Venice · $17-40 · [card ↗](https://arinazari.github.io/la-events/?e=77bacea674b7)  
+  Heidi Lawden and Julie McKnight lead a long, soulful bill from 4 to 10. It's a rooftop on a storm day, though, so confirm it's still on and under cover before you buy. <!-- tier3:why 77bacea674b7 -->
 - `Sat 1/9` **[Conan O'Brien & The Vigodas](https://www.ticketmaster.com/conan-obrien-the-vigodas-los-angeles-california-01-09-2027/event/0900656AB7ABBA60)** — The Bellwether, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=ad056514f4e5)  
-  Conan with a proper rock band, so expect songs over stand-up. It's listed as sold out, which leaves resale. <!-- tier3:why ad056514f4e5 -->
+  Conan fronting an actual rock band of seasoned sidemen, so expect songs more than bits. The venue lists it as sold out, which makes it a resale hunt. <!-- tier3:why ad056514f4e5 -->
+- `Fri 1/15` **[Nocturna: Per Hammar, Truncate, Madeline, Swan Drama, Max Gor, Semko (Live), Adam Rose, Yanaiv, Capes B2B Adult Hits, Nanaceba B2B Stepushin, Hazy B2B H.U.D.L, Komlev, Dvvid, Rubbermiro, Blind Mutation, Vortic](https://ra.co/events/2595215)** — TBA - DTLA, DTLA · $40-55 · *📍 location TBA — watch for the drop* · [card ↗](https://arinazari.github.io/la-events/?e=9e5f04964cf3)  
+  Eight hours in a downtown warehouse with Per Hammar's dubby minimal and Truncate's hometown techno at the top. Sixteen acts deep, so eat first and pace yourself. <!-- tier3:why 9e5f04964cf3 -->
 - `Sat 1/16` **[Raffi Joe Wartanian Quintet, Clarissa Bitar Duo, Discotchari](https://dice.fm/event/6b12205ebdb8c500019827a5)** — 2220 Arts + Archives, Historic Filipinotown · $16.85 · [card ↗](https://arinazari.github.io/la-events/?e=ea3fb00e663d)  
-  Discotchari's Armenian disco and folk digging is the draw, on a three-act bill for $16.85 that you probably won't see again. <!-- tier3:why ea3fb00e663d -->
+  Discotchari digs up Armenian disco and folk records, and that's the reason to go. An odd three-act bill at 2220 for under $17 that probably won't be repeated. <!-- tier3:why ea3fb00e663d -->
+- `Thu 1/28` **[1984 Dystopian Discotheque](https://ra.co/events/2620472)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=8ba55a202469)  
+  Great name, no lineup yet. Keep the Thursday loosely free and wait for a DJ announcement before you commit. <!-- tier3:why 8ba55a202469 -->
 
 ## What changed
 
 
 **New to the slate**
-- `Thu 1/28` 🆕 **[1984 Dystopian Discotheque](https://ra.co/events/2620472)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=8ba55a202469)
-- `Sat 1/30` ⭐ 🆕 **[Certified Groovers: Move D, Jeniluv & Ian Llorens](https://ra.co/events/2620329)** — TBA - Downtown Los Angeles, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=4452f13f6473)
-- `Sat 1/30` 🆕 **[Santi & Tuğçe (Live Electronic Set)](https://ra.co/events/2620480)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=34e5f46a997d)
+- `Tue 1/5` 🆕 **[The SetList LA: Presented By JGordon | First Tuesdays](https://posh.vip/e/the-setlist-la-presented-by-jgordon-first-tuesdays)** — Precinct DTLA, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=7bbfa476ae27)
+- `Fri 1/8` 🆕 **[AFTERS 01-08  (FRIDAY)](https://posh.vip/e/afters-0108-friday)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=7631cf0c9f9a)
+- `Sat 1/9` 🆕 **[The Smell’s 29th Anniversary Celebration, Night II, featuring…     Early Dog   (](https://www.thesmell.org/events/saturday-january-9-2027)** — The Smell, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=d1c28d5fadda)
+- `Thu 2/4` 🆕 **[Billy T and the Fam](https://www.thedresden.com/events/)** — The Dresden, Los Feliz · no cover · [card ↗](https://arinazari.github.io/la-events/?e=9e2aec99f544)
 
 **Updated**
 - `Fri 1/1` **[ORIGIN Presents Breakbot & Irfane](https://ra.co/events/2575508)** — ORIGIN, Los Angeles · $35.37 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=7e3765470f9c) — *Breakbot and Irfane bring Ed Banger disco-funk on New Year's Day night, $35+. The easy yes if you still have legs on Friday.*
-- `Fri 1/1` **[Morning Afters](https://www.instagram.com/under_groundla)** — TBA (Los Angeles) · afters · $10 pwyc · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=4ec75c99b3b7)
 - `Sat 1/2` **[Second Wind:  Lee Burridge, RY X (DJ Set), JAMIIE](https://ra.co/events/2593373)** — ORIGIN, Los Angeles · day party · $62.67 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=7a12a6b4a415) — *Lee Burridge (All Day I Dream) is the closest thing to a European sunset-groove set on this slate. It starts at 6pm and is outdoors, so it's an early-evening party rather than afters.*
-- `Tue 1/5` **[BALANCE TULUM 2027 with Special Guest SATORI Live, Raxon, Tim Green & more.](https://www.eventbrite.com/e/balance-tulum-2027-with-special-guest-satori-live-raxon-tim-green-more-tickets-2005829317484)** — Ahau Tulum, Tulum · day party · $21.9 · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=51cc487202bd)
-- `Thu 1/14` **[Tovie Love, Car Car, Sryitsme, Ca$a Dola](https://www.eventbrite.com/e/tech-house-tickets-2007779536642)** — ฺBanana Bay, Rowland Heights · free · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=63cf01c32a9c)
-- `Fri 1/15` **[Talk Time](https://app.opendate.io/e/talk-time-humanos-vega-coastal-ghosts-january-15-2027-795699)** — Permanent Records Roadhouse, Cypress Park · $10 · ↻ updated (status) · [card ↗](https://arinazari.github.io/la-events/?e=cb82bd60b1ed)
-- `Sat 1/23` **[Beacon of Light: Dos Libros (TK B2B Dave Aju), Xica Soul B2B Tottie, Dor Wand](https://ra.co/events/2617256)** — Better Tomorrow, Los Angeles · afters · $20-45 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=50a8a18c6bd8) — *Dave Aju (Circus Company, Panorama Bar pedigree) back-to-back with TK, Xica Soul with Tottie, and Dor Wand's ambient opening, running to 6am; the deepest bill in this stretch.*
-- `Sat 1/30` ⭐ **[CSW - Patrick Holland and Vlada All Night](https://ra.co/events/2618339)** — TBA - Downtown, DTLA · $16.50-38.55 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=cbff036e953e)
-- *…plus 1 more*
+- `Sat 1/2` **[Moojo](https://dice.fm/event/ekgdgw-moojo-2nd-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · $30.60 · ↻ updated (price) · [card ↗](https://arinazari.github.io/la-events/?e=5fa9496df265) — *Cheap Saturday tech-house and progressive at Sound. Moojo is a reasonable booking, but nothing here makes it a priority.*
+- `Thu 1/7` **[Jan. 7th Art Night After](https://ra.co/events/2620437)** — Florentín Rooftop Bar, Los Angeles · day party · free · ↻ updated (price) · [card ↗](https://arinazari.github.io/la-events/?e=8d04d2492ff9)
+- `Thu 1/28` **[HOUSEKEEPER | JAN 28   Let’s close out January with a proper house music](https://www.eventbrite.com/e/housekeeper-jan-28-lets-close-out-january-with-a-proper-house-music-tickets-2007780185583)** — ฺBanana Bay, Rowland Heights · free · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=ad5c2ede55c6)
+- `Sat 1/30` **[Coco & Friends: Derrick Does Disco! Derrick Carter, Colette, Wally Callerio, Dayhota](https://ra.co/events/2613725)** — Jungle Hollywood, Hollywood · day party · $17.85 · ↻ updated (price) · [card ↗](https://arinazari.github.io/la-events/?e=0a8d01401f07)
+- `Fri 2/5` **[WA$TED x TRINITY: RIOT SHIFT (LA DEBUT) @ 1720 Warehouse [18+]](https://posh.vip/e/trinity-presents-riot-shift-la-debut)** — 1720 (Los Angeles), Arts District · $14.72 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=ba20ab2e7ec4)
 
 ## Next two weeks
 
-### Thursday · December 31
-
-**Electronic & dance**
-- `8pm-3am` ⭐ **[Category Vol. 004: Decadence Nye - Chris Cruse, Heidi Lawden b2b Masha Mar, Juliet Mendoza, Still Rollin, Soul Purpose, Nate](https://ra.co/events/2582316)** — Belasco Theater, DTLA · big room · $37-172 · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=f03660cbcfd0)
-- `11:30pm` **[CERTIFIED GROOVERS NYE [72 HOURS NONSTOP]](https://ra.co/events/2540078)** — TBA - Downtown Los Angeles, DTLA · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=5ce22f954871)
-- `4pm` **[Countdown NYE 2026](https://ra.co/events/2523929)** — NOS Event Center, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=535f6e34e59c) — *Insomniac NYE mega-bill leans bass and big-room. The Gordo, Walker & Royce, Archie Hamilton and Ranger Trucco names give house heads some reason to go, but it's a 4pm-start festival slog.*
-- `11pm-5am` (Thu 12/31 +7 more) **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2615402)** — The Lexington, DTLA · afters · free-25 · [card ↗](https://arinazari.github.io/la-events/?e=729c8ed79702) — *If one night of this run is worth it, it's NYE: cheap or free, open to 5am, a fallback for after midnight elsewhere.*
-
-**Live music**
-- `time TBA` **[Honky Tonk New Year's Eve](https://link.dice.fm/S25278e43724)** — Desert 5 Spot, Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=7fb88dcb39cd)
-
 ### Friday · January 1
-*The night:* early pizza at Pizzeria Bianco if it's open for the holiday, Eddie C at Bar Franca from 9, then Breakbot at ORIGIN after 11 if you still have legs. Allow extra time for wet roads.
+*The night:* early pizza at Pizzeria Bianco if it's open for the holiday, Eddie C at Bar Franca from 9, then Breakbot at ORIGIN around 11 if you still have legs. Allow extra time for wet roads.
 
 **Electronic & dance**
 - `9pm-2am` ⭐ **[Eddie C (Open to Close) at Bar Franca](https://ra.co/events/2605689)** — Bar Franca, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=b6073ed82b5d)
-- `4pm-10pm` ⭐ **[New Year's Day: Julie McKnight, Danny Moggs, Freaky Deaky, Glenice Venice, Heidi Lawden, JoelAtTheDisco, Jon Besant b2b Jimmy Bell, Outlier, Sensitive Geezer](https://www.instagram.com/secretservicelbc/p/DgwDLkgINLf/)** — Kassi Rooftop Venice Beach (Los Angeles), Venice · day party · $17-40 · [card ↗](https://arinazari.github.io/la-events/?e=77bacea674b7)  
-  A New Year's Day rooftop in Venice with nine-plus names and a 4-10pm window is a nice way to start the year outside. Julie McKnight is the real draw, and the long bill leans soulful and groovy.
+- `4pm-10pm` ⭐ **[New Year's Day: Julie McKnight, Danny Moggs, Freaky Deaky, Glenice Venice, Heidi Lawden, JoelAtTheDisco, Jon Besant b2b Jimmy Bell, Outlier, Sensitive Geezer](https://www.instagram.com/secretservicelbc/p/DgwDLkgINLf/)** — Kassi Rooftop Venice Beach (Los Angeles), Venice · day party · $17-40 · [card ↗](https://arinazari.github.io/la-events/?e=77bacea674b7)
 - `10pm-3am` **[Teed (Totally Enormous Extinct Dinosaurs)](https://dice.fm/event/nyl528-spotlight-new-years-weekend-pass-31st-dec-the-spotlight-los-angeles-tickets)** — The Spotlight (Los Angeles) · big room · $74 · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=fb6e727ff84c)  
   Orlando Higginbottom's melodic, slightly wistful house suits a New Year's Day crowd running on fumes. The listed link is the $74 three-night weekend pass, so look for a single-night ticket first.
 - `10pm-2:30am` **[Sidepiece](https://dice.fm/event/yy232r-sidepiece-1st-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · big room · $53.26 · [card ↗](https://arinazari.github.io/la-events/?e=d1f90cf65cc7)  
@@ -78,14 +65,13 @@ Tonight, get to the Belasco early and stay put; tomorrow, skip the rooftop unles
   An easy way to open 2027 if you want hooks and basslines over another grind of tech house. Breakbot's French disco is warm and unpretentious, and Irfane is the voice behind much of it.
 - `10pm-3am` **[Eli & Fur New Year's Day](https://ra.co/events/2583226)** — Exchange LA, DTLA · big room · $20-80 · [card ↗](https://arinazari.github.io/la-events/?e=28e5607644e2)  
   Eli & Fur are a polished melodic-house duo, and a New Year's Day set at Exchange is a good way to ease into 2027. It's smooth rather than gritty.
-- `3am-2pm` **[Morning Afters](https://www.instagram.com/under_groundla)** — TBA (Los Angeles) · afters · $10 pwyc · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=4ec75c99b3b7)  
-  Early-morning house and hip-hop afterparty series at an unannounced Los Angeles venue (3am-2pm).
+- `3am-2pm` **[Morning Afters — Friday](https://www.instagram.com/under_groundla)** — TBA (Los Angeles) · afters · $10 pwyc · [card ↗](https://arinazari.github.io/la-events/?e=694cde0fde22) — *Pay-what-you-can house from 3am into the afternoon at a TBA spot, useful if you're still up but there's no lineup to go on.*
 
 **Live music**
-- `11pm` **[Waxthieves](https://ra.co/events/2620453)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=c20a162469dd)
+- `time TBA` **[Donavon and Hendrix Frankenreiter](https://www.baytheatre.com/event-details/donavon-and-hendrix-frankereiter-1-1-27)** — Bay Theatre, Seal Beach · [card ↗](https://arinazari.github.io/la-events/?e=768bb78c8280)
 
 ### Saturday · January 2
-*The night:* Lee Burridge at ORIGIN from 6 to about 8:30, a quick dinner downtown, then Dixon, Maceo Plex and Mano Le Tough from 9. If you're still upright, YokoO's sunrise set goes until 10am.
+*The night:* Lee Burridge at ORIGIN from 6 to about 8:30, a quick dinner downtown, then Dixon, Maceo Plex and Mano Le Tough at East End Studios. YokoO's sunrise set runs to 10am if you're still upright. It drops to the mid-40s, so bring a coat.
 
 **Electronic & dance**
 - `9pm` ⭐ **[Dixon / Maceo Plex / Mano Le Tough](https://ra.co/events/2589101)** — East End Studios - Mission Campus, Los Angeles · big room · $70+ · [card ↗](https://arinazari.github.io/la-events/?e=99dde906e651)  
@@ -98,7 +84,7 @@ Tonight, get to the Belasco early and stay put; tomorrow, skip the rooftop unles
   Burridge is the sunset-house reference, and an RY X DJ set adds an Innervisions-adjacent twist. A 6pm start Saturday makes this a real early-evening option rather than a late-night commitment.
 - `11:59pm-10am` **[Tenhouse Loft presents: YokoO (4-Hour Sunrise Set)](https://ra.co/events/2615527)** — TBA - DTLA, DTLA · afters · $23-57.45 · [card ↗](https://arinazari.github.io/la-events/?e=53b379519831)  
   Four hours of YokoO into sunrise is the draw: patient, rolling stuff that suits 4am far better than midnight. Nap first.
-- `10pm-2:30am` **[Moojo](https://dice.fm/event/ekgdgw-moojo-2nd-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · $30.6 · [card ↗](https://arinazari.github.io/la-events/?e=5fa9496df265) — *Cheap Saturday tech-house and progressive at Sound. Moojo is a reasonable booking, but nothing here makes it a priority.*
+- `10pm-2:30am` **[Moojo](https://dice.fm/event/ekgdgw-moojo-2nd-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · $30.60 · ↻ updated (price) · [card ↗](https://arinazari.github.io/la-events/?e=5fa9496df265) — *Cheap Saturday tech-house and progressive at Sound. Moojo is a reasonable booking, but nothing here makes it a priority.*
 
 **Live music**
 - `9:15pm` **[David Moscoe & Company](https://www.thedresden.com/events/)** — The Dresden, Los Feliz · no cover · [card ↗](https://arinazari.github.io/la-events/?e=fbcf15544433)
@@ -108,11 +94,11 @@ Tonight, get to the Belasco early and stay put; tomorrow, skip the rooftop unles
 ### Sunday · January 3
 
 **Electronic & dance**
-- `11pm` **[SUNDAZE - 
-UTOPIA x REUNITE
-
-SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eventat-utopia-by-reunitesecret-guest-headliner-2027-1-5-0-0)** — 2270 Jesse St · free · [card ↗](https://arinazari.github.io/la-events/?e=8015e5460726)
-- `6pm-12am` **[Sunday Sessions La (Vinyl Only) Open Air: Halo Varga](https://ra.co/events/2611199)** — TBA, Los Angeles · day party · free b4 7pm / $23-34 · [card ↗](https://arinazari.github.io/la-events/?e=45db858a4989)
+- `6pm-12am` **[Sunday Sessions La (Vinyl Only) Open Air: Halo Varga](https://ra.co/events/2611199)** — TBA, Los Angeles · free b4 7pm / $23-34 · [card ↗](https://arinazari.github.io/la-events/?e=45db858a4989)  
+  A former early fabric resident playing records outdoors on a Sunday is a very good deal, especially if you get in free before 7. It is January after dark and the address is still TBA, so bring a jacket.
+- `11pm-5am` (Sun 1/3 +2 more) **[NIGHTSHIFT AFTER HOURS](https://ra.co/events/2619754)** — The Lexington, DTLA · afters · free w/rsvp b4 1 / $23 · [card ↗](https://arinazari.github.io/la-events/?e=f5deffa53e8b)  
+  Electronic after-hours night at The Lexington in DTLA, 11pm start; this listing is for Jan 10.
+- `2pm-2am` **[RAVEDAD + Deesco + frēdem](https://ra.co/events/2616440)** — ANIMAL LA, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=369f31366b9b)
 
 **Live music**
 - `7pm` **[publicspider213  down your arms  Peavine Mollusk     7:00 pm    $10    Advance t](https://www.thesmell.org/events/sunday-january-3-2027)** — The Smell, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=fddbb9947c79)
@@ -120,7 +106,7 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 ### Monday · January 4
 
 **Electronic & dance**
-- `5am-12pm` (Mon 1/4 +5 more) **[Afters @ Tooneyverse](https://fka.social/events/afters-tooneyverse-2027-01-09)** — 1253 S Los Angeles St Ste C (Los Angeles) · afters · $15+ · [card ↗](https://arinazari.github.io/la-events/?e=910a7fd0f892)  
+- `5am-12pm` (Mon 1/4 +8 more) **[Afters @ Tooneyverse](https://fka.social/events/afters-tooneyverse-2027-01-09)** — 1253 S Los Angeles St Ste C (Los Angeles) · afters · $15+ · [card ↗](https://arinazari.github.io/la-events/?e=910a7fd0f892)  
   Early-morning afterparty at Tooneyverse in downtown LA, roughly 5am-noon, $15+.
 - `5am` (Mon 1/4 + Mon 1/11) **[Afters](https://ra.co/events/2617908)** — Tooneyverse, Los Angeles · afters · [card ↗](https://arinazari.github.io/la-events/?e=ae767de07195)
 
@@ -133,16 +119,16 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 
 **Electronic & dance**
 - `5pm` **[DJ Discovery Kid](https://dice.fm/event/6b35a7de6aeed70001b5143a)** — Sid The Cat Auditorium, South Pasadena · [card ↗](https://arinazari.github.io/la-events/?e=de7a458d9c48)
+- `10pm` 🆕 **[The SetList LA: Presented By JGordon | First Tuesdays](https://posh.vip/e/the-setlist-la-presented-by-jgordon-first-tuesdays)** — Precinct DTLA, DTLA · free · [card ↗](https://arinazari.github.io/la-events/?e=7bbfa476ae27)
 
 **Live music**
 - `7:30pm` **[PRB Reading: Wang, Che, Cai, Pham, Le Fraga, Chang, Santiago](https://dice.fm/event/6b31cb77ad1aa700014884b5)** — 2220 Arts + Archives, Historic Filipinotown · [card ↗](https://arinazari.github.io/la-events/?e=a941956d17f0)
-
-- *Also:* [BALANCE TULUM 2027 with Special Guest SATORI Live, Raxon, Tim Green & more.](https://www.eventbrite.com/e/balance-tulum-2027-with-special-guest-satori-live-raxon-tim-green-more-tickets-2005829317484) (Ahau Tulum)
 
 ### Wednesday · January 6
 
 **Electronic & dance**
 - `8pm` **[Off Record and 14th Door present Mesmé (all night long)](https://ra.co/events/2619784)** — TBA - DTLA, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=4400086e1e39)
+- `7pm-2am` **[Filthy Animal - Chad Beisner](https://ra.co/events/2616442)** — ANIMAL LA, Los Angeles · $5 · [card ↗](https://arinazari.github.io/la-events/?e=00935a08663b)
 
 **Live music**
 - `8:30pm` **[Luke Strand & Friends](https://www.thedresden.com/events/)** — The Dresden, Los Feliz · no cover · [card ↗](https://arinazari.github.io/la-events/?e=b4220360421c)
@@ -151,7 +137,7 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 
 **Electronic & dance**
 - `7pm-12am` **[Diamonds & Wood: Fat Tony, Zayallcaps, Lucas/Heaven, Sasha Ortiz, Rapmane Shane](https://ra.co/events/2606672)** — The Airliner, Lincoln Heights · free · [card ↗](https://arinazari.github.io/la-events/?e=d34f577087c6)
-- `9pm` **[Jan. 7th Art Night After](https://ra.co/events/2620437)** — Florentín Rooftop Bar, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=8d04d2492ff9)
+- `9pm` **[Jan. 7th Art Night After](https://ra.co/events/2620437)** — Florentín Rooftop Bar, Los Angeles · day party · free · ↻ updated (price) · [card ↗](https://arinazari.github.io/la-events/?e=8d04d2492ff9)
 
 **Live music**
 - `11pm` **[Revolution 909 Lite](https://ra.co/events/2620460)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=1373bf94fc89)
@@ -168,6 +154,8 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
   If Black Coffee's lane works for you but you want it with more drive and in a smaller room, this is a good Friday at $31.
 - `10pm-3am` **[Worakls](https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets)** — Sound Nightclub (Los Angeles), Hollywood · $24.93 · [card ↗](https://arinazari.github.io/la-events/?e=07c778743bac)  
   Worakls plays cinematic, string-laced melodic techno, and a club set is a rarer, tighter version of his big orchestral shows. At about $25 in a room Sound's size, it's an easy yes if you like the Afterlife-adjacent emotional side.
+- `11pm` 🆕 **[AFTERS 01-08  (FRIDAY)](https://posh.vip/e/afters-0108-friday)** — 129 E 3rd St, DTLA · afters · free · [card ↗](https://arinazari.github.io/la-events/?e=7631cf0c9f9a)  
+  Friday afters party at 129 E 3rd St in DTLA from 11pm; no lineup listed.
 - `4pm` **[Grace Bones presents House of Chic Radio](https://ra.co/events/2619662)** — TBA - Select FM London, Los Angeles · day party · [card ↗](https://arinazari.github.io/la-events/?e=bc5c0ead8975)
 
 **Live music**
@@ -186,7 +174,7 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 
 **Live music**
 - `8pm` ⭐ **[Conan O'Brien & The Vigodas](https://www.ticketmaster.com/conan-obrien-the-vigodas-los-angeles-california-01-09-2027/event/0900656AB7ABBA60)** — The Bellwether, DTLA · big venue · ★ Ari · [card ↗](https://arinazari.github.io/la-events/?e=ad056514f4e5)
-- `8pm` **[The Hazards](https://ra.co/events/2602635)** — The Redwood Bar And Grill, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=bfba701321f4)
+- `8pm` 🆕 **[The Smell’s 29th Anniversary Celebration, Night II, featuring…     Early Dog   (](https://www.thesmell.org/events/saturday-january-9-2027)** — The Smell, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=d1c28d5fadda)
 
 ### Sunday · January 10
 
@@ -224,6 +212,16 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 
 - *Also:* [Arguing With Strangers (21+)](https://www.ticketmaster.com/arguing-with-strangers-21-los-angeles-california-01-13-2027/event/090065870BF5B14D) (The Regent Theater)
 
+### Thursday · January 14
+
+**Electronic & dance**
+- `10pm-2am` **[ULTRAVIOLET](https://ra.co/events/2620400)** — 1720, Arts District · free w/rsvp b4 11pm / $5-15 · [card ↗](https://arinazari.github.io/la-events/?e=b955de3d715e)  
+  Tech house, deep tech and hard groove night at 1720 in the Arts District (10pm-2am).
+- `7pm` **[OPEN HOUSE (Night 7)](https://dice.fm/event/6b2189da6f49000001ff63a2)** — Sid The Cat Auditorium, South Pasadena · [card ↗](https://arinazari.github.io/la-events/?e=d5d53f14e136)
+
+**Live music**
+- `7:30pm` **[Jack Lieberman Quartet with Isaiah Harwood, Dario Bizio, & Nate Friedman](https://www.samfirstbar.com/events/jack-lieberman-quartet-with-isaiah-harwood-dario-bizio-nate-friedman)** — Sam First, Westchester · [card ↗](https://arinazari.github.io/la-events/?e=ed5b3dbb0e75)
+
 ## Weekends ahead
 
 ### Weekend of Fri 1/15
@@ -231,54 +229,54 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 - `Sat 1/16` ⭐ **[Vintage Culture (All Night Long)](https://link.dice.fm/T5bd0a025336)** — Reframe Studios Indoors, Los Angeles · big room · $73.65 · [card ↗](https://arinazari.github.io/la-events/?e=f74f91b9a7d2) — *Vintage Culture open-to-close is a tracked name doing a full night, not a festival slot. Big-room but well-selected tech-house, which is the headline of the night.*
 - `Fri 1/15` **[Nocturna: Per Hammar, Truncate, Madeline, Swan Drama, Max Gor, Semko (Live), Adam Rose, Yanaiv, Capes B2B Adult Hits, Nanaceba B2B Stepushin, Hazy B2B H.U.D.L, Komlev, Dvvid, Rubbermiro, Blind Mutation, Vortic](https://ra.co/events/2595215)** — TBA - DTLA, DTLA · $40-55 · [card ↗](https://arinazari.github.io/la-events/?e=9e5f04964cf3) — *Truncate's own anniversary at an eight-hour DTLA warehouse, with Per Hammar and vinyl-only Hazy (strong affinity) on a deep bill. The best Jan 15 option.*
 - `Fri 1/15` **[The One Hundred: Juliet Mendoza, SAMO](https://ra.co/events/2615498)** — The Airliner, Lincoln Heights · $11.50 · [card ↗](https://arinazari.github.io/la-events/?e=58e7a00b2abb) — *Juliet Mendoza, the Jill's House founder you keep going back to, playing soulful deep house in a Lincoln Heights bar for $11.50.*
-- *…plus 13 more that weekend — full list: [weekend digest](weekends/2027-01-15.md)*
+- *…plus 9 more that weekend — full list: [weekend digest](weekends/2027-01-15.md)*
 
 ### Weekend of Fri 1/22
-- `Sat 1/23` **[Beacon of Light: Dos Libros (TK B2B Dave Aju), Xica Soul B2B Tottie, Dor Wand](https://ra.co/events/2617256)** — Better Tomorrow, Los Angeles · afters · $20-45 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=50a8a18c6bd8) — *Dave Aju (Circus Company, Panorama Bar pedigree) back-to-back with TK, Xica Soul with Tottie, and Dor Wand's ambient opening, running to 6am; the deepest bill in this stretch.*
+- `Sat 1/23` **[Beacon of Light: Dos Libros (TK B2B Dave Aju), Xica Soul B2B Tottie, Dor Wand](https://ra.co/events/2617256)** — Better Tomorrow, Los Angeles · afters · $20-45 · [card ↗](https://arinazari.github.io/la-events/?e=50a8a18c6bd8) — *Dave Aju (Circus Company, Panorama Bar pedigree) back-to-back with TK, Xica Soul with Tottie, and Dor Wand's ambient opening, running to 6am; the deepest bill in this stretch.*
 - `Sat 1/23` **[IN BETWEEN: Reptant (live) + Detroit In Effect](https://ra.co/events/2585652)** — TBA, Los Angeles · $20-40 · [card ↗](https://arinazari.github.io/la-events/?e=66ec7c6607d9) — *Reptant playing live next to Detroit In Effect at a TBA spot until 5am is the Saturday's rare booking: electro more than house, and cheaper than the alternatives.*
 - `Thu 1/21` (+3 more dates) **[SILVER STAR TICKETS - Olivia Rodrigo: The Unraveled Tour](https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-29-2027/event/090064A4B7E1FA1A)** — Intuit Dome, Inglewood · big venue · [card ↗](https://arinazari.github.io/la-events/?e=875a2ae9565d)
 - `Fri 1/22` **[Certified Groovers: Gabbs, Christopher Mohn & Hazy](https://ra.co/events/2583172)** — TBA - Downtown Los Angeles, DTLA · $20 · [card ↗](https://arinazari.github.io/la-events/?e=9c189b30d27e) — *Cheap DTLA warehouse run to 8am, but the billed names are unproven and the 'Hazy' affinity hit only matches a support name we can't verify is yours.*
 - *…plus 11 more that weekend — full list: [weekend digest](weekends/2027-01-22.md)*
 
 ### Weekend of Fri 1/29
-- `Sat 1/30` ⭐ 🆕 **[Certified Groovers: Move D, Jeniluv & Ian Llorens](https://ra.co/events/2620329)** — TBA - Downtown Los Angeles, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=4452f13f6473)
-- `Sat 1/30` ⭐ **[CSW - Patrick Holland and Vlada All Night](https://ra.co/events/2618339)** — TBA - Downtown, DTLA · $16.50-38.55 · ↻ updated (price, start) · [card ↗](https://arinazari.github.io/la-events/?e=cbff036e953e)
-- `Fri 1/29` **[Wh0, Toad](https://www.instagram.com/kissthe.toad/p/Dfs1E-zPFf2/)** — District 7 (Los Angeles) · afters · $23+ · [card ↗](https://arinazari.github.io/la-events/?e=44b7293f753f)
-- `Fri 1/29` **[Marie Vaunt w/ T78 b2b A*S*Y*S](https://www.ticketweb.com/event/id/15083943)** — Exchange (Los Angeles), DTLA · $30+ · [card ↗](https://arinazari.github.io/la-events/?e=3cc572eeb38b)
+- `Sat 1/30` ⭐ **[Certified Groovers: Move D, Jeniluv & Ian Llorens](https://ra.co/events/2620329)** — TBA - Downtown Los Angeles, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=4452f13f6473)
+- `Sat 1/30` ⭐ **[CSW - Patrick Holland and Vlada All Night](https://ra.co/events/2618339)** — TBA - Downtown, DTLA · $16.50-38.55 · [card ↗](https://arinazari.github.io/la-events/?e=cbff036e953e)
+- `Sat 1/30` **[Out & Abt](https://dice.fm/event/6b04afc58a13200001c4fe92)** — El Cid (Los Angeles), Silver Lake · $13.65 · [card ↗](https://arinazari.github.io/la-events/?e=0200ed5bc320)
+- `Thu 1/28` **[1984 Dystopian Discotheque](https://ra.co/events/2620472)** — Gold Diggers, East Hollywood · [card ↗](https://arinazari.github.io/la-events/?e=8ba55a202469)
 - *…plus 13 more that weekend — full list: [weekend digest](weekends/2027-01-29.md)*
 
 ### Weekend of Fri 2/5
+- `Fri 2/5` ⭐ **[Hot Since 82](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles), Los Angeles · $68+ · [card ↗](https://arinazari.github.io/la-events/?e=9b53596f2eb9)
+- `Fri 2/5` ⭐ **[Night Trip: Archie Hamilton, M-High, Laidlaw](https://ra.co/events/2587745)** — Academy LA, Hollywood · big room · $15+ · [card ↗](https://arinazari.github.io/la-events/?e=79076c00e30b)
+- `Fri 2/5` **[Lotus](https://www.lodgeroomhlp.com/shows/lotus/)** — Lodge Room (Los Angeles), Highland Park · $35+ · [card ↗](https://arinazari.github.io/la-events/?e=ca3ddbd71983)
 - `Thu 2/4` **[Sunflwr](https://dice.fm/event/ekgqnd-minty-boi-presents-sunflwr-in-los-angeles-4th-feb-el-cid-los-angeles-tickets)** — El Cid (Los Angeles), Silver Lake · $23.14 · [card ↗](https://arinazari.github.io/la-events/?e=fdbe074cf8a6)
-- `Thu 2/4` **[Bleech 9:3](https://www.ticketmaster.com/bleech-93-los-angeles-california-02-04-2027/event/0900655AF55EF74D)** — The Echo, Echo Park · [card ↗](https://arinazari.github.io/la-events/?e=e19ac48758d9)
-- `Thu 2/4` **[VERONICA DUB](https://santamonica.harvelles.com/events/149831)** — Harvelle's, Santa Monica · [card ↗](https://arinazari.github.io/la-events/?e=ac5094f23fb3)
-- `Thu 2/4` **[Andrea Gibson's Love Letter From The Afterlife](https://www.ticketmaster.com/andrea-gibsons-love-letter-from-the-los-angeles-california-02-04-2027/event/09006565E7A42D94)** — Orpheum Theatre, DTLA · [card ↗](https://arinazari.github.io/la-events/?e=9c2974cd617e)
-- *…plus 2 more that weekend — full list: [weekend digest](weekends/2027-02-05.md)*
+- *…plus 7 more that weekend — full list: [weekend digest](weekends/2027-02-05.md)*
 
 ## On the marquee
 
 *Movies live here (and on the site's marquee page): runs opening this stretch, then the one-night screenings worth a seat.*
-- `Fri 1/1` **[Coffy](https://ticketing.uswest.veezi.com/purchase/4493?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww)** — *opens · 2 nights thru Sat 1/2* · Vista Theater · [card ↗](https://arinazari.github.io/la-events/?e=51bbb2809189) <!-- tier3:gloss 51bbb2809189 -->
-- `Fri 1/1` **[Death Proof](https://ticketing.uswest.veezi.com/purchase/5200?siteToken=fmtswb0qqbym3de6c4bbsqj89m)** — *opens · 2 nights thru Fri 1/8* · New Beverly Cinema · [card ↗](https://arinazari.github.io/la-events/?e=5f5f2d730715) <!-- tier3:gloss 5f5f2d730715 -->
 - `Sat 1/2` **[Pulp Fiction (16mm)](https://ticketing.uswest.veezi.com/purchase/4527?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww)** — *opens · 5 nights thru Sat 1/30* · Vista Theater · [card ↗](https://arinazari.github.io/la-events/?e=deb4b5f393d1) <!-- tier3:gloss deb4b5f393d1 -->
 - `Sat 1/2` **[The Flying Deuces](https://ticketing.uswest.veezi.com/purchase/4495?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww)** — *opens · 2 nights thru Sun 1/3* · Vista Theater · [card ↗](https://arinazari.github.io/la-events/?e=7a27e50452e2) <!-- tier3:gloss 7a27e50452e2 -->
 - `Sat 1/2` **[Nuisance Bear](https://vidiotsfoundation.org/showtimes/nuisance-bear-1-2-27-1215-pm/)** — *opens · 2 nights thru Sun 1/3* · Vidiots · [card ↗](https://arinazari.github.io/la-events/?e=5e9f00a54039) <!-- tier3:gloss 5e9f00a54039 -->
 - `Sat 1/2` **[Minotaur](https://vidiotsfoundation.org/showtimes/minotaur-1-2-27-530-pm/)** — *opens · 4 nights thru Tue 1/5* · Vidiots · [card ↗](https://arinazari.github.io/la-events/?e=873c656b5e95) <!-- tier3:gloss 873c656b5e95 -->
 - `Sat 1/2` **[The Muppets Take Manhattan](https://ticketing.uswest.veezi.com/purchase/5201?siteToken=fmtswb0qqbym3de6c4bbsqj89m)** — *opens · 2 nights thru Sun 1/3* · New Beverly Cinema · [card ↗](https://arinazari.github.io/la-events/?e=3e347dff2b86) <!-- tier3:gloss 3e347dff2b86 -->
 - `Sun 1/3` **[Vertigo](https://vidiotsfoundation.org/showtimes/vertigo-1-3-27-345-pm/)** — *opens · 2 nights thru Thu 1/7* · Vidiots · [card ↗](https://arinazari.github.io/la-events/?e=1c74ef52c1a5) <!-- tier3:gloss 1c74ef52c1a5 -->
+- `Fri 1/8` **[Fantastic Planet](https://ticketing.uswest.veezi.com/purchase/4497?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww)** — *opens · 2 nights thru Sat 1/9* · Vista Theater · [card ↗](https://arinazari.github.io/la-events/?e=d679b053d58a) <!-- tier3:gloss d679b053d58a -->
+- `Fri 1/8` **[All of a Sudden](https://vidiotsfoundation.org/showtimes/all-of-a-sudden-1-8-27-700-pm/)** — *opens · 6 nights thru Wed 1/13* · Vidiots · [card ↗](https://arinazari.github.io/la-events/?e=1fb62bc62226) <!-- tier3:gloss 1fb62bc62226 -->
 
 ## Around town
 
 *Notable around the city — not ranked to taste; here so you stay apprised.*
-- `Thu 12/31` **[Maddix](https://www.ticketweb.com/event/id/14413184)** — Exchange (Los Angeles) · DTLA  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=23bfbd78b892) <!-- tier3:gloss 23bfbd78b892 -->
-- `Thu 12/31` **[A Yacht Rock NYE with Christopher Cross](https://www.laphil.com/events/instances/a7cmq0ay/2026-12-31/a-yacht-rock-nye-with-christopher-cross)** — Walt Disney Concert Hall · DTLA  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=81736a8db554) <!-- tier3:gloss 81736a8db554 -->
-- `Thu 12/31` **[New Year’s Eve Concert with The Egyptian Lover](https://ra.co/events/2612500)** — Zebulon · Frogtown  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=0d8b9e9fd81c) — Electro originator, and the closest NYE show to home on this list. <!-- tier3:gloss 0d8b9e9fd81c -->
-- `Thu 12/31` **[RL Grime](https://www.ticketweb.com/event/id/14357144)** — Academy La (Los Angeles) · Hollywood  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=2c30ebb442dd) <!-- tier3:gloss 2c30ebb442dd -->
-- `Thu 12/31` **[Dance Yourself Clean](https://www.ticketmaster.com/dance-yourself-clean-los-angeles-california-12-31-2026/event/09006556FEAF98C9)** — Teragram Ballroom · Westlake  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=8d6e47e62786) <!-- tier3:gloss 8d6e47e62786 -->
 - `Fri 1/1` **[Chasewest](https://dice.fm/event/53kvgd-chasewest-1st-jan-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles) · Los Angeles  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=cbab5f56f3b0) <!-- tier3:gloss cbab5f56f3b0 -->
 - `Fri 1/1` **[TOKiMONSTA BIANCA OBLIVION | AWSUMO | MATTRESS](https://www.ticketweb.com/event/id/14375384)** — Avalon Hollywood (Los Angeles) · Hollywood  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=fdbb8e61573f) <!-- tier3:gloss fdbb8e61573f -->
 - `Fri 1/1` **[Loud Luxury](https://www.ticketweb.com/event/id/14391684)** — Academy La (Los Angeles) · Hollywood  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=35ea6a9e0e17) <!-- tier3:gloss 35ea6a9e0e17 -->
-- `Sat 1/2` **[Rose Parade (138th) — tentative new date](https://tournamentofroses.com/event/rose-parade/)** — Colorado Boulevard · Pasadena  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=e038f70e7a44) — Postponed from Friday by the storm. Saturday isn't confirmed; organizers promised an update at noon Thursday. <!-- tier3:gloss e038f70e7a44 -->
-- `Sat 1/2` **[Floatfest: A Rose Parade Showcase](https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/)** — Sierra Madre & Washington Blvds · Pasadena  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=ccc1a5fcaf04) — Depends on when the parade happens, so check before driving to Pasadena. <!-- tier3:gloss ccc1a5fcaf04 -->
+- `Fri 1/1` **[New Year's Day Sound Bath](https://www.prs.org/events.html)** — Philosophical Research Society · Los Feliz  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=fee5456850d0) <!-- tier3:gloss fee5456850d0 -->
+- `Sat 1/2` **[Rose Parade (138th)](https://tournamentofroses.com/weather-updates/)** — Colorado Boulevard · Pasadena  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=d7e7d19823a5) — Moved from New Year's Day by the storm, its first weather postponement ever. Confirmed for 8am Saturday. <!-- tier3:gloss d7e7d19823a5 -->
+- `Sat 1/2` **[Floatfest: A Rose Parade Showcase](https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/)** — Sierra Madre & Washington Blvds · Pasadena  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=ccc1a5fcaf04) — The floats, parked up close after the parade. <!-- tier3:gloss ccc1a5fcaf04 -->
+- `Sat 1/2` **[Markus Schulz](https://www.ticketweb.com/event/id/14375394)** — Avalon Hollywood (Los Angeles) · Hollywood  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=9f6d96de8dc0) <!-- tier3:gloss 9f6d96de8dc0 -->
+- `Sat 1/2` **[Adventure Club](https://www.ticketweb.com/event/id/14391704)** — Academy La (Los Angeles) · Hollywood  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=836d7f445806) <!-- tier3:gloss 836d7f445806 -->
+- `Sat 1/2` **[Neurosis](https://www.ticketmaster.com/neurosis-los-angeles-california-01-02-2027/event/09006528A35372AA)** — The Wiltern · Koreatown  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=f8d27657c5ee) <!-- tier3:gloss f8d27657c5ee -->
+- `Sat 1/2` **[Smokey Robinson](https://www.ticketmaster.com/smokey-robinson-cerritos-california-01-02-2027/event/0B0064FCAAE33926)** — Cerritos Center for the Performing Arts · Cerritos  ·  *editorial* · [card ↗](https://arinazari.github.io/la-events/?e=a64aba91f257) <!-- tier3:gloss a64aba91f257 -->
 - `Sun 1/3` **[Griffith Park Resolution Run](https://secretlosangeles.com/things-to-do-la-january-2027/)** — Shane's Inspiration, Griffith Park · Griffith Park  ·  *editorial, civic* · [card ↗](https://arinazari.github.io/la-events/?e=e9e769941fa8) <!-- tier3:gloss e9e769941fa8 -->
 - `Sat 1/9` **[Jodeci - 35th Anniversary Tour of Forever My Lady](https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-inglewood-california-01-09-2027/event/0A0064F7D00DB5D5)** — YouTube Theater · Inglewood  ·  *editorial, big-venue* · [card ↗](https://arinazari.github.io/la-events/?e=5436cf60e15c) <!-- tier3:gloss 5436cf60e15c -->
 
@@ -286,7 +284,6 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 
 
 **February 2027**
-- `Thu 2/4` **[Dilla Fest 2027](https://www.ticketmaster.com/dilla-fest-2027-los-angeles-california-02-04-2027/event/09006589DBAF161E)** — The Regent Theater · DTLA  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=4738b37539ee) — Annual tribute to J Dilla, the Detroit producer. <!-- tier3:gloss 4738b37539ee -->
 - `Fri 2/5` **[Hot Since 82](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets)** — Reframe Studios Indoors (Los Angeles) · Los Angeles  ·  *Hot Since 82* · [card ↗](https://arinazari.github.io/la-events/?e=9b53596f2eb9) <!-- tier3:gloss 9b53596f2eb9 -->
 - `Fri 2/5` **[Dark Star Orchestra 2 Day Pass](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91)** — The Wiltern · Koreatown  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=a54d090cdd4b) <!-- tier3:gloss a54d090cdd4b -->
 - `Sat 2/6` **[Hot Since 82 at Palms Beach Club](https://events.leapevents.com/event/fngrs-crssd-presents-hot-since-82-pbc-2027)** — Fit Social (San Diego) · San Diego  ·  *Hot Since 82* · [card ↗](https://arinazari.github.io/la-events/?e=7f1a30369794) <!-- tier3:gloss 7f1a30369794 -->
@@ -307,8 +304,11 @@ SECRET GUEST HEADLINER & SPECIAL GUESTS](https://posh.vip/e/sundaze-open-air-eve
 - `Sat 3/6` **[Boots in the Park](https://www.ticketmaster.com/event/Z7r9jZ1AAAx-_)** — SilverLakes Festival Grounds · Norco  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=77cd945c9ec1) <!-- tier3:gloss 77cd945c9ec1 -->
 - `Fri 3/19` **[2 Day Pass: The Growlers - City Club 10 Year Anniversary Tour](https://www.ticketmaster.com/2-day-pass-the-growlers-city-los-angeles-california-03-19-2027/event/0900654CF004D2A7)** — The Wiltern · Koreatown  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=a159acdea712) <!-- tier3:gloss a159acdea712 -->
 
+**April 2027**
+- `Wed 4/7` **[2 DAY PASS - Lil Texas (4/9 & 4/10)](https://www.ticketmaster.com/2-day-pass-lil-texas-49-hollywood-california-04-07-2027/event/09006571EDD9DC53)** — Hollywood Palladium · Hollywood  ·  *festival* · [card ↗](https://arinazari.github.io/la-events/?e=21e4ff2d4be3) <!-- tier3:gloss 21e4ff2d4be3 -->
+
 **The watch-list** — *festivals worth planning around*
-- **[Coachella 2027](https://www.coachella.com/)** — 4/9–11 and 4/16–18 · Empire Polo Club, Indio CA · **lineup pending** — Advance GA already sold out (~$549–599); official lineup not yet announced. Industry trades (Hits Daily Double) rumor Tame Impala + Dua Lipa headlining with Fred again.. in the "Returning to the Desert" slot — unconfirmed, ~7 months out.
+- **[Coachella 2027](https://www.coachella.com/)** — 4/9–11 and 4/16–18 · Empire Polo Club, Indio CA · **on sale** — Lineup is out: Dua Lipa, Tame Impala and SZA headline, with Daddy Yankee and a Madonna booking on the bill. GA sold out at the Nov 13 on-sale; GA + Shuttle ($779) and VIP (from $1,349) were still available in early December. Otherwise it's the waitlist or resale.
 
 ---
-*Coverage gaps: Gmail "Events" label (connector not available), McCabe's (401), Vibrato and The Circle OC (rate-limited, 429) — their earlier listings are carried over. Weather per the National Weather Service forecast, early Thu 12/31.*
+*Coverage gaps: Gmail "Events" label (connector not available), McCabe's (401 since 12/30, last refreshed 12/29, now marked flaky), The Circle OC (rate-limited two days running, now marked flaky), Largo (bot check). Earlier listings are carried over. Eventbrite timed out on the first pass and was recovered. Weather per the National Weather Service forecast, early Fri 1/1.*

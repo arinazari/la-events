@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 12/31/2026 deterministically (no API). 191 candidates. Signals: big-venue 154, festival 33, tracked 5, editorial 1._
+_Generated 1/1/2027 deterministically (no API). 191 candidates. Signals: big-venue 155, festival 32, tracked 5, editorial 1._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -18,7 +18,6 @@ _Review → fold keepers into `festivals.yaml`._
 | Sat 2/13 | 6 | SHELTER X ORGANIK FESTIVAL | TBA - DTLA | festival | [link](https://ra.co/events/2612212) |
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 | Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |
-| Thu 2/4 | 3 | Dilla Fest 2027 | The Regent Theater | festival | [link](https://www.ticketmaster.com/dilla-fest-2027-los-angeles-california-02-04-2027/event/09006589DBAF161E) |
 | Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
 | Sat 2/6 | 3 | Classics : Painting in Notes | Terrace Theater - Long Beach Conve | festival | [link](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922) |
 | Fri 2/19 | 3 | Palm Springs Int'l Jazz Festival Presents Kenny Barron Tri | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-19-2027/event/0A00657DD9816BA1) |
@@ -204,6 +203,7 @@ _Review → fold keepers into `festivals.yaml`._
 |---|---|---|---|---|---|
 | Sat 5/1 | 3 | Harry Styles: Together, Together | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-05-01-2027/event/0B00652EB5864AF8) |
 | Sat 5/1 | 3 | Ha*Ash | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
+| Fri 5/7 | 3 | Charlie Wilson (21 and Over) | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAk_k6) |
 | Fri 5/14 | 3 | KCRW Presents Panchiko  | Kia Forum | big-venue | [link](https://www.ticketmaster.com/kcrw-presents-panchiko-inglewood-california-05-14-2027/event/090065579B59B57F) |
 | Fri 5/14 | 3 | Interpol - North America Tour 2027 | BMO Stadium | big-venue | [link](https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6) |
 | Sat 5/15 | 3 | TINASHE | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1664424/tinashe-tickets) |
@@ -232,7 +232,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Thu 2/4 | 2 | WayV | Shrine Auditorium | big-venue | [link](https://www.axs.com/events/1695099/wayv-tickets) |
 | Sun 2/7 | 2 | WWE/AAA Presents: AAA LIVE TOUR | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1724277/wwe-aaa-presents-aaa-live-tour-tickets) |
 | Thu 2/11 | 2 | La Arrolladora Banda El Limon (21+ Event) | Yaamava Theater | big-venue | [link](https://yaamava.com/yaamava-theater) |
 | Thu 2/11 | 2 | Eslabon Armado | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/eslabon-armado-ontario-california-02-11-2027/event/0900654EB49CA10C) |
@@ -301,6 +300,7 @@ _Review → fold keepers into `festivals.yaml`._
 | Sun 6/6 | 2 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338) |
 | Thu 6/10 | 2 | System Of A Down: Live At The Rose Bowl | Rose Bowl | big-venue | [link](https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341) |
 | Tue 6/22 | 2 | Donny Osmond - Crazy Horses 2027 Summer Tour | YouTube Theater | big-venue | [link](https://www.ticketmaster.com/donny-osmond-crazy-horses-2027-summer-inglewood-california-06-22-2027/event/0A0065586C492AB6) |
+| Sat 6/26 | 2 | Bill Burr | Yaamava Theater | big-venue | [link](https://www.ticketmaster.com/event/Z7r9jZ1AAk_kk) |
 
 ## February 2027
 
