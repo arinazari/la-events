@@ -2,9 +2,9 @@
 
 | Weekend (Fri) | Events | Top pick |
 |---|---|---|
-| [2027-01-01](2027-01-01.md) | 20 | Eddie C (Open to Close) at Bar Franca |
-| [2027-01-08](2027-01-08.md) | 18 | Sasha & John Digweed |
-| [2027-01-15](2027-01-15.md) | 18 | Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G |
+| [2027-01-01](2027-01-01.md) | 13 | Dixon / Maceo Plex / Mano Le Tough |
+| [2027-01-08](2027-01-08.md) | 16 | Sasha & John Digweed |
+| [2027-01-15](2027-01-15.md) | 19 | Body Wave: Apiento b2b Tavish, Body Wave DJs, AIRS, Benji G |
 | [2027-01-22](2027-01-22.md) | 17 | Afters @ Tooneyverse |
 | [2027-01-29](2027-01-29.md) | 19 | Certified Groovers: Move D, Jeniluv & Ian Llorens |
 | [2027-02-05](2027-02-05.md) | 17 | Hot Since 82 |

@@ -1,6 +1,6 @@
 # Radar candidates — on the radar
 
-_Generated 1/1/2027 deterministically (no API). 191 candidates. Signals: big-venue 155, festival 32, tracked 5, editorial 1._
+_Generated 1/2/2027 deterministically (no API). 188 candidates. Signals: big-venue 153, festival 32, tracked 4, editorial 1._
 
 _Review → fold keepers into `festivals.yaml`._
 
@@ -12,16 +12,15 @@ _Review → fold keepers into `festivals.yaml`._
 | Fri 2/26 | 4 | 58th California International Antiquarian Book Fair | Downtown Los Angeles (venue per li | editorial, festival | [link](https://laist.com/events/58th-california-international-antiquarian-book-fair) |
 | Sat 2/27 | 8 | Skyline Festival 2027 | Ace * Mission Studios | festival, tracked:Chris Lorenzo,DJ Minx | [link](https://on.fgtix.com/trk/nlBW) |
 | Sat 2/27 | 9 | Jamie Jones | Reframe Studios | tracked:Jamie Jones | [link](https://www.itsframework.com/p/jamiejones227-reframe) |
-| Fri 2/5 | 8 | Hot Since 82 | Reframe Studios Indoors (Los Angel | tracked:Hot Since 82 | [link](https://dice.fm/event/7d5ea9-hot-since-82-5th-feb-reframe-studios-indoors-los-angeles-tickets) |
 | Sat 2/20 | 8 | Patrick Topping | Sound Nightclub (Los Angeles) | tracked:Patrick Topping | [link](https://dice.fm/event/q23lmp-patrick-topping-20th-feb-sound-nightclub-los-angeles-tickets) |
 | Sat 2/6 | 6 | Hot Since 82 at Palms Beach Club | Fit Social (San Diego) | tracked:Hot Since 82 | [link](https://events.leapevents.com/event/fngrs-crssd-presents-hot-since-82-pbc-2027) |
 | Sat 2/13 | 6 | SHELTER X ORGANIK FESTIVAL | TBA - DTLA | festival | [link](https://ra.co/events/2612212) |
 | Fri 2/19 | 5 | Sullivan King - Anthems of the Afterlife Tour | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70) |
 | Fri 2/26 | 4 | 2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM | Hollywood Palladium | festival | [link](https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-26-2027/event/0900654400D71B44) |
-| Fri 2/5 | 3 | Dark Star Orchestra 2 Day Pass | The Wiltern | festival | [link](https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-05-2027/event/09006538CB1DEB91) |
 | Sat 2/6 | 3 | Classics : Painting in Notes | Terrace Theater - Long Beach Conve | festival | [link](https://www.ticketmaster.com/classics-painting-in-notes-long-beach-california-02-06-2027/event/0B0064279F502922) |
 | Fri 2/19 | 3 | Palm Springs Int'l Jazz Festival Presents Kenny Barron Tri | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-19-2027/event/0A00657DD9816BA1) |
 | Sat 2/20 | 3 | Hellfest West 2027 | The Fox Theater - Pomona | festival | [link](https://www.ticketweb.com/event/hellfest-west-2027-the-fox-theater-tickets/15054963?REFERRAL_ID=tmfeed) |
+| Sat 2/20 | 3 | We Love Kandy 2027 | Catch One | festival | [link](https://www.eventbrite.com/e/we-love-kandy-2027-12-stages-one-massive-rave-tickets-2005320992069) |
 | Sat 2/20 | 3 | Palm Springs Int'l Jazz Festival Presents Rufus Wainwright | Plaza Theatre | festival | [link](https://www.ticketmaster.com/palm-springs-intl-jazz-festival-presents-palm-springs-california-02-20-2027/event/0A0065839F745E47) |
 | Tue 2/23 | 3 | The Flaming Lips - 2 Day Pass | The Bellwether | festival | [link](https://www.ticketmaster.com/the-flaming-lips-223-los-angeles-california-02-23-2027/event/09006557B75417C7) |
 
@@ -107,7 +106,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 2/5 | 4 | Omnom w/ Mesto & Fenik | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1633701/omnom-tickets) |
 | Fri 2/19 | 4 | Karan Aujla | Crypto.com Arena | big-venue | [link](https://www.ticketmaster.com/karan-aujla-los-angeles-california-02-19-2027/event/2C00652AF5740D18) |
 
 ## April 2027
@@ -143,7 +141,6 @@ _Review → fold keepers into `festivals.yaml`._
 
 | Date | Sc | Event | Venue | Why | Link |
 |---|---|---|---|---|---|
-| Fri 2/5 | 3 | Conjunto Primavera, Banda Machos, Montez de Durango | Toyota Arena | big-venue | [link](https://www.ticketmaster.com/noche-de-leyendas-ontario-california-02-05-2027/event/09006536E34FE13E) |
 | Sat 2/6 | 3 | DRAIN | Shrine Expo Hall | big-venue | [link](https://www.axs.com/events/1598806/drain-tickets) |
 | Sat 2/6 | 3 | KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST | Kia Forum | big-venue | [link](https://www.ticketmaster.com/kenshi-yonezu-20262027-world-tour-ghost-inglewood-california-02-06-2027/event/0900653B09D0F7B1) |
 | Fri 2/12 | 3 | Don Omar "The Last King World Tour" | Intuit Dome | big-venue | [link](https://www.ticketmaster.com/don-omar-the-last-king-world-inglewood-california-02-12-2027/event/090064D3C948DAD2) |

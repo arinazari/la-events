@@ -1,55 +1,17 @@
 {
-  "version": "26faa2bf1537",
-  "content_version": "4b65bad8ab9f",
-  "count": 3166,
-  "fetched_at": "2027-01-01T13:11:43+00:00",
-  "added": 53,
-  "updated": 78,
-  "stale_sources": [
-    {
-      "source": "mccabes",
-      "days": 3,
-      "count": 22
-    },
-    {
-      "source": "McCabe's Guitar Shop",
-      "days": 3,
-      "count": 22
-    }
-  ],
+  "version": "5ad83705b31b",
+  "content_version": "20a1e4887d2d",
+  "count": 3119,
+  "fetched_at": "2027-01-02T13:19:33+00:00",
+  "added": 54,
+  "updated": 47,
   "changes": [
-    {
-      "title": "ORIGIN Presents Colyn",
-      "date": "2027-01-30",
-      "venue": "613 Imperial St",
-      "fields": [
-        "price",
-        "start"
-      ]
-    },
     {
       "title": "Shabazz Palaces",
       "date": "2027-01-30",
       "venue": "Sid The Cat Auditorium",
       "fields": [
         "status"
-      ]
-    },
-    {
-      "title": "Coco & Friends: Derrick Does Disco! Derrick Carter, Colette, Wally Callerio, Dayhota",
-      "date": "2027-01-30",
-      "venue": "Jungle Hollywood",
-      "fields": [
-        "price"
-      ]
-    },
-    {
-      "title": "NACHTURNAL EVENTS PRESENTS \" THE OFFICIAL AFTER PARTY FOR BONDAGE BALL\"",
-      "date": "2027-01-30",
-      "venue": "DTLA",
-      "fields": [
-        "price",
-        "start"
       ]
     },
     {
@@ -61,30 +23,11 @@
       ]
     },
     {
-      "title": "WA$TED x TRINITY: ROOLER @ Thunder Studio [18+]",
-      "date": "2027-01-29",
-      "venue": "Thunder Studios",
+      "title": "Netherfriends",
+      "date": "2027-01-02",
+      "venue": "The Mint",
       "fields": [
-        "price",
-        "start"
-      ]
-    },
-    {
-      "title": "Set with Satori Live and Unders in LA",
-      "date": "2027-01-29",
-      "venue": "Secret Location LA",
-      "fields": [
-        "price",
-        "start"
-      ]
-    },
-    {
-      "title": "ORIGIN Presents Breakbot & Irfane",
-      "date": "2027-01-01",
-      "venue": "ORIGIN",
-      "fields": [
-        "price",
-        "start"
+        "price"
       ]
     },
     {
@@ -100,16 +43,14 @@
       "date": "2027-01-02",
       "venue": "ORIGIN",
       "fields": [
-        "price",
-        "start"
+        "price"
       ]
     },
     {
-      "title": "Wild West Furry Rave",
+      "title": "Floatfest: A Rose Parade Showcase",
       "date": "2027-01-02",
-      "venue": "The Compound By Dirt Dog (Commerce)",
+      "venue": "Sierra Madre & Washington Blvds",
       "fields": [
-        "price",
         "start"
       ]
     },
@@ -118,17 +59,15 @@
       "date": "2027-01-02",
       "venue": "The Catwalk Club",
       "fields": [
-        "price",
         "start"
       ]
     },
     {
-      "title": "Afro Jungle Saturdays",
+      "title": "Katalyst (Monthly Residency)",
       "date": "2027-01-02",
-      "venue": "Jungle Hollywood",
+      "venue": "Del Monte Speakeasy",
       "fields": [
-        "price",
-        "start"
+        "price"
       ]
     },
     {
@@ -136,86 +75,37 @@
       "date": "2027-01-02",
       "venue": "The Catwalk Club",
       "fields": [
+        "price",
         "status"
       ]
     },
     {
-      "title": "The Doctor Wu Band Plays Steely Dan",
-      "date": "2027-03-13",
-      "venue": "The Mint",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "SUNDAY SERVICE 01.03",
-      "date": "2027-01-03",
+      "title": "NYE MANSION PARTY!",
+      "date": "2027-01-02",
       "venue": "TBA (drops after RSVP/approval)",
       "fields": [
         "price"
       ]
     },
     {
-      "title": "AFTERS 01-03 ( SUNDAY )",
+      "title": "SUNDAZE - \nUTOPIA x REUNITE\n\nSECRET GUEST HEADLINER & SPECIAL GUESTS",
       "date": "2027-01-03",
-      "venue": "129 E 3rd St",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "Clinic X Local Frequencies: Denyc, Ahumada, Aaldana B2B My Ty, Top Floor, 2Oohs, Amortal, Keyz B2B K1K1",
-      "date": "2027-01-06",
-      "venue": "Jungle Hollywood",
+      "venue": "2270 Jesse St",
       "fields": [
         "price",
         "start"
       ]
     },
     {
-      "title": "Taco Bell Presents - $3 Luxe Fest Ft. Levity & The Luxe Value Menu",
+      "title": "Afters",
       "date": "2027-01-06",
-      "venue": "El Rey Theatre (Los Angeles)",
-      "fields": [
-        "start"
-      ]
-    },
-    {
-      "title": "A Bridge Too Far",
-      "date": "2027-01-06",
-      "venue": "Vista Theater",
+      "venue": "Tooneyverse",
       "fields": [
         "status"
       ]
     },
     {
-      "title": "Taco Bell Presents - $3 Luxe Fest Ft. Roz & The Luxe Value Menu",
-      "date": "2027-01-07",
-      "venue": "El Rey Theatre (Los Angeles)",
-      "fields": [
-        "start",
-        "lineup"
-      ]
-    },
-    {
-      "title": "BASS CREW, WHERE YOU AT?!   Thursday, January 7 — BASSLAND is back at",
-      "date": "2027-01-07",
-      "venue": "Banana Bay Restaurant",
-      "fields": [
-        "price",
-        "start"
-      ]
-    },
-    {
-      "title": "A Bridge Too Far",
-      "date": "2027-01-07",
-      "venue": "Vista Theater",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "title": "House of Sappho Presents: The Devil’s Playhouse",
+      "title": "House of Sappho Presents: The Devil\u2019s Playhouse",
       "date": "2027-01-07",
       "venue": "Remix Room",
       "fields": [
@@ -223,12 +113,113 @@
       ]
     },
     {
-      "title": "Jan. 7th Art Night After",
-      "date": "2027-01-07",
-      "venue": "Florentín Rooftop Bar",
+      "title": "Free Intro to Salsa and Bachata Lessons!",
+      "date": "2027-01-09",
+      "venue": "Dancer University",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Westcoast Buchona\u2019s 1 Year Anniversary",
+      "date": "2027-01-09",
+      "venue": "The Goddess Mercado Bazaar",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "NICK-NICK \n*the return to Harvard & Stone*",
+      "date": "2027-01-09",
+      "venue": "Harvard and Stone",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Reborn Project with Armen Miran & Hraach",
+      "date": "2027-01-16",
+      "venue": "613 Imperial St",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "The One Hundred: Juliet Mendoza, SAMO",
+      "date": "2027-01-15",
+      "venue": "The Airliner",
       "fields": [
         "price"
       ]
+    },
+    {
+      "title": "Afters",
+      "date": "2027-01-12",
+      "venue": "Tooneyverse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "Afters",
+      "date": "2027-01-13",
+      "venue": "Tooneyverse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "HOLLYWOOD GOES COUNTRY: CHOOSIN\u2019 LAX",
+      "date": "2027-01-14",
+      "venue": "Jungle Hollywood",
+      "fields": [
+        "start"
+      ]
+    },
+    {
+      "title": "Tommy Castro and The Painkillers",
+      "date": "2027-01-17",
+      "venue": "The Mint",
+      "fields": [
+        "price"
+      ]
+    },
+    {
+      "title": "Clinic ft. NORMALIZE",
+      "date": "2027-01-20",
+      "venue": "Jungle Hollywood",
+      "fields": [
+        "price",
+        "start"
+      ]
+    },
+    {
+      "title": "Afters",
+      "date": "2027-01-20",
+      "venue": "Tooneyverse",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "title": "ORIGIN Presents Yung Bae",
+      "date": "2027-01-22",
+      "venue": "613 Imperial St",
+      "fields": [
+        "start"
+      ]
+    }
+  ],
+  "stale_sources": [
+    {
+      "source": "mccabes",
+      "days": 4,
+      "count": 22
+    },
+    {
+      "source": "McCabe's Guitar Shop",
+      "days": 4,
+      "count": 22
     }
   ]
 }
